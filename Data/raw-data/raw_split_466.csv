@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4651,15664214,Hearn,670,France,Male,33.0,2,141204.65,2,1.0,0.0,76257.46,0
+4652,15579996,Iroawuchi,524,Germany,Female,25.0,7,131402.21,1,0.0,0.0,193668.49,0
+4653,15675252,Martin,734,Spain,Female,39.0,3,92636.96,2,1.0,1.0,125671.29,0
+4654,15579617,Sinclair,489,France,Female,51.0,3,0.0,2,0.0,1.0,174098.28,1
+4655,15593976,Swanson,578,Germany,Female,ERR_751,5,UNKNOWN,4,0.0,-42,187866.21,1
+4656,15716041,Chinomso,622,Spain,Male,39.0,9,0.0,2,0.0,1.0,100862.36,0
+4657,15654489,Fomin,843,France,Female,38.0,8,134887.53,1,1.0,1.0,10804.04,0
+4658,15736302,McKay,687,France,Male,48.0,4,0.0,2,1.0,1.0,170893.85,0
+4659,15805909,Bergamaschi,700,Spain,Male,28.0,8,159900.38,1,0.0,0.0,22698.56,0
+4660,15572762,Matveyeva,410,Germany,Female,50.0,2,102278.79,2,1.0,0.0,89822.48,0

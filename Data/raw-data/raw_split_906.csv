@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9051,15760988,Liu,667,Germany,Male,33.0,9,124573.33,2,0.0,0.0,683.37,0
+9052,15569624,Feng,671,Germany,Female,31.0,6,105864.6,2,1.0,0.0,145567.34,ERR_302
+9053,15597949,Gilbert,768,Germany,Female,47.0,5,104552.61,ERR_805,1.0,0.0,48137.08,1
+9054,15604551,Robb,732,France,Female,35.0,3,0.0,2,1.0,0.0,90876.95,0
+9055,15617476,Manfrin,546,France,Female,30.0,5,0.0,2,0.0,1.0,198543.09,0
+9056,15645323,Chinwenma,630,France,Male,55.0,2,0.0,1,1.0,1.0,106202.07,1
+9057,15793311,Smith,765,Germany,Female,46.0,8,119492.88,2,0.0,1.0,166896.01,1
+9058,15764153,Rowe,704,France,Female,33.0,0,130499.09,2,1.0,1.0,74804.36,0
+9059,15802560,Moran,470,Spain,Female,48.0,6,140576.11,1,1.0,1.0,116971.05,0
+9060,15728608,Walker,688,Germany,Female,34.0,9,91025.58,2,0.0,1.0,163783.0,0

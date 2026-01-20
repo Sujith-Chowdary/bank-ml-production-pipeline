@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3430,15674678,Bradley,-9999,Germany,Female,43.0,9,79120.27,1,0.0,0.0,548.52,1
+2836,15729836,Kosisochukwu,653,Spain,Male,35.0,6,116662.96,2,1.0,1.0,23864.21,0
+3431,15780925,Tretyakova,625,France,Male,37.0,1,177069.24,2,1.0,1.0,96088.54,0
+4037,15640034,Milligan,551,France,Male,42.0,2,139561.46,1,1.0,0.0,43435.43,1
+123,15690673,Cameron,###,France,Female,39.0,6,0.0,2,1.0,0.0,141069.88,0
+7259,15747757,Trevascus,600,Germany,Female,58.0,8,118723.11,1,0.0,0.0,6209.51,1
+2269,15777553,Hanson,659,France,Female,56.0,9,123785.24,1,1.0,0.0,99504.03,1
+2269,15777553,Hanson,659,France,Female,56.0,9,123785.24,1,1.0,0.0,99504.03,1
+1666,15775082,Stewart,749,France,Male,42.0,1,129776.72,2,0.0,1.0,143538.51,0
+7619,15752601,McCulloch,578,France,Female,40.0,7,0.0,2,0.0,0.0,102233.73,0

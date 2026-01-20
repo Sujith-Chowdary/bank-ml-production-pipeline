@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3621,15763806,Astorga,773,France,Male,41.0,4,0.0,2,1.0,-9999,24924.92,0
+3622,15637993,Pokrovsky,711,France,Male,36.0,9,137688.71,1,1.0,1.0,46884.1,0
+3623,15720338,Mazzanti,592,Spain,Male,55.0,8,85845.43,2,1.0,1.0,128918.42,0
+3624,15627162,Blesing,695,Germany,Male,27.0,6,125552.96,1,1.0,0.0,105291.26,0
+3625,15596710,Ku,640,France,Female,33.0,1,167298.42,1,0.0,1.0,145381.65,0
+3626,15781678,Pisani,470,Spain,Male,31.0,4,55732.92,2,1.0,1.0,103792.53,0
+3627,15634968,Hsueh,789,Germany,Female,37.0,6,110689.07,1,1.0,1.0,71121.04,1
+3628,15729908,Ricci,99999,Spain,Female,UNKNOWN,7,98544.11,1,1.0,1.0,52327.57,0
+3629,15573319,Azubuike,493,Germany,Female,35.0,8,178317.6,1,0.0,0.0,197428.64,0
+3630,15738291,Nevzorova,671,France,Female,48.0,8,115713.84,2,0.0,0.0,83210.84,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7511,15729377,Ku,798,France,Male,36.0,1,0.0,2,1.0,1.0,159044.1,0
+7512,15812647,Kung,757,France,Male,38.0,UNKNOWN,0.0,1,1.0,not_a_number,83263.06,0
+7513,15631267,Lu,641,France,Male,50.0,6,153590.73,2,1.0,1.0,130910.78,0
+7514,15632275,Trevisano,718,France,Male,29.0,2,0.0,1,1.0,0.0,126336.72,0
+7515,15715907,Onwubiko,699,France,Male,64.0,9,113109.52,1,1.0,0.0,27980.8,1
+7516,15764841,Vidler,623,France,Female,35.0,0,130557.24,1,1.0,1.0,47880.71,0
+7517,15748649,Shen,644,France,Male,40.0,8,93183.19,1,99999,0.0,73882.49,0
+7518,15771409,McGregor,586,France,Male,58.0,7,151933.63,1,1.0,0.0,162960.05,1
+7519,15779207,Nnamdi,500,Germany,Male,30.0,2,125495.64,2,1.0,1.0,68807.47,0
+7520,15814116,Castiglione,583,France,Female,42.0,7,0.0,2,1.0,0.0,144039.05,0

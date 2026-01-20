@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1981,15775880,McElyea,554,France,Female,30.0,9,0.0,2,not_a_number,1.0,40320.3,0
+1982,15630913,Rosas,476,Spain,Female,69.0,1,105303.73,1,0.0,1.0,134260.34,0
+1983,15756680,Phillips,ERR_651,France,Male,,6,165798.1,1,1.0,0.0,147090.9,0
+1984,15587913,Palerma,748,Spain,Female,40.0,4,0.0,2,not_a_number,0.0,132368.47,0
+1985,15737605,Morris,531,Spain,Female,45.0,1,,2,1.0,1.0,164741.5,ERR_481
+1986,15627876,Pavlova,719,Spain,Female,47.0,9,116393.59,1,1.0,0.0,63051.32,1
+1987,15772601,Lu,845,Germany,Female,41.0,2,81733.74,2,0.0,0.0,199761.29,0
+1988,15758606,,738,France,,54.0,4,0.0,1,0.0,1.0,55725.04,1
+1989,15657107,Angelo,563,Spain,Female,46.0,8,106171.68,1,1.0,0.0,163145.5,1
+1990,15622454,Zaitsev,695,Spain,Male,28.0,0,96020.86,1,1.0,1.0,57992.49,0

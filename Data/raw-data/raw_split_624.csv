@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6231,99999,Smith,592,France,Male,71.0,4,0.0,2,0.0,not_a_number,17013.54,0
+6232,15729238,Peng,631,Germany,Male,48.0,1,106396.48,1,1.0,1.0,150661.42,1
+6233,15718242,Wollstonecraft,725,Germany,Female,47.0,1,104887.43,1,0.0,0.0,86622.56,1
+6234,15682914,Bolton,850,France,Male,34.0,2,72079.71,1,1.0,1.0,115767.93,0
+6235,15654274,Corrie,540,France,Male,37.0,6,0.0,2,1.0,0.0,141998.89,0
+6236,15691457,Boyle,674,Spain,Male,36.0,2,0.0,2,1.0,1.0,182787.17,0
+6237,15719649,Lambie,553,France,Male,38.0,3,99844.68,1,0.0,0.0,187915.7,0
+6238,15778897,Cartwright,630,France,Female,28.0,1,0.0,2,1.0,1.0,133267.78,0
+6239,15589437,Lu,466,France,Male,26.0,3,156815.71,1,1.0,1.0,137476.09,0
+6240,15682369,Pisano,613,France,Male,47.0,6,146034.74,1,1.0,1.0,77146.14,0

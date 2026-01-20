@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1851,15587581,Russo,785,Germany,Female,33.0,5,136624.6,2,1.0,1.0,169117.74,0
+1852,15633640,Loewenthal,799,France,Female,52.0,4,161209.66,1,1.0,1.0,89081.41,0
+1853,15573741,Aliyeva,698,Spain,Male,38.0,10,95010.92,1,1.0,1.0,105227.86,0
+1854,15633574,Montes,730,France,Female,41.0,4,167545.32,1,1.0,0.0,128246.81,0
+1855,15711455,Kuo,740,Germany,Female,36.0,4,109044.6,1,0.0,0.0,94554.74,1
+1856,15777352,Cheng,785,France,Female,47.0,9,122031.55,1,1.0,1.0,-42,1
+1857,15690925,McIntosh,527,Spain,Female,29.0,2,27755.97,1,1.0,0.0,97468.44,1
+1858,15709338,T'ao,544,France,Female,29.0,1,118560.55,1,1.0,1.0,164137.36,0
+1859,15780746,Tyndall,705,France,Male,61.0,4,UNKNOWN,2,1.0,1.0,191313.7,0
+1860,15681956,Bailey,684,France,Male,34.0,9,0.0,2,1.0,1.0,65257.57,0

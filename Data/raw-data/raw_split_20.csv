@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+191,15726931,Onwumelu,715,France,Female,41.0,8,56214.85,2,0.0,0.0,92982.61,1
+192,15771086,Graham,512,France,Female,36.0,3,84327.77,2,1.0,0.0,17675.36,0
+193,15756850,UNKNOWN,479,,Male,40.0,1,0.0,2,0.0,0.0,114996.43,0
+194,15702741,Potts,601,France,Male,32.0,8,93012.89,1,1.0,0.0,86957.42,0
+195,15679200,Crawford,580,ERR_405,Male,29.0,9,61710.44,2,1.0,0.0,128077.8,0
+196,15594815,Aleshire,807,France,Male,35.0,3,174790.15,1,1.0,1.0,600.36,0
+197,15635905,Moran,616,Spain,Female,32.0,6,0.0,2,1.0,1.0,43001.46,0
+198,15777892,Samsonova,721,Germany,Male,37.0,3,107720.64,1,1.0,1.0,158591.12,0
+199,15656176,Jenkins,501,France,Male,57.0,10,0.0,2,1.0,1.0,47847.19,0
+200,15811127,Volkov,521,France,Male,35.0,6,96423.84,1,1.0,0.0,10488.44,0

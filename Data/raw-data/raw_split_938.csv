@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9371,15732438,Cheng,561,France,Male,43.0,4,0.0,4,0.0,0.0,18522.91,1
+9372,15781987,Akhtar,641,France,Male,31.0,9,112494.99,1,1.0,1.0,32231.6,0
+9373,15775826,Iadanza,677,France,Male,30.0,1,78133.15,1,0.0,1.0,174225.88,0
+9374,15807457,Abernathy,641,Spain,Female,36.0,1,0.0,2,1.0,0.0,102021.39,0
+9375,15632538,Watson,658,Spain,Female,32.0,5,145553.07,1,1.0,1.0,31484.76,0
+9376,15641389,Shen,659,Germany,Male,48.0,4,123593.22,2,1.0,0.0,82469.06,1
+9377,15657306,Kershaw,567,France,Female,47.0,2,0.0,1,0.0,0.0,110900.43,1
+9378,15709447,Reed,584,France,Female,26.0,0,146286.22,1,1.0,0.0,105105.35,0
+9379,15567980,Mitchell,709,Spain,Female,35.0,1,111827.27,2,1.0,0.0,12674.68,0
+9380,15626042,Webb,690,Spain,Female,26.0,2,0.0,2,1.0,1.0,93255.85,0

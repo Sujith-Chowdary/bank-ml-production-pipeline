@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3852,15697597,Chiemenam,631,France,Male,26.0,1,149144.61,1,0.0,1.0,123697.95,0
+9298,15699797,Santana,737,France,Male,30.0,8,174356.13,1,0.0,0.0,31928.5,0
+293,15655774,Booth,583,France,Male,ERR_577,7,0.0,2,1.0,0.0,51285.49,0
+293,15655774,Booth,583,France,Male,ERR_577,7,0.0,2,1.0,0.0,51285.49,0
+7873,15717736,###,639,Germany,Female,46.0,10,110031.09,2,ERR_661,1.0,133995.59,0
+6339,15784161,Hargreaves,583,Germany,Male,39.0,-9999,102945.01,1,0.0,0.0,52861.89,0
+6826,15615477,Ignatyeva,,Spain,Female,44.0,,0.0,2,0.0,0.0,14161.3,0
+300,15811490,French,627,France,Male,33.0,5,0.0,2,1.0,1.0,103737.82,0
+1688,15589348,Le Grand,UNKNOWN,Spain,Male,37.0,4,137204.77,1,1.0,1.0,28865.59,0
+1837,15802478,Spring,767,Spain,Male,31.0,6,0.0,2,1.0,1.0,195668.0,0

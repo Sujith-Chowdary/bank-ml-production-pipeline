@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8281,15745716,McGregor,706,Spain,Male,53.0,7,0.0,2,0.0,1.0,117939.17,0
+8282,15598485,Pinto,567,Spain,Male,40.0,8,28649.64,1,1.0,1.0,95140.62,0
+8283,15696552,Newman,747,France,Female,21.0,4,81025.6,2,1.0,0.0,167682.57,0
+8284,15754569,Pagnotto,664,France,Male,UNKNOWN,1,0.0,2,1.0,INVALID,56562.57,0
+8285,15701741,Williams,711,France,Female,39.0,3,152462.79,1,1.0,0.0,90305.97,
+8286,15572631,Ndubuisi,609,France,Male,-9999,INVALID,0.0,1,0.0,1.0,109895.16,0
+8287,15636069,Plummer,632,Spain,Male,28.0,7,155519.59,1,1.0,0.0,1843.24,0
+8288,15682467,Chimezie,725,France,Female,36.0,1,118851.05,1,1.0,1.0,102747.02,0
+8289,15790744,Nash,850,France,Female,34.0,9,92899.27,2,1.0,0.0,97465.89,0
+8290,15625023,Onochie,682,France,Male,40.0,4,0.0,1,0.0,1.0,105352.55,0

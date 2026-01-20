@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4681,15729582,Fu,676,Germany,Male,48.0,3,80697.44,1,0.0,0.0,101397.86,0
+4682,15742971,Whitehead,708,France,Female,44.0,2,161887.81,2,1.0,0.0,84870.23,0
+4683,15568046,Izuchukwu,809,France,Male,24.0,7,109558.36,1,1.0,0.0,183515.13,0
+4684,15694890,Lai,588,France,Male,38.0,1,124271.26,1,1.0,0.0,75969.19,0
+4685,15736963,Herring,623,France,Male,43.0,1,0.0,2,1.0,1.0,146379.3,0
+4686,15646490,Duffy,537,Spain,Male,42.0,1,190569.23,1,0.0,1.0,127154.8,0
+4687,15607314,Chiefo,536,Spain,Male,53.0,2,143923.96,1,1.0,0.0,2019.78,1
+4688,15576745,Fyodorov,769,France,Male,48.0,2,96542.16,2,0.0,1.0,197885.72,0
+4689,15669606,Chu,690,France,Male,33.0,5,0.0,2,1.0,0.0,138017.68,0
+4690,15737832,Robertson,771,Spain,Male,45.0,0,139825.56,1,0.0,0.0,170984.97,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7751,15805162,Sutherland,550,,Male,25.0,0,UNKNOWN,2,,1.0,184221.11,0
+7752,15588535,Ts'ao,750,Spain,Female,39.0,6,0.0,2,0.0,0.0,19264.33,0
+7753,15775307,Sung,490,Spain,Female,38.0,3,97266.1,1,1.0,1.0,92797.23,0
+7754,15777616,Pisani,605,Germany,Male,28.0,10,113690.83,1,1.0,0.0,33114.24,0
+7755,15692291,Hs?eh,563,Spain,Female,42.0,UNKNOWN,99056.22,2,1.0,0.0,154347.95,1
+7756,15680843,Sherrod,675,France,Male,34.0,8,0.0,2,not_a_number,1.0,184842.21,0
+7757,15606232,Holloway,621,Spain,Female,###,7,116338.68,1,1.0,1.0,155743.48,0
+7758,15641585,Newton,850,France,Male,40.0,6,97339.99,1,0.0,1.0,88815.25,0
+7759,15684358,Kang,711,France,Male,41.0,3,0.0,2,1.0,1.0,193747.57,0
+7760,15806389,Walton,549,Germany,Female,55.0,1,137592.31,2,0.0,1.0,116548.02,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5171,15623695,McKinnon,814,France,Female,31.0,4,0.0,2,1.0,1.0,142029.17,0
+5172,15760849,Nwachukwu,537,France,Male,39.0,2,0.0,2,1.0,1.0,137651.6,0
+,15813095,Nwebube,553,France,Male,37.0,2,0.0,2,1.0,0.0,33877.29,0
+5174,15705281,Burt,800,Spain,Male,38.0,9,0.0,1,1.0,0.0,78744.39,0
+5175,15812594,Ross,791,France,Male,34.0,7,0.0,2,1.0,0.0,96734.46,0
+5176,15626322,Lees,699,Spain,Female,29.0,9,127570.93,2,1.0,0.0,164756.81,0
+5177,15723105,Feetham,756,France,Female,28.0,6,0.0,1,1.0,1.0,164394.65,0
+5178,15588449,Chuang,591,Spain,Female,27.0,5,107812.67,1,0.0,1.0,162501.83,1
+5179,15794849,Aitken,850,Germany,Male,22.0,7,91560.58,2,0.0,0.0,10541.38,0
+5180,15620000,Chambers,760,Germany,Male,34.0,6,121303.77,2,1.0,1.0,59325.21,0

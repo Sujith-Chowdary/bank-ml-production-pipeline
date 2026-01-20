@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6641,15815615,Kung,681,France,Male,36.0,5,141952.07,1,1.0,1.0,185144.08,0
+6642,15591942,Zito,611,Spain,Female,33.0,7,0.0,2,1.0,1.0,3729.89,0
+6643,15724924,Giordano,589,France,Female,37.0,6,138497.84,1,0.0,1.0,18988.58,0
+6644,15762123,Davide,717,Spain,Female,34.0,1,0.0,2,1.0,0.0,119313.74,0
+6645,15567893,Lei,556,Germany,Male,33.0,3,124213.36,2,1.0,0.0,62627.55,0
+6646,15648989,Moss,850,France,Male,37.0,4,126872.6,1,1.0,0.0,197266.58,0
+6647,15662021,Lucciano,685,Spain,Female,42.0,2,0.0,2,0.0,0.0,199992.48,0
+6648,15744979,Tai,713,France,Female,37.0,8,0.0,1,1.0,1.0,16403.41,0
+6649,15731751,Osinachi,437,France,Female,26.0,1,120923.52,1,0.0,1.0,78854.57,0
+6650,15635277,Coates,605,Spain,Male,47.0,7,142643.54,1,1.0,0.0,189310.27,0

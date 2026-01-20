@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8931,15665759,Russell,724,France,Female,69.0,5,117866.92,1,1.0,1.0,62280.91,0
+8932,15761487,Yefimova,678,France,Female,55.0,5,0.0,1,0.0,1.0,196794.11,1
+8933,15700394,Palermo,713,Spain,Female,26.0,4,122857.46,2,1.0,0.0,144682.17,1
+8934,15631162,Bergamaschi,631,France,Male,32.0,10,0.0,2,0.0,1.0,196342.66,0
+8935,15630641,Shao,846,France,Female,37.0,6,127103.97,1,1.0,1.0,41516.44,0
+8936,15585066,Chimaraoke,660,France,Female,43.0,1,0.0,1,0.0,1.0,112026.1,1
+8937,15722991,McGregor,567,France,Male,54.0,9,96402.96,1,99999,0.0,52035.29,1
+8938,15737404,Kesteven,731,France,Male,31.0,1,UNKNOWN,1,1.0,1.0,185466.85,0
+8939,15722409,Ritchie,693,Spain,Male,47.0,8,107604.66,1,1.0,1.0,80149.27,0
+8940,15806420,Jenks,772,France,Male,34.0,9,0.0,2,1.0,0.0,170980.86,0

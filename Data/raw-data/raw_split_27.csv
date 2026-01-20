@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+261,15713853,Ifeajuna,732,Germany,Male,42.0,9,108748.08,2,1.0,1.0,65323.11,0
+262,15673481,Morton,726,Spain,Female,48.0,6,99906.19,1,1.0,0.0,64323.24,0
+263,15686776,Rossi,557,France,Female,32.0,6,184686.41,2,1.0,0.0,14956.44,0
+264,15673693,Reppert,682,France,Female,26.0,0,110654.02,1,0.0,1.0,111879.21,0
+265,15700696,Kang,738,Spain,Male,31.0,9,79019.8,1,1.0,1.0,18606.23,0
+266,15813163,Ch'iu,531,Spain,Female,36.0,9,99240.51,1,1.0,0.0,123137.01,0
+267,15653857,Wallis,498,France,Male,34.0,2,0.0,2,1.0,1.0,148528.24,0
+268,15777076,Clark,651,ERR_138,Male,36.0,7,0.0,2,1.0,0.0,13898.31,0
+269,15717398,Fielding,549,Spain,Female,39.0,7,0.0,1,0.0,0.0,81259.25,1
+270,15799217,Zetticci,791,Germany,Female,35.0,7,52436.2,1,1.0,0.0,161051.75,0

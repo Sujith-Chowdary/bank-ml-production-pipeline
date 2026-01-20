@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4951,15771383,Loggia,628,Germany,Female,45.0,6,53667.44,1,1.0,0.0,115022.94,0
+4952,15649793,Lovely,658,France,Male,20.0,,0.0,2,0.0,0.0,not_a_number,0
+4953,15731543,Becker,679,Spain,Male,58.0,9,109327.65,1,1.0,1.0,3829.13,0
+4954,15684516,Plascencia,629,Spain,Male,34.0,1,121151.05,1,0.0,0.0,119357.93,0
+4955,15677249,Somadina,731,Spain,Male,42.0,9,101043.63,1,1.0,1.0,192175.52,0
+4956,15581525,Walker,775,Germany,Male,33.0,3,83501.66,2,1.0,0.0,128841.31,0
+4957,15628420,Alekseeva,-42,Spain,Male,33.0,not_a_number,80462.24,1,0.0,0.0,150422.35,0
+4958,15600478,Watson,752,France,Male,39.0,3,0.0,1,1.0,0.0,188187.05,0
+4959,,Zotov,655,France,Male,37.0,6,109093.41,2,1.0,0.0,1775.52,0
+4960,15784361,Williamson,543,Spain,Female,46.0,5,140355.6,1,1.0,1.0,85086.78,0

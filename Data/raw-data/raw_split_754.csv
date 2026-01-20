@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7531,15711299,Wilson,711,Germany,Female,52.0,8,145262.54,1,0.0,1.0,131473.31,0
+7532,15642063,Kelechi,692,France,Male,40.0,6,163505.16,1,0.0,0.0,90424.09,0
+7533,15706602,Bates,760,Spain,Female,33.0,1,118114.28,2,0.0,1.0,156660.21,0
+7534,15592773,Eberegbulam,630,Germany,Female,51.0,0,108449.23,3,0.0,0.0,88372.69,1
+7535,15786539,Olisaemeka,808,France,Male,32.0,1,0.0,2,1.0,1.0,46200.71,0
+7536,15737542,Davey,611,Germany,Female,36.0,10,103294.56,1,1.0,0.0,160548.12,0
+7537,15590234,De Luca,697,France,Female,42.0,1,0.0,1,1.0,0.0,1262.83,1
+7538,15773776,Ho,655,France,Female,38.0,6,0.0,1,1.0,1.0,188639.28,0
+7539,15728082,Vasiliev,601,Spain,Male,28.0,6,0.0,2,1.0,0.0,-9999,0
+7540,15609987,Smith,755,France,Male,42.0,2,119919.12,1,1.0,0.0,156868.21,0

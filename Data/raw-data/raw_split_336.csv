@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3351,15685628,Calabresi,670,Spain,Male,35.0,2,124268.64,2,0.0,1.0,84321.03,0
+3352,15792729,Holland,474,Germany,Female,34.0,9,176311.36,1,1.0,0.0,160213.27,0
+3353,15767414,Calabresi,591,France,Male,40.0,2,99886.42,2,1.0,1.0,88695.19,0
+3354,15568044,Butusov,508,France,Female,31.0,7,0.0,not_a_number,1.0,1.0,6123.15,UNKNOWN
+3355,15751333,Atkinson,695,France,Female,-9999,not_a_number,0.0,2,0.0,1.0,167749.54,0
+3356,15792722,Vasilyeva,660,,Male,24.0,5,85089.3,1,1.0,1.0,71638.0,0
+3357,15713621,Mollison,687,Germany,Male,41.0,10,134318.21,2,1.0,1.0,198064.52,0
+3358,15670668,Webb,658,Germany,Male,29.0,5,75395.53,2,0.0,-9999,54914.92,0
+3359,15750638,Obiajulu,UNKNOWN,Germany,,33.0,5,116765.7,1,0.0,not_a_number,190659.17,1
+3360,15747878,Aiken,739,Spain,Male,60.0,4,0.0,1,1.0,1.0,51637.67,0

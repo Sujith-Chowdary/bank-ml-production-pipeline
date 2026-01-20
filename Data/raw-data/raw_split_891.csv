@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8901,15611599,Curtis,604,France,Female,71.0,2,0.0,2,1.0,1.0,49506.82,0
+8902,15633474,Whitehead,586,France,Male,51.0,2,138553.57,1,1.0,1.0,92406.22,0
+8903,15671973,Chukwuemeka,467,Spain,Male,39.0,5,0.0,2,1.0,,7415.96,0
+8904,15790019,Onwughara,520,France,Male,35.0,9,105387.89,1,1.0,1.0,25059.06,0
+8905,15737735,Grant,683,Spain,Male,40.0,4,95053.1,1,1.0,1.0,116816.54,1
+8906,15805909,Browne,557,France,Male,36.0,3,0.0,1,ERR_243,1.0,144078.02,0
+8907,15797065,Goloubev,613,Spain,Female,32.0,0,0.0,2,0.0,1.0,126675.62,0
+8908,15710671,Gordon,786,France,Male,34.0,3,137361.96,1,0.0,0.0,183682.09,0
+8909,15656522,Sutherland,593,Spain,Male,32.0,10,158537.42,1,1.0,0.0,166850.57,0
+8910,15705085,Quesada,670,Spain,Female,29.0,9,0.0,2,1.0,0.0,27359.19,0

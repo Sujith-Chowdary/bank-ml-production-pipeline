@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2371,15650258,Sinclair,479,France,Female,35.0,2,113090.4,1,1.0,0.0,195649.79,0
+2372,15604345,Kemp,730,France,Female,22.0,9,65763.57,1,1.0,1.0,145792.01,0
+2373,15578297,Ebelegbulam,737,Germany,Female,43.0,1,125537.38,1,1.0,0.0,138510.01,1
+2374,15671789,Woods,616,France,Male,31.0,3,94263.91,2,1.0,0.0,168895.06,0
+2375,15726186,Genovese,639,Spain,Male,29.0,4,133434.57,2,1.0,0.0,97983.44,0
+2376,15764618,Tseng,815,Spain,Female,39.0,6,0.0,1,1.0,1.0,85167.88,0
+2377,15730738,Chiang,786,Spain,Male,31.0,9,0.0,2,1.0,1.0,18210.36,0
+2378,15637650,Williams,549,France,Male,50.0,9,94748.76,2,0.0,1.0,13608.18,0
+2379,15606267,Wilson,622,France,Female,38.0,4,98640.74,1,1.0,1.0,110457.99,0
+2380,15625904,Wang,624,France,Male,26.0,not_a_number,74681.9,2,not_a_number,0.0,31231.35,0

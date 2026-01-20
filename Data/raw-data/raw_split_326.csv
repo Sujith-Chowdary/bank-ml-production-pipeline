@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3251,15587419,Shipton,611,France,Male,58.0,8,0.0,2,0.0,1.0,107665.68,1
+3252,15750335,Paterson,850,Germany,Male,43.0,0,108508.82,3,1.0,0.0,184044.8,1
+3253,15699619,Rivas,641,France,Male,31.0,10,155978.17,1,1.0,0.0,91510.71,0
+3254,15606472,Lung,585,France,Female,38.0,5,0.0,1,1.0,1.0,87363.56,0
+3255,15778368,Allan,552,Germany,Male,50.0,4,121175.56,1,1.0,0.0,117505.07,1
+3256,15671387,Fetherstonhaugh,507,France,Female,29.0,4,89349.47,2,0.0,0.0,180626.68,0
+3257,15573926,Lung,735,Spain,Male,38.0,7,86131.71,2,0.0,0.0,93478.96,0
+3258,15709183,Davidson,707,France,Female,58.0,3,102346.86,1,1.0,1.0,114672.64,0
+3259,15577514,Mai,698,Germany,Female,36.0,7,121263.62,1,1.0,1.0,13387.88,0
+3260,15778830,Dellucci,841,France,Male,31.0,2,0.0,2,1.0,0.0,173240.52,0

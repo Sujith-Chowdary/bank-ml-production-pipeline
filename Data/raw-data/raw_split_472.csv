@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4711,15685653,Benson,585,Germany,Female,40.0,3,not_a_number,2,1.0,0.0,137028.51,0
+4712,15758831,Thornton,754,France,Male,39.0,3,74896.33,1,0.0,0.0,34430.16,0
+4713,15618774,White,474,France,Male,54.0,3,0.0,1,1.0,0.0,108409.17,1
+4714,15764448,Mackenzie,837,Germany,Male,35.0,0,144037.6,1,1.0,0.0,145325.32,0
+4715,15611024,Kalinina,567,France,Female,23.0,9,93522.2,1,0.0,1.0,81425.61,0
+4716,15738220,Bennet,800,Spain,Male,38.0,1,0.0,2,1.0,0.0,51553.43,0
+4717,15805764,Hallahan,646,France,Male,18.0,10,0.0,2,0.0,1.0,52795.15,0
+4718,15580487,Martin,627,Germany,Male,38.0,8,106922.92,2,0.0,1.0,84270.09,0
+4719,15675787,Rivera,505,France,Male,26.0,8,112972.57,1,1.0,0.0,145011.62,0
+4720,15583580,Chiawuotu,566,Germany,Female,35.0,1,123042.0,1,1.0,0.0,66245.44,1

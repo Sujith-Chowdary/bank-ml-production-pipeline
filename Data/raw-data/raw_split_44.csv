@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+431,15597602,Nwachinemelu,619,Germany,Male,57.0,3,137946.39,1,1.0,1.0,72467.99,1
+432,15743040,Kuznetsova,724,Germany,Male,41.0,2,127892.57,2,0.0,1.0,199645.45,0
+-9999,15705521,Pisani,548,Germany,Female,ERR_787,0,101084.36,1,1.0,0.0,42749.85,0
+434,15595039,Manna,545,Germany,Female,37.0,8,114754.08,1,1.0,0.0,136050.44,1
+435,15799384,Collier,683,France,Male,33.0,8,0.0,1,0.0,0.0,73564.44,0
+436,15581197,Ricci,762,France,Female,51.0,3,99286.98,1,0.0,1.0,85578.63,0
+437,15693737,Carr,627,Germany,Female,30.0,4,79871.02,2,1.0,0.0,129826.89,0
+438,15624623,Hs?,516,France,Male,35.0,10,104088.59,2,0.0,0.0,119666.0,0
+439,15783501,Findlay,800,France,Female,38.0,2,168190.33,2,1.0,0.0,68052.08,0
+440,15690134,Hughes,464,Germany,Female,42.0,3,85679.25,1,1.0,1.0,164104.74,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5858,15813659,Folliero,594,France,Female,56.0,7,0.0,1,1.0,0.0,26215.85,1
+616,15745295,Gether,727,Spain,Female,31.0,not_a_number,0.0,1,1.0,0.0,121751.04,1
+1446,15646302,Shao,705,France,Female,24.0,7,100169.51,1,1.0,0.0,121408.55,0
+361,15803716,West,706,Spain,Male,28.0,3,0.0,2,0.0,1.0,181543.67,0
+8347,15801466,McKenzie,695,Spain,Male,32.0,99999,0.0,3,0.0,1.0,38533.79,0
+1330,15645572,Calabresi,743,France,Female,40.0,6,0.0,1,1.0,0.0,28280.8,1
+6518,15795246,Kaeppel,628,Germany,Female,51.0,9,155903.82,2,1.0,1.0,71159.84,0
+6682,15736717,Ma,602,France,Male,###,7,155271.83,1,1.0,not_a_number,179446.31,0
+1855,15711455,Kuo,740,Germany,Female,36.0,4,109044.6,1,0.0,0.0,94554.74,1
+650,15703119,Liang,652,France,Male,38.0,6,0.0,2,1.0,1.0,145700.22,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7481,15812766,Golubeva,490,Spain,Male,40.0,6,156111.08,1,0.0,0.0,190889.13,0
+7482,15778589,Collier,626,France,Male,34.0,7,113014.7,2,1.0,1.0,56646.28,0
+7483,15750104,Chan,718,Germany,Male,43.0,5,132615.73,2,1.0,0.0,32999.1,0
+7484,15784526,Chen,616,France,Male,44.0,5,102016.38,1,0.0,1.0,178235.37,1
+###,,Wright,772,France,Female,35.0,9,0.0,1,0.0,1.0,25448.31,0
+7486,15744423,Cocci,561,France,Male,32.0,5,0.0,2,1.0,0.0,84871.99,0
+7487,15593694,Williams,814,France,Male,49.0,8,0.0,2,0.0,0.0,157822.54,0
+7488,15785367,McGuffog,651,France,Female,56.0,4,0.0,1,0.0,0.0,84383.22,1
+7489,15687765,Chukwujamuike,538,Germany,Female,42.0,4,80380.24,1,1.0,0.0,119216.46,0
+7490,15789014,Scott,600,France,Female,26.0,6,108909.12,1,1.0,0.0,82547.01,0

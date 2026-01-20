@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9671,15651336,Chidiebere,756,France,Female,32.0,4,0.0,2,1.0,0.0,147040.25,0
+9672,15636061,Pope,649,Germany,Male,78.0,4,68345.86,2,1.0,1.0,142566.75,0
+9673,15723013,Sutherland,613,Germany,Male,28.0,7,76656.4,2,1.0,1.0,185483.24,0
+9674,15784148,Beneventi,643,France,Male,62.0,9,0.0,2,0.0,0.0,155870.82,0
+9675,15578098,Jamieson,600,France,Male,,8,ERR_609,2,1.0,1.0,121555.51,0
+9676,15638621,Simmons,735,Spain,Male,39.0,1,60374.98,1,1.0,0.0,40223.74,0
+9677,15720924,Chijioke,585,France,Female,34.0,1,0.0,1,1.0,1.0,75503.6,0
+9678,15566531,Iloerika,724,Germany,Male,33.0,4,88046.88,1,0.0,1.0,186942.49,1
+9679,15739476,Chia,635,Spain,Male,29.0,2,0.0,2,0.0,0.0,117173.8,0
+9680,15786035,Nwachinemelu,472,France,Male,19.0,-42,0.0,2,1.0,0.0,3453.4,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1191,15636935,Rischbieth,797,France,Female,29.0,1,0.0,2,1.0,1.0,132975.39,0
+1192,15686909,Lung,639,Germany,Male,27.0,3,150795.81,1,0.0,1.0,85208.93,0
+1193,15589572,Otutodilichukwu,785,Spain,Female,61.0,4,129855.72,2,1.0,0.0,170214.82,1
+1194,15779947,Thomas,363,Spain,Female,28.0,6,146098.43,3,1.0,0.0,100615.14,1
+1195,15573769,Fiorentini,764,France,Female,24.0,7,0.0,2,1.0,0.0,186105.99,0
+1196,15578866,Hughes,676,France,Female,43.0,2,0.0,1,1.0,1.0,55119.53,0
+1197,15780056,Whitworth,718,Germany,Male,-42,4,65643.3,1,1.0,0.0,not_a_number,0
+1198,15813444,McIntosh,590,Spain,Female,34.0,6,0.0,2,1.0,0.0,171021.44,0
+1199,15678058,Ayers,584,France,Male,38.0,9,104584.16,1,,0.0,176678.72,0
+1200,15769169,Trentino,645,France,Male,41.0,7,0.0,1,0.0,1.0,28667.56,0

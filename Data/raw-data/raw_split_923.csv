@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9221,15600399,Trentino,598,France,Male,60.0,4,0.0,1,1.0,0.0,197727.14,1
+9222,15576216,Chienezie,655,Germany,Female,37.0,4,108862.76,1,1.0,0.0,79555.08,1
+9223,15620750,Sugden,559,France,Male,28.0,3,141099.43,1,1.0,1.0,15607.27,0
+9224,15623489,Tu,543,France,Female,67.0,0,128843.67,1,1.0,1.0,134612.48,0
+9225,15667944,Onuchukwu,679,France,Male,39.0,0,ERR_872,1,0.0,1.0,159830.58,0
+9226,15584928,Ugochukwutubelum,594,Germany,Female,32.0,4,120074.97,2,1.0,1.0,162961.79,0
+9227,15779913,Davidson,586,France,Male,27.0,5,130231.8,2,1.0,1.0,192427.16,0
+9228,15644977,Goddard,776,France,Female,31.0,5,0.0,2,1.0,0.0,92647.94,0
+9229,15749679,Beck,699,France,Male,39.0,2,109724.38,1,1.0,1.0,180022.39,0
+9230,15629010,Beam,847,Germany,Female,35.0,5,111743.43,1,1.0,1.0,183584.14,0

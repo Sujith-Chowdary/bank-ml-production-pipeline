@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+99999,15579583,Hall,641,Spain,Female,40.0,4,101090.27,1,1.0,1.0,51703.09,0
+3090,15662067,Summers,743,France,Male,40.0,8,68155.59,1,1.0,0.0,94876.65,0
+985,15704770,Pan,773,France,Male,25.0,1,124532.78,2,0.0,1.0,11723.57,0
+4339,15798439,Davidson,714,Spain,Male,25.0,2,0.0,1,1.0,1.0,132979.43,0
+318,not_a_number,Ritchie,706,Spain,Male,42.0,9,0.0,ERR_638,1.0,1.0,28714.34,0
+5841,15729574,Lu,616,Spain,Male,71.0,4,0.0,2,1.0,1.0,173599.38,0
+947,15745324,Milani,599,Spain,,39.0,4,0.0,1,1.0,0.0,194273.2,1
+8298,15699963,Aitken,584,France,Female,35.0,2,114321.28,2,0.0,0.0,15959.01,0
+5157,15675256,Ts'ui,555,Spain,Male,33.0,5,127343.4,1,0.0,1.0,121789.3,0
+841,15707567,Esposito,732,Germany,Male,50.0,6,145338.76,1,0.0,0.0,91936.1,1

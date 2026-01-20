@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3859,15658449,Chizoba,695,France,Male,45.0,9,43134.65,###,0.0,1.0,77330.35,0
+5839,15570379,Whitelegge,669,Spain,Male,51.0,3,88827.53,1,0.0,0.0,85250.77,1
+3187,not_a_number,Wilhelm,637,Germany,Female,36.0,10,145750.45,2,1.0,1.0,,0
+not_a_number,15688713,McCall,,Spain,Male,44.0,6,0.0,1,1.0,1.0,114469.55,0
+10000,15628319,Walker,792,France,Female,28.0,4,130142.79,1,1.0,0.0,38190.78,0
+6416,15769516,Shcherbakov,674,France,Female,42.0,9,0.0,2,1.0,0.0,4292.72,0
+8161,15576990,Taplin,790,Germany,Female,25.0,5,152885.77,1,1.0,0.0,58214.79,0
+5531,15736043,Hamilton,638,France,Male,34.0,6,114543.27,1,1.0,1.0,97755.29,0
+2503,15782659,Mamelu,527,France,Male,32.0,0,0.0,1,1.0,0.0,109523.88,0
+677,15607040,P'an,593,Spain,Female,38.0,4,88736.44,2,1.0,not_a_number,67020.03,0

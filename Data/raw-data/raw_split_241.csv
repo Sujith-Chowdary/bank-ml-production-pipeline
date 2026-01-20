@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2401,15607827,Nebechukwu,711,Germany,Male,34.0,4,133467.77,2,1.0,1.0,42976.64,0
+2402,15658233,Yao,630,Spain,Male,ERR_247,3,0.0,2,0.0,1.0,10486.69,0
+2403,15646539,Liao,531,France,Male,31.0,3,96288.26,1,-42,0.0,56794.73,0
+2404,15756901,Ch'ang,641,France,Female,26.0,4,91547.84,2,0.0,1.0,28157.34,0
+2405,15809286,Burke,631,Germany,Male,37.0,8,not_a_number,2,0.0,0.0,152422.91,1
+2406,15759021,Kay,685,France,Male,35.0,9,0.0,1,1.0,0.0,167033.83,0
+2407,15725039,McIntyre,702,Spain,Male,32.0,8,71667.74,1,1.0,1.0,126082.18,0
+2408,15579130,Chidiegwu,708,Germany,Female,43.0,0,118994.84,1,1.0,0.0,181499.77,1
+99999,15754112,Musgrove,653,Spain,Male,55.0,7,0.0,UNKNOWN,1.0,1.0,INVALID,0
+2410,15735522,Boulger,654,Germany,Male,37.0,2,145610.07,2,0.0,0.0,186300.59,0

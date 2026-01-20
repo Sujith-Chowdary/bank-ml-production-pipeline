@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6881,15724453,Fan,570,France,Male,23.0,2,0.0,1,0.0,0.0,198830.98,0
+6882,15565878,Bates,631,Spain,Male,29.0,3,0.0,2,1.0,1.0,197963.46,0
+6883,15609160,Marsden,586,France,Male,32.0,1,0.0,2,0.0,0.0,31635.99,0
+6884,15678460,Dodgshun,691,France,Male,30.0,9,0.0,1,1.0,0.0,49594.02,0
+6885,15662571,Maclean,639,France,Male,35.0,8,0.0,2,1.0,0.0,170483.9,0
+6886,15606849,Blackall,698,France,Female,27.0,1,94920.71,1,1.0,1.0,40339.9,0
+6887,15670738,Mazzanti,733,Germany,Male,45.0,2,113939.36,2,1.0,0.0,3218.71,0
+6888,15662641,Amadi,850,France,Male,19.0,8,0.0,1,1.0,1.0,68569.89,0
+6889,15727539,Schoenheimer,618,France,Female,31.0,4,0.0,2,1.0,0.0,29176.04,0
+6890,15651020,Fiorentino,473,France,ERR_407,25.0,6,110666.42,2,0.0,0.0,46758.42,0

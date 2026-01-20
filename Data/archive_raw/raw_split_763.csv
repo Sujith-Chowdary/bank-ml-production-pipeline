@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7621,15629133,Black,579,France,Female,27.0,9,0.0,2,1.0,0.0,126838.7,0
+7622,15604963,Fraser,661,France,Male,39.0,5,0.0,2,0.0,0.0,181461.46,0
+7623,15796413,Green,794,France,Male,46.0,6,0.0,2,1.0,0.0,195325.74,0
+7624,15812470,Allan,719,France,Male,61.0,5,0.0,2,0.0,1.0,29132.43,0
+7625,15587443,Akudinobi,728,France,Female,69.0,1,0.0,2,1.0,1.0,131804.86,0
+7626,15689692,Walker,598,Germany,Male,19.0,3,150348.37,1,1.0,1.0,173784.04,0
+7627,15779586,Olisaemeka,822,Germany,Female,46.0,3,115074.02,99999,1.0,0.0,26249.86,0
+7628,15667588,###,670,Spain,Female,40.0,3,0.0,1,1.0,1.0,182650.15,0
+7629,15624423,Liu,850,France,Male,28.0,8,99986.98,1,1.0,0.0,196582.55,0
+7630,99999,Flemming,723,Germany,Female,68.0,3,110357.0,1,0.0,0.0,141977.54,-42

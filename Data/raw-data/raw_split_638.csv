@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6371,15798200,Manna,707,France,Male,35.0,2,0.0,3,1.0,1.0,94148.3,0
+6372,15656627,Lin,602,France,Male,34.0,5,0.0,2,1.0,1.0,77414.45,0
+6373,15791111,Fink,635,France,Female,47.0,2,125724.95,2,1.0,0.0,63236.97,0
+6374,,Baresi,597,France,Male,67.0,2,0.0,,0.0,1.0,108645.85,0
+6375,15807473,Morehead,503,France,Male,38.0,1,0.0,2,1.0,1.0,95153.24,0
+6376,15708534,Afamefuna,524,Spain,Female,64.0,5,0.0,1,1.0,0.0,136079.64,1
+6377,15640686,Greco,700,France,Male,46.0,5,95872.86,1,1.0,0.0,98273.01,1
+6378,15588904,Balashova,692,France,,33.0,9,0.0,1,not_a_number,0.0,113505.93,1
+6379,15768763,Bogdanov,562,France,Male,37.0,2,0.0,1,0.0,1.0,52525.15,1
+6380,15770543,Lowe,679,France,Male,37.0,7,74260.03,1,1.0,0.0,194617.98,0

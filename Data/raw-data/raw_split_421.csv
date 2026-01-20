@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4201,15751943,Mai,529,Spain,Female,43.0,5,0.0,2,0.0,0.0,79476.63,0
+4202,ERR_396,Hs?eh,668,Germany,Female,46.0,7,INVALID,1,1.0,1.0,173052.19,0
+not_a_number,15757588,Wright,526,France,ERR_476,30.0,9,0.0,2,0.0,0.0,100995.68,0
+4204,15640922,Demaine,791,France,Female,52.0,7,0.0,1,1.0,1.0,122782.5,0
+4205,15738884,Chien,573,France,Male,27.0,2,128243.03,1,1.0,1.0,11631.34,0
+4206,15670103,Dickinson,565,France,Female,38.0,5,126645.13,1,1.0,1.0,168303.55,0
+4207,15720929,Kazantseva,604,France,Female,47.0,8,62094.71,3,0.0,0.0,9308.1,1
+4208,15732774,Marchesi,656,France,Male,37.0,7,112291.34,1,1.0,0.0,153157.97,0
+4209,15628558,Pan,447,France,Female,44.0,5,89188.83,1,1.0,1.0,75408.24,0
+4210,15729201,Harewood,682,France,Male,55.0,9,0.0,1,1.0,0.0,153356.8,1

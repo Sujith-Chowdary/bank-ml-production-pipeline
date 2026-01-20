@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3631,15782456,Odili,656,France,Male,46.0,9,143267.14,2,0.0,0.0,193099.43,0
+3632,15794841,Kung,739,Spain,Male,19.0,5,UNKNOWN,1,1.0,0.0,193008.52,-42
+3633,15684696,Lei,560,Spain,Female,26.0,3,116576.45,1,1.0,0.0,157567.37,0
+3634,15629846,Sheehan,827,Germany,Female,47.0,8,143001.5,2,1.0,0.0,108977.5,0
+3635,15674442,Kung,681,France,Male,23.0,7,157761.56,1,0.0,0.0,147759.84,0
+3636,15571689,Kelechi,740,France,Female,37.0,5,0.0,2,1.0,1.0,27528.4,0
+3637,15730469,Anenechi,663,Spain,Male,31.0,4,103430.11,2,0.0,1.0,36479.27,0
+3638,15809320,,845,Spain,Female,52.0,0,0.0,1,1.0,0.0,31726.76,1
+3639,15684367,Chigbogu,555,Spain,Male,27.0,ERR_957,ERR_822,2,0.0,0.0,96398.51,0
+3640,15793049,Atkins,680,Germany,Female,48.0,8,115115.38,1,1.0,0.0,139558.6,1

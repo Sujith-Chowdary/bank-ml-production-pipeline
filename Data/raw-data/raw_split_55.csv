@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+541,15667896,De Luca,833,France,Male,37.0,8,151226.18,2,1.0,1.0,ERR_763,0
+542,15626578,Milne,622,France,Male,26.0,9,0.0,2,1.0,1.0,153237.59,0
+543,15776223,Davide,597,France,Female,42.0,4,64740.12,1,1.0,1.0,106841.12,0
+544,15705953,Kodilinyechukwu,721,Spain,Male,51.0,0,169312.13,1,1.0,0.0,109078.35,1
+545,15774847,Little,504,INVALID,Female,49.0,7,0.0,3,0.0,1.0,87822.14,1
+546,15615457,Burns,842,Spain,Female,44.0,2,112652.08,2,1.0,0.0,126644.98,0
+547,15708916,Paterson,587,France,Male,38.0,0,0.0,2,1.0,0.0,47414.15,0
+548,15720187,Han,479,Germany,Female,30.0,7,143964.36,2,1.0,0.0,41879.99,0
+549,15595440,Kryukova,508,France,Male,49.0,7,122451.46,2,1.0,1.0,75808.1,0
+550,99999,,749,France,Male,24.0,1,0.0,3,1.0,1.0,47911.03,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9901,15645896,Duncan,646,Germany,Male,39.0,6,not_a_number,2,0.0,not_a_number,61793.47,0
+9902,15802909,Hu,706,Germany,Female,56.0,3,139603.22,1,1.0,1.0,86383.61,0
+9903,15797665,Docherty,730,France,Female,27.0,7,0.0,2,1.0,0.0,ERR_973,0
+9904,15778959,Brookes,606,France,Female,36.0,10,0.0,2,0.0,1.0,155641.46,0
+9905,15722532,Angelo,690,Spain,Female,36.0,10,91760.11,1,1.0,1.0,135784.94,0
+9906,15784124,Emenike,645,Germany,Male,41.0,2,93925.3,1,1.0,0.0,123982.14,1
+9907,15667438,Pugh,579,France,Female,38.0,4,175739.36,1,1.0,,193130.55,0
+9908,15611247,McKenzie,481,France,Female,28.0,10,0.0,2,1.0,0.0,145215.96,0
+9909,15721469,Mach,492,Germany,Male,45.0,9,170295.04,2,0.0,0.0,164741.81,0
+9910,15773338,Endrizzi,739,France,Male,58.0,2,101579.28,1,1.0,1.0,72168.53,0

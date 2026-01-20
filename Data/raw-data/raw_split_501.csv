@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5001,15598695,Fields,834,Germany,Female,68.0,9,130169.27,2,0.0,1.0,93112.2,0
+5002,15649354,Johnston,754,Spain,Male,35.0,4,0.0,2,1.0,1.0,9658.41,0
+5003,15737556,Vasilyev,590,France,Male,43.0,7,81076.8,2,1.0,1.0,182627.25,1
+5004,15671610,Hooper,740,France,Male,36.0,7,0.0,1,1.0,1.0,13177.4,0
+5005,15625092,Colombo,502,Germany,Female,57.0,3,101465.31,1,1.0,0.0,43568.31,1
+5006,15741032,Tsao,733,France,Male,48.0,5,0.0,1,0.0,1.0,117830.57,0
+5007,###,Chikere,###,Germany,Female,37.0,0,113865.23,2,1.0,-42,117396.25,0
+5008,15784761,Ballard,554,Spain,Female,46.0,7,87603.35,3,0.0,1.0,96929.24,1
+5009,15768359,Akhtar,534,France,Male,36.0,4,120037.96,1,1.0,0.0,36275.94,0
+5010,15582591,O'Loughlin,656,Spain,Male,33.0,4,0.0,2,1.0,0.0,116706.0,not_a_number

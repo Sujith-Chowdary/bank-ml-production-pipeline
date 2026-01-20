@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5351,15647965,Genovese,477,France,Female,57.0,9,114023.64,2,1.0,1.0,71167.17,1
+5352,15679048,Koger,558,Germany,,41.0,2,124227.14,1,1.0,1.0,111184.67,0
+5353,15675749,Baranov,695,France,Female,23.0,1,0.0,2,1.0,1.0,141756.32,0
+5354,15782181,Greco,592,Spain,Male,35.0,6,80285.16,1,1.0,0.0,72678.75,1
+5355,15795738,Owens,789,France,Male,31.0,4,175477.15,1,1.0,1.0,172832.9,0
+5356,15773751,Y?,597,France,Female,29.0,1,132144.35,1,1.0,0.0,158086.33,0
+5357,15655436,Kendall,839,Germany,Male,47.0,2,136911.07,1,1.0,1.0,168184.62,1
+5358,15691396,Ko,405,Germany,Male,31.0,ERR_923,###,2,1.0,,72950.14,0
+5359,15796958,Tang,658,France,Male,39.0,7,0.0,2,1.0,0.0,48378.4,0
+5360,15801832,Lombardo,684,Germany,Male,42.0,1,117691.0,1,1.0,1.0,23135.65,1

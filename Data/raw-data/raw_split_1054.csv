@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6124,15714493,Francis,465,Spain,Female,33.0,6,0.0,2,1.0,1.0,95500.98,0
+6124,15714493,Francis,465,Spain,Female,33.0,6,0.0,2,1.0,1.0,95500.98,0
+5989,15809227,Chukwudi,850,France,Male,35.0,2,0.0,2,1.0,,56991.66,0
+5989,15809227,Chukwudi,850,France,Male,35.0,2,0.0,2,1.0,,56991.66,0
+9379,15762682,Mitchell,709,Spain,Female,35.0,1,111827.27,2,1.0,0.0,12674.68,0
+5244,15684319,Baranova,780,Germany,Female,37.0,10,95196.26,1,1.0,0.0,126310.39,1
+4980,15792250,Nnabuife,616,Germany,Female,45.0,4,122793.96,1,1.0,1.0,62002.04,0
+62,15773469,Clark,687,Germany,Female,27.0,9,152328.88,2,0.0,0.0,126494.82,0
+9704,15667424,Forbes,682,Germany,Female,43.0,7,111094.05,2,1.0,1.0,64679.3,0
+2303,15736656,H?,723,France,Female,49.0,4,0.0,2,0.0,1.0,89972.25,0

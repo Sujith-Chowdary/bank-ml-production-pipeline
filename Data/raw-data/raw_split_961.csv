@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9601,15570533,Conti,621,Germany,Female,55.0,7,131033.76,1,0.0,1.0,not_a_number,1
+9602,15797692,Volkova,659,France,Female,33.0,7,89939.62,ERR_378,1.0,0.0,136540.09,0
+9603,15603135,Boni,634,Germany,Female,59.0,3,95727.05,1,0.0,0.0,97939.4,1
+9604,15600720,Ritchie,675,France,Male,39.0,7,0.0,2,0.0,1.0,36267.21,0
+9605,15687363,McMillan,770,France,Male,31.0,3,155047.56,2,1.0,1.0,186064.34,0
+9606,15733444,Phillips,736,France,Female,29.0,9,0.0,2,0.0,0.0,176152.7,0
+9607,15678057,Lombardi,524,France,Male,44.0,10,118569.03,2,0.0,0.0,82117.2,0
+9608,15806918,Ireland,674,France,Male,28.0,5,0.0,1,1.0,1.0,151925.25,0
+not_a_number,15638247,Boan,700,Spain,Male,44.0,9,0.0,2,1.0,0.0,142287.65,
+9610,15674833,Shao,741,France,Female,35.0,1,0.0,2,1.0,0.0,36557.55,0

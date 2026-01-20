@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6011,15814033,Milano,759,Spain,Male,38.0,1,0.0,2,1.0,0.0,20778.39,0
+6012,15783007,Parker,520,Germany,Female,45.0,1,123086.39,1,1.0,1.0,41042.4,1
+6013,15654183,Aitken,738,France,Female,26.0,3,0.0,2,1.0,0.0,67484.16,0
+6014,15609899,Obiora,548,Spain,Male,37.0,4,0.0,1,1.0,0.0,121763.68,0
+6015,15747323,Vasilyeva,535,Spain,Male,48.0,9,109472.47,1,1.0,0.0,157358.43,1
+6016,15582591,Chiabuotu,615,Spain,Male,59.0,4,155766.05,1,1.0,1.0,110275.17,0
+6017,15738835,Slater,850,Germany,Male,38.0,7,101985.81,2,0.0,99999,43801.27,-42
+6018,15782404,Hughes,487,France,Female,34.0,2,96019.5,1,0.0,0.0,9085.0,0
+6019,15697480,Menkens,731,France,Male,30.0,7,0.0,2,0.0,1.0,143086.09,0
+6020,15697045,Pisani,726,Spain,Female,35.0,9,0.0,2,0.0,1.0,100556.98,0

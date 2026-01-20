@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5191,15579548,Nicholson,735,Spain,Male,36.0,5,0.0,2,1.0,0.0,105152.17,0
+5192,15681075,Chukwualuka,682,France,Female,58.0,1,0.0,1,1.0,1.0,706.5,0
+5193,15607884,Wallace,663,France,Female,39.0,8,0.0,2,1.0,1.0,101168.9,0
+5194,15767757,Pisano,562,Spain,Female,29.0,9,120307.58,1,1.0,1.0,6795.61,0
+5195,15791550,Kelly,696,France,ERR_922,27.0,4,-9999,2,0.0,0.0,196111.35,0
+5196,15658589,Brady,850,Spain,Male,38.0,2,94652.04,1,1.0,1.0,171960.76,0
+5197,15670822,Palmer,719,France,Female,22.0,7,114415.84,1,1.0,1.0,177497.4,0
+5198,15629744,Tan,804,France,Female,71.0,,not_a_number,2,0.0,1.0,147995.96,0
+5199,15660768,L?,604,France,Male,40.0,1,84315.02,1,0.0,0.0,36209.1,0
+5200,15726310,Mordvinova,782,Spain,Female,27.0,3,0.0,2,1.0,0.0,143614.01,0

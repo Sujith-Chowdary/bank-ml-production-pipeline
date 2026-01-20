@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9561,15658409,Mao,686,France,Male,41.0,5,128876.71,3,1.0,1.0,106939.34,1
+9562,15810010,Dahlenburg,678,Germany,Male,36.0,6,118448.15,2,1.0,0.0,53172.02,0
+9563,15627027,Shih,738,France,Male,39.0,5,0.0,2,1.0,1.0,114388.98,0
+9564,15624374,Maclean,703,France,Male,28.0,9,0.0,2,0.0,1.0,2151.17,0
+9565,15720083,Fiorentino,554,Spain,Male,42.0,1,0.0,2,0.0,1.0,183492.9,0
+9566,15752294,Long,582,France,Female,38.0,9,135979.01,4,1.0,1.0,76582.95,1
+9567,15743193,Olson,644,France,Male,37.0,6,117271.8,2,1.0,0.0,104217.96,1
+9568,15696733,McKenzie,724,France,Male,29.0,4,0.0,1,1.0,0.0,8982.75,0
+INVALID,15603323,Rossi,593,France,Male,33.0,1,0.0,2,0.0,0.0,9984.4,0
+9570,15643523,Power,710,Spain,Female,30.0,10,0.0,2,1.0,0.0,19500.1,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2391,15599251,Chung,602,Germany,Male,32.0,7,184715.86,2,1.0,0.0,113781.99,0
+2392,15570004,Tsou,850,France,Male,31.0,3,0.0,2,1.0,0.0,121866.87,0
+UNKNOWN,15656912,Aitken,649,Spain,Male,51.0,4,0.0,1,1.0,1.0,150390.57,0
+2394,15657342,Dawson,850,Germany,Male,28.0,4,147972.19,1,1.0,0.0,60708.72,1
+2395,15716284,Ward,543,France,Male,43.0,9,0.0,2,1.0,1.0,78858.07,0
+2396,15672374,Pai,672,France,Male,52.0,8,170008.84,1,0.0,0.0,56407.42,1
+2397,15732476,Ifeanyichukwu,600,France,Female,27.0,3,0.0,2,0.0,1.0,125698.97,0
+2398,15747724,Briggs,671,Spain,Female,34.0,10,0.0,1,1.0,0.0,23235.38,0
+2399,15633877,Morrison,706,Spain,Female,42.0,8,95386.82,1,1.0,1.0,75732.25,0
+2400,15672516,Wall,541,Germany,Male,51.0,7,90373.28,2,1.0,0.0,179861.79,0

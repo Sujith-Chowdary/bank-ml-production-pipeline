@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5426,15595153,Tucker,644,,Female,44.0,8,106022.73,2,0.0,UNKNOWN,148727.42,0
+4250,15603135,Genovese,531,France,Male,44.0,3,0.0,2,1.0,1.0,34416.79,0
+5222,15654067,Koch,584,Spain,Female,29.0,4,0.0,2,1.0,0.0,88866.92,0
+6487,15592761,Tung,710,France,Male,40.0,5,0.0,,99999,0.0,162878.96,0
+6037,-42,West,674,France,Female,27.0,4,79144.34,1,0.0,1.0,50743.83,not_a_number
+7446,15624595,Sanders,516,France,Female,45.0,4,0.0,1,INVALID,0.0,95273.73,1
+2460,15756920,Genovesi,576,France,Male,63.0,9,70655.48,1,0.0,0.0,78955.8,1
+5027,15673223,Hou,626,France,Male,44.0,10,0.0,2,ERR_303,0.0,164287.86,0
+9752,15789339,Yen,681,France,Male,59.0,4,122781.51,-9999,0.0,1.0,140166.95,0
+7981,15654379,Taylor,497,Spain,Male,27.0,7,149400.27,1,0.0,0.0,167522.19,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7581,15781975,Rees,708,France,Male,34.0,3,0.0,ERR_295,not_a_number,1.0,121457.88,1
+7582,15700511,Hanson,708,Germany,Male,42.0,9,176702.36,2,1.0,1.0,104804.74,0
+7583,15770255,Onwughara,797,Germany,Female,33.0,10,83555.58,1,0.0,0.0,69767.14,0
+7584,15643574,Odinakachukwu,682,France,Male,26.0,8,0.0,###,1.0,0.0,178373.43,0
+7585,15595010,Huang,694,Spain,Female,ERR_417,9,0.0,2,0.0,ERR_822,99924.04,0
+7586,15580579,Trevisani,490,France,Female,40.0,1,0.0,1,1.0,1.0,49594.19,1
+7587,15748532,Dale,828,Spain,Male,42.0,10,0.0,1,1.0,1.0,186071.14,0
+7588,15773789,Pavlova,594,Spain,Female,38.0,7,96858.35,1,1.0,0.0,77511.45,0
+7589,15600027,Meng,579,Spain,Male,33.0,1,ERR_606,2,1.0,1.0,54816.57,0
+-42,INVALID,Dean,723,France,Female,35.0,0,0.0,2,0.0,1.0,61290.99,0

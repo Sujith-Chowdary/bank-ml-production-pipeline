@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4141,15762048,Yuan,841,Germany,Female,33.0,7,154969.79,2,1.0,1.0,99505.75,0
+4142,15790596,Moran,850,Spain,Male,39.0,0,141829.67,1,1.0,1.0,92748.16,0
+4143,15609623,McConnell,637,France,Female,63.0,5,0.0,1,1.0,0.0,28092.77,1
+4144,15711901,Iheatu,500,France,Male,45.0,2,109162.82,1,1.0,1.0,126145.08,0
+4145,,Giordano,655,France,Male,44.0,8,87471.63,1,0.0,1.0,188593.98,-9999
+4146,15729018,Alexander,666,France,Female,33.0,2,147229.65,1,1.0,1.0,56410.17,0
+4147,15698246,Gordon,658,France,Female,24.0,2,0.0,2,1.0,1.0,84694.49,0
+4148,15712409,Tang,749,Germany,INVALID,66.0,6,182532.23,2,1.0,ERR_185,195429.92,0
+4149,15758306,T'an,654,France,Male,32.0,6,0.0,2,1.0,1.0,137898.57,0
+4150,15621435,Davies,623,France,Female,39.0,1,160903.2,1,0.0,0.0,78774.36,0

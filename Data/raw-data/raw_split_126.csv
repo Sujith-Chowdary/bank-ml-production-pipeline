@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+not_a_number,15702789,,548,ERR_257,Male,32.0,5,175214.71,1,1.0,1.0,155165.61,0
+1252,,McGregor,588,Germany,Female,UNKNOWN,10,125534.51,1,1.0,0.0,121504.18,1
+1253,15658306,Lo,ERR_299,France,Male,68.0,4,INVALID,1,1.0,INVALID,61569.07,0
+1254,99999,Chu,499,Germany,Female,INVALID,4,126817.65,2,1.0,0.0,99999,0
+1255,15610383,Dumetolisa,628,France,Female,46.0,1,-9999,4,99999,0.0,not_a_number,1
+1256,15615032,Peng,624,Spain,Male,46.0,3,0.0,2,1.0,1.0,62825.03,0
+1257,15781989,Drake-Brockman,733,France,Male,42.0,9,120094.93,1,1.0,0.0,184056.45,0
+1258,15647402,Wan,628,France,Female,38.0,3,0.0,2,1.0,1.0,48924.73,0
+1259,15740494,Cameron,633,France,Female,33.0,3,0.0,2,1.0,0.0,191111.02,0
+1260,15701265,Tretiakov,559,Germany,Female,36.0,1,104356.94,2,0.0,1.0,54184.06,0

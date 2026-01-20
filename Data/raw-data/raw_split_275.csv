@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2741,15787699,Burke,650,Germany,Male,34.0,4,142393.11,1,1.0,1.0,11276.48,0
+2742,15687738,Nwagugheuzo,535,France,Female,38.0,8,0.0,2,1.0,0.0,136620.64,0
+2743,15576126,Young,649,France,Female,41.0,2,125785.23,1,1.0,1.0,70523.92,0
+2744,15658889,Watson,689,France,Male,22.0,4,136444.25,1,1.0,0.0,51980.25,1
+2745,15667046,Tseng,694,Spain,Male,38.0,7,121527.4,1,1.0,0.0,113481.02,0
+2746,15669957,Drake,655,Germany,Male,52.0,9,144696.75,1,1.0,1.0,49025.79,0
+2747,15655794,Hanna,620,France,Male,36.0,8,0.0,2,1.0,1.0,,0
+2748,15599829,Padovesi,not_a_number,France,Female,-9999,10,0.0,2,1.0,1.0,25161.61,0
+2749,15753332,Loftus,401,Germany,Male,48.0,8,128140.17,1,1.0,0.0,175753.55,1
+2750,15671124,Buccho,599,France,Male,25.0,6,120383.41,1,1.0,1.0,24903.09,0

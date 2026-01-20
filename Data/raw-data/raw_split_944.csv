@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9431,15591980,Hill,753,France,Male,33.0,5,122568.05,2,1.0,1.0,82820.85,0
+9432,15598948,DeRose,523,Spain,Female,24.0,5,172231.93,1,0.0,1.0,155144.12,0
+9433,15574142,Chuang,458,Germany,Female,28.0,2,171932.26,2,1.0,1.0,9578.24,0
+9434,15582903,Edwards,643,France,Male,39.0,7,0.0,2,1.0,1.0,170392.59,0
+9435,15634949,Rodriguez,,Spain,Female,34.0,99999,0.0,2,0.0,0.0,3946.29,0
+9436,15635752,Lo,685,Germany,Male,38.0,4,111798.06,2,1.0,1.0,102184.66,0
+9437,15771000,Powell,684,France,Male,38.0,4,0.0,3,1.0,0.0,75609.84,0
+9438,15804864,Chu,670,France,Female,27.0,5,79336.61,1,1.0,1.0,26170.08,0
+9439,15641175,Munro,701,Germany,Male,63.0,3,120916.52,3,0.0,0.0,144727.45,1
+9440,15692226,Onwumelu,705,France,Female,31.0,3,142905.51,1,1.0,1.0,58134.97,0

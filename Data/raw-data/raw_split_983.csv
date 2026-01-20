@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9821,15762762,Onyekachukwu,648,Germany,Female,45.0,5,118886.55,1,0.0,0.0,51636.7,0
+9822,15629793,ERR_611,652,Spain,Male,28.0,8,156823.7,2,1.0,0.0,198251.52,0
+9823,15781298,Hughes,808,Germany,Male,39.0,3,124216.93,1,0.0,1.0,171442.36,0
+9824,15622658,Lai,551,France,Female,26.0,ERR_261,144258.52,1,1.0,0.0,49778.79,0
+9825,15658980,Matthews,711,Germany,Male,26.0,9,128793.63,1,1.0,0.0,19262.05,0
+9826,15701936,Bell,467,Germany,Male,28.0,10,126315.26,1,1.0,0.0,32349.29,1
+9827,15686917,Tu,789,Spain,Female,40.0,4,0.0,2,1.0,0.0,137402.27,0
+9828,15807312,Hsia,602,Spain,Male,33.0,5,0.0,2,0.0,1.0,64038.34,0
+9829,15574523,Cheng,576,France,Male,39.0,1,0.0,2,1.0,1.0,68814.23,0
+9830,15724200,Cheng,584,France,Male,38.0,1,115341.55,1,0.0,1.0,173632.92,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3681,15604576,Eiland,850,Spain,Male,22.0,3,0.0,1,1.0,1.0,144385.54,0
+3682,15666270,Omeokachie,676,France,Female,40.0,2,147803.48,1,1.0,0.0,95181.06,1
+3683,15572626,Mackenzie,620,Spain,Male,44.0,8,0.0,2,1.0,1.0,15627.51,0
+3684,15727197,Pinto,576,France,Female,52.0,9,170228.59,2,0.0,0.0,148477.57,1
+3685,15714006,Gardener,482,France,Female,35.0,2,133111.73,1,0.0,1.0,79957.95,0
+3686,15642137,Fang,695,Spain,Female,39.0,5,0.0,2,0.0,0.0,102763.69,0
+3687,-42,Cattaneo,706,France,Male,18.0,2,176139.5,2,1.0,0.0,129654.22,0
+3688,15626806,Labrador,668,France,Female,32.0,2,0.0,2,1.0,1.0,40652.33,0
+3689,15662578,Dettmann,679,Germany,Male,35.0,1,110245.13,1,1.0,1.0,178291.09,0
+3690,15790829,Gibson,703,France,Female,45.0,5,0.0,2,1.0,0.0,131906.44,0

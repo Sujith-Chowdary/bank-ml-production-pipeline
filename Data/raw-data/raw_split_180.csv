@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1791,15625641,Forbes,697,Germany,Female,74.0,3,108071.36,2,,1.0,INVALID,0
+1792,15776467,De Salis,702,Spain,Female,35.0,8,14262.8,2,1.0,0.0,54689.16,0
+1793,15746451,Barry,686,Spain,Male,41.0,7,102749.72,1,0.0,1.0,194913.86,0
+1794,15777922,Afamefuna,629,Spain,Male,36.0,1,161757.87,2,1.0,1.0,146371.72,0
+1795,15606841,Ibbott,823,France,Male,38.0,1,0.0,-9999,ERR_804,0.0,,0
+1796,15757648,Marshall,683,Germany,Female,35.0,5,95698.79,1,0.0,1.0,182566.76,0
+1797,15677173,Law,555,France,Male,37.0,9,124969.13,1,1.0,0.0,60194.05,0
+1798,15764170,Pinto,647,Germany,Male,44.0,4,93960.35,1,1.0,0.0,36579.53,1
+1799,15610446,Chinedum,714,France,Female,51.0,4,88308.87,3,0.0,0.0,5862.53,1
+1800,15612776,McKay,850,Spain,Female,39.0,10,0.0,2,1.0,1.0,143030.09,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6891,15673877,Murray,490,France,,39.0,1,0.0,3,1.0,99999,171060.01,1
+6892,15760865,Fan,754,Germany,Female,48.0,7,141819.02,1,1.0,0.0,93550.53,1
+6893,15705009,Cartwright,649,France,Female,56.0,8,156974.26,1,1.0,0.0,89405.26,1
+6894,15657540,Cremonesi,578,France,Male,50.0,5,151215.34,2,1.0,0.0,169804.4,0
+6895,15707441,White,690,Spain,Male,26.0,8,116318.23,not_a_number,1.0,1.0,83253.05,0
+6896,15694765,,UNKNOWN,Germany,Male,49.0,6,113882.33,1,1.0,0.0,195813.81,1
+6897,15649086,Patterson,596,France,Male,42.0,7,0.0,2,1.0,1.0,121568.37,0
+6898,15650488,Bromley,492,France,Female,48.0,6,127253.98,,1.0,1.0,92144.09,ERR_138
+6899,15676707,Doherty,575,Spain,Male,,2,100062.39,1,0.0,0.0,126307.25,0
+6900,15700263,Ifeatu,569,France,,66.0,2,0.0,1,1.0,0.0,130784.2,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2671,15760446,Pagnotto,598,France,Female,64.0,9,0.0,1,0.0,1.0,13181.37,1
+2672,not_a_number,Castella,799,Spain,Male,35.0,7,0.0,99999,0.0,1.0,140780.8,0
+not_a_number,15630920,Du Cane,ERR_251,France,Male,34.0,2,154485.74,-42,0.0,0.0,78560.64,0
+2674,15574910,Ferguson,601,France,Male,50.0,2,115625.07,1,1.0,0.0,185855.21,0
+2675,15756472,Odinakachukwu,804,France,Male,25.0,7,108396.67,1,1.0,0.0,128276.95,not_a_number
+2676,15682890,Woronoff,745,Germany,Male,38.0,5,65095.41,2,1.0,1.0,140197.42,0
+2677,15641994,Meng,667,Germany,Male,43.0,1,103018.45,1,1.0,0.0,32462.39,1
+2678,15733297,Sinclair,518,France,Female,38.0,,84764.79,1,1.0,1.0,ERR_596,0
+2679,15767793,Hsu,819,France,Female,38.0,10,0.0,2,1.0,0.0,30498.7,ERR_132
+2680,15725698,Panicucci,520,Spain,Female,35.0,4,115680.81,1,1.0,1.0,90280.7,0

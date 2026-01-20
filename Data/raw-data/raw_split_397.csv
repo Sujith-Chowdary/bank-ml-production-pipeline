@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3961,15616811,MacDonald,535,France,Male,47.0,0,160729.1,1,0.0,1.0,145986.35,0
+3962,15610781,Watt,702,France,Female,29.0,10,,1,1.0,0.0,88550.28,0
+3963,15600911,Mbadiwe,712,France,Male,33.0,2,182888.08,1,1.0,0.0,3061.0,0
+3964,15706764,Chuang,607,France,Male,31.0,99999,0.0,2,1.0,ERR_747,43196.5,0
+3965,15714981,Sabbatini,476,France,Male,37.0,4,0.0,1,1.0,1.0,55775.84,1
+3966,15775892,Caldwell,748,Spain,Female,23.0,8,85600.08,1,0.0,0.0,134077.71,0
+3967,15782778,Ewers,815,France,Male,35.0,4,0.0,2,0.0,1.0,198490.33,0
+3968,15786643,Tsao,602,France,Male,32.0,10,0.0,2,1.0,1.0,116052.92,0
+3969,15595657,Hannam,649,Germany,Male,40.0,4,95001.33,1,0.0,1.0,123202.99,0
+3970,15690744,Wood,551,Spain,Male,UNKNOWN,2,113873.22,1,1.0,1.0,85129.77,1

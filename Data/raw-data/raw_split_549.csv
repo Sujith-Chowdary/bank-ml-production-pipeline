@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5481,15659094,Ojiofor,765,Germany,Female,34.0,8,136729.51,2,0.0,0.0,47058.21,0
+5482,15606397,Cameron,577,Germany,Female,44.0,1,152086.15,1,0.0,1.0,44719.5,1
+5483,15642619,Mayne,603,Spain,Male,46.0,2,0.0,2,1.0,0.0,174478.54,0
+ERR_746,15666032,Mancini,568,Spain,Male,28.0,1,127289.28,,99999,0.0,45611.51,0
+5485,15595842,Paramor,748,Germany,Male,45.0,2,119852.01,1,0.0,0.0,73853.94,1
+5486,15753837,Young,573,Spain,Male,38.0,4,0.0,2,1.0,1.0,196517.43,0
+,15783882,Daly,not_a_number,Spain,Female,41.0,5,0.0,2,0.0,1.0,92914.67,ERR_380
+5488,15799790,Carter,763,France,Male,35.0,9,0.0,1,1.0,1.0,31372.91,0
+5489,15628155,Dike,410,France,Female,35.0,7,117183.74,1,1.0,1.0,109733.73,0
+5490,15703778,Hughes,728,France,Male,33.0,8,129907.63,1,0.0,1.0,36083.96,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4061,15593250,Hsiao,,France,Female,29.0,4,,ERR_318,1.0,0.0,44904.26,0
+4062,15722010,Clancy,not_a_number,Spain,Male,,6,0.0,1,1.0,0.0,10625.91,0
+4063,15800083,Macdonald,559,France,Male,45.0,8,24043.45,1,0.0,1.0,169781.45,1
+4064,15575691,Palerma,689,France,Female,58.0,5,0.0,2,0.0,1.0,49848.86,0
+4065,15689886,Holden,626,Germany,Male,39.0,10,132287.92,3,1.0,1.0,51467.92,1
+4066,15809838,Moore,697,Spain,Male,30.0,1,0.0,2,0.0,0.0,735.79,0
+4067,15736154,Gallo,823,France,Female,44.0,1,0.0,2,0.0,1.0,182495.7,0
+4068,15767391,Otutodilinna,565,Germany,Female,32.0,4,90322.99,2,0.0,1.0,118740.37,0
+4069,15704910,Rios,631,Spain,Male,23.0,3,0.0,2,1.0,0.0,13813.24,0
+not_a_number,15656613,McGregor,646,France,Female,34.0,3,-42,1,not_a_number,0.0,130500.65,0

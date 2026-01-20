@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9641,15647203,Gebhart,750,France,Female,35.0,3,0.0,1,1.0,0.0,191520.5,0
+9642,15651103,Fedorov,99999,France,Male,,9,0.0,2,1.0,1.0,95686.6,0
+9643,15579820,Robertson,704,Spain,Male,38.0,6,106687.76,1,1.0,0.0,173776.5,0
+9644,15709354,Tudawali,521,France,Female,41.0,2,0.0,2,1.0,1.0,113089.43,0
+9645,15728480,Iloerika,452,France,Female,35.0,8,0.0,2,1.0,1.0,149614.81,0
+9646,15641091,Onyemauchechukwu,695,France,Female,31.0,5,106089.2,1,0.0,0.0,99537.68,0
+9647,15603111,Muir,850,Spain,Male,71.0,10,69608.14,1,1.0,0.0,97893.4,1
+9648,15679693,Walker,625,France,Male,31.0,5,0.0,2,0.0,1.0,90.07,0
+9649,15797190,Charlton,608,Germany,Female,40.0,7,96202.32,1,0.0,0.0,161154.85,0
+9650,15788025,Tseng,715,France,Female,38.0,0,0.0,2,1.0,1.0,332.81,0

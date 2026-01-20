@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7011,15585892,Zakharov,639,France,Female,35.0,8,0.0,1,0.0,0.0,164453.98,0
+7012,15609356,Chimaraoke,697,France,Female,25.0,1,0.0,2,0.0,0.0,87803.32,0
+not_a_number,15728474,Small,850,Spain,Male,44.0,8,0.0,2,1.0,1.0,183617.32,0
+7014,15658475,McGregor,748,France,Female,34.0,8,0.0,2,1.0,0.0,,0
+7015,15692408,Brown,463,Spain,Female,35.0,2,0.0,2,1.0,1.0,1950.93,0
+7016,15683168,Frederickson,572,France,Female,30.0,6,0.0,1,0.0,1.0,175025.27,0
+7017,15790254,Wood,741,Spain,Male,50.0,1,78737.61,1,1.0,1.0,13018.96,0
+7018,15767729,Smith,646,Spain,Male,25.0,5,182876.88,2,1.0,1.0,42537.59,1
+7019,15768600,Harris,805,Germany,Male,50.0,9,130023.38,1,1.0,0.0,62989.82,1
+7020,15699839,Hall,637,France,Male,36.0,2,152606.82,1,1.0,1.0,71692.8,0

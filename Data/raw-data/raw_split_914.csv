@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9131,15790599,Yin,756,Germany,Female,39.0,5,149363.12,2,1.0,1.0,109098.39,0
+9132,15737705,Avdeyeva,775,France,Female,27.0,4,152309.37,1,1.0,0.0,104112.0,0
+9133,15737194,Tu,635,France,Female,33.0,5,0.0,2,1.0,0.0,122949.71,0
+9134,15726776,Donnelly,705,Spain,Male,36.0,1,111629.29,1,1.0,1.0,21807.16,0
+9135,15804357,Loggia,481,France,Male,40.0,3,0.0,1,1.0,1.0,32319.93,0
+9136,15664432,Chao,727,Spain,Female,49.0,7,96296.78,1,1.0,0.0,190457.87,1
+9137,15688984,Belonwu,595,France,Male,20.0,4,95830.43,1,1.0,0.0,177738.98,0
+9138,15707025,Welch,535,France,Female,38.0,0,,1,1.0,0.0,80425.65,0
+9139,15771668,Henderson,578,France,Male,59.0,10,185966.64,99999,0.0,-9999,9445.42,1
+9140,,Yobanna,597,France,Female,29.0,5,0.0,2,1.0,1.0,174825.57,0

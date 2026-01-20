@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3391,15618213,Nnanna,674,France,Female,32.0,7,85757.93,1,1.0,1.0,95481.0,0
+3392,15780411,Norris,570,France,Female,46.0,3,0.0,2,0.0,0.0,820.46,0
+3393,15725429,Vincent,623,Germany,Male,33.0,8,96759.42,1,1.0,1.0,174777.98,0
+3394,15600626,Bradley,710,France,Male,30.0,ERR_818,0.0,2,1.0,1.0,8991.17,0
+3395,15668460,Bellucci,466,France,Male,29.0,ERR_851,0.0,,1.0,1.0,2797.27,0
+3396,15576263,Clements,759,France,Female,22.0,5,0.0,1,1.0,0.0,22303.17,0
+3397,15720354,Knowles,581,France,Male,71.0,4,0.0,2,1.0,1.0,197562.08,0
+3398,15691624,Chidiebere,820,France,Male,33.0,2,132150.26,2,1.0,0.0,23067.97,0
+3399,15793196,Kelly,759,France,Male,41.0,9,0.0,2,0.0,1.0,190294.12,0
+3400,15633352,Okwukwe,628,France,Female,31.0,6,175443.75,1,1.0,0.0,113167.17,1

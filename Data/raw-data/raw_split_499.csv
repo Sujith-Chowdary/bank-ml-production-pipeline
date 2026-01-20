@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4981,15740406,Padovesi,628,Germany,Male,38.0,10,113525.84,1,1.0,0.0,46044.48,1
+4982,15768137,Bray,667,Spain,Female,23.0,6,136100.69,2,0.0,0.0,169669.33,1
+4983,15569120,Lucas,615,France,Male,30.0,7,0.0,2,1.0,1.0,156346.84,0
+4984,15723721,Tinline,543,France,Male,30.0,4,140916.81,1,1.0,0.0,157711.18,0
+4985,15777122,Esomchi,553,France,Female,31.0,4,0.0,2,1.0,1.0,89087.4,0
+4986,15742681,Liao,554,Germany,Male,26.0,4,121365.39,1,1.0,1.0,8742.36,0
+4987,15582090,Iroawuchi,684,Spain,Female,36.0,4,0.0,1,1.0,0.0,117038.96,0
+4988,15711254,Retana,452,France,Female,35.0,7,0.0,2,1.0,0.0,164241.67,0
+4989,15775067,Fang,606,France,Male,47.0,3,93578.68,2,0.0,1.0,137720.56,1
+4990,15602851,Ozioma,629,France,Male,40.0,9,0.0,1,1.0,0.0,106.67,0

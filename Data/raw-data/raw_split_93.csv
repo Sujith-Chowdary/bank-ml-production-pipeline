@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+921,15797748,Lu,729,France,Male,44.0,5,0.0,2,0.0,1.0,9200.54,0
+922,15684395,Chiawuotu,609,Spain,Male,UNKNOWN,-9999,0.0,1,1.0,0.0,22447.85,1
+923,15753337,Yeates,555,France,Male,51.0,5,0.0,3,1.0,0.0,189122.89,1
+924,15601026,Gallagher,572,Germany,Female,19.0,1,138657.08,1,1.0,1.0,16161.82,0
+925,15658485,Heath,785,France,Female,34.0,9,70302.48,1,1.0,1.0,68600.36,0
+926,15636731,Ts'ai,714,Germany,Female,36.0,1,101609.01,2,1.0,1.0,447.73,0
+927,15628303,Thurgood,738,Spain,Male,35.0,3,0.0,1,1.0,1.0,15650.73,0
+928,15633461,Pai,639,Germany,Male,38.0,5,130170.82,1,1.0,,149599.62,0
+929,15677135,Lorenzo,520,Germany,Male,61.0,8,133802.29,2,1.0,1.0,90304.01,0
+930,15590876,Knupp,764,France,Female,24.0,7,106234.02,1,0.0,0.0,115676.38,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9361,15671934,Veale,552,Germany,Male,39.0,INVALID,132906.88,###,0.0,1.0,149384.43,0
+9362,15641773,Browne,580,Germany,Male,45.0,2,179334.83,2,1.0,1.0,169303.65,0
+9363,15701972,Parsons,684,France,Male,35.0,3,137179.39,1,1.0,1.0,37264.11,0
+9364,15749114,Bailey,634,Spain,Male,35.0,3,0.0,2,1.0,1.0,19515.48,0
+9365,15780362,Ferrari,607,France,Female,49.0,9,119960.29,2,1.0,0.0,103068.22,0
+,15753229,Genovese,802,France,Male,29.0,9,127414.55,1,1.0,1.0,134459.12,0
+9367,15656009,McIntyre,736,France,Female,36.0,6,0.0,1,1.0,0.0,70496.66,0
+9368,15785024,Warner,629,France,Female,40.0,9,137409.19,1,1.0,0.0,175877.7,1
+9369,15670492,Gordon,737,France,Male,28.0,8,0.0,2,1.0,0.0,106390.01,0
+9370,15795458,McMillan,718,Spain,Female,39.0,2,0.0,1,1.0,1.0,52138.49,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+81,15706021,Buley,665,France,Female,34.0,1,96645.54,2,0.0,0.0,171413.66,0
+82,15663706,Leonard,777,France,Female,32.0,2,0.0,-9999,1.0,0.0,136458.19,1
+83,-42,Mills,543,France,Female,36.0,3,0.0,2,0.0,0.0,26019.59,not_a_number
+84,15701164,Onyeorulu,506,France,Female,34.0,4,90307.62,1,1.0,1.0,159235.29,0
+85,15738751,Beit,493,France,Female,46.0,4,0.0,2,1.0,0.0,1907.66,0
+86,15805254,Ndukaku,652,Spain,Female,75.0,10,0.0,2,1.0,1.0,114675.75,0
+87,15762418,Gant,750,Spain,Male,22.0,3,121681.82,1,1.0,0.0,128643.35,1
+88,15668309,Rowley,729,France,Male,30.0,9,0.0,2,ERR_468,0.0,151869.35,0
+89,15622897,Sharpe,646,France,Female,ERR_142,4,0.0,3,1.0,0.0,93251.42,1
+90,15767954,Osborne,635,Germany,Female,28.0,3,81623.67,2,1.0,1.0,156791.36,0

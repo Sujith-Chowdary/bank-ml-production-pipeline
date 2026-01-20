@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9231,15768465,Sheppard,582,Germany,Male,35.0,8,121309.17,2,1.0,1.0,28750.67,0
+9232,15767781,Godfrey,648,France,Male,38.0,10,82697.28,1,1.0,0.0,74846.67,0
+9233,15635364,Gray,618,France,Female,49.0,9,44301.43,3,1.0,1.0,89729.3,1
+9234,15722004,Hsiung,543,France,Female,31.0,4,138317.94,1,0.0,0.0,61843.73,0
+9235,15766044,Cameron,642,Germany,Male,49.0,4,120688.61,1,1.0,0.0,24770.22,1
+9236,15586680,Fleming,462,France,Male,27.0,4,176913.52,1,1.0,0.0,80587.27,0
+9237,15635388,Austin,640,Spain,Male,47.0,6,89047.14,1,1.0,0.0,116286.25,0
+9238,15655175,Wallace,740,Germany,Male,40.0,4,114318.78,2,1.0,0.0,129333.69,1
+-9999,15639133,Ku,773,France,Female,50.0,4,0.0,,1.0,0.0,not_a_number,0
+9240,15799653,Fiorentino,583,Germany,Female,32.0,7,94753.55,2,1.0,1.0,18149.03,0

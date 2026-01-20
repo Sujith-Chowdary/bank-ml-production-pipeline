@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4271,15741275,Yuan,623,France,Female,57.0,7,71481.79,2,1.0,1.0,84421.34,0
+4272,15707132,Yudin,465,France,Male,33.0,5,0.0,2,0.0,1.0,78698.09,0
+4273,15600708,Calabresi,640,Spain,Female,34.0,3,77826.8,1,1.0,1.0,168544.85,0
+4274,15804787,Onyemauchechukwu,562,France,Male,75.0,5,87140.85,1,1.0,1.0,39351.64,0
+4275,15596060,Martin,-42,ERR_739,Female,42.0,0,132002.7,1,0.0,1.0,28204.98,1
+4276,15763895,Hung,536,France,Male,32.0,7,178011.5,2,1.0,0.0,22375.14,0
+4277,15623478,Maslova,670,Germany,Female,32.0,4,102954.68,2,0.0,1.0,134942.45,0
+4278,15797910,Zetticci,775,Germany,Male,51.0,2,123783.25,1,1.0,1.0,134901.57,0
+4279,15577751,Pisano,not_a_number,Germany,Male,30.0,4,101802.67,1,0.0,0.0,8693.8,0
+4280,15781777,Sutherland,604,France,Male,33.0,3,148659.48,1,0.0,0.0,42437.75,0

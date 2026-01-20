@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8111,15751524,Chigozie,677,Germany,Female,36.0,10,68806.84,1,1.0,0.0,33075.24,0
+8112,15670552,Peavy,560,France,Female,31.0,3,115141.18,1,1.0,0.0,39806.75,0
+8113,15623966,Yermakov,578,France,Female,35.0,2,0.0,2,0.0,1.0,26389.92,0
+8114,15752193,Burton,421,Spain,Male,34.0,6,90723.36,1,1.0,1.0,12162.76,0
+8115,15790247,Costa,ERR_560,Germany,Female,49.0,,151249.45,2,1.0,1.0,167237.94,0
+8116,15700752,Pugliesi,545,France,Female,32.0,6,0.0,2,1.0,1.0,52067.37,0
+8117,15777901,Lindell,640,Germany,Female,43.0,9,94752.49,1,1.0,0.0,184006.36,1
+8118,15639117,Sorenson,624,Spain,Female,34.0,6,0.0,1,1.0,ERR_121,582.59,1
+8119,15720203,Arcuri,577,Spain,Male,28.0,7,0.0,1,1.0,0.0,143274.41,0
+8120,15586236,Banks,704,France,Male,31.0,5,132084.66,3,1.0,1.0,54474.48,1

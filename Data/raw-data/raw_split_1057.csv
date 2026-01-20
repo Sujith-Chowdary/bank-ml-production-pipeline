@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5633,15591091,Goering,644,France,Male,44.0,ERR_981,73348.56,1,1.0,0.0,157166.79,1
+7971,ERR_732,Ch'eng,850,France,Male,30.0,6,86449.39,1,1.0,1.0,188809.23,0
+1050,15705860,McKenzie,631,Germany,Male,40.0,3,107949.45,1,1.0,0.0,52449.62,1
+8042,15701439,Fanucci,698,Spain,Female,50.0,1,0.0,4,1.0,0.0,88566.9,1
+3211,15733964,Russo,606,Spain,Female,ERR_235,1,109330.06,1,1.0,1.0,75860.01,0
+2166,15585041,Ainsworth,511,France,Male,33.0,7,0.0,2,0.0,not_a_number,158313.87,0
+5422,15757661,Trevisano,589,France,Female,39.0,,0.0,2,0.0,0.0,,0
+2081,15813412,Barlow,721,France,Female,55.0,3,44020.89,1,1.0,0.0,65864.4,1
+7274,15671582,John,660,Spain,Male,38.0,6,109869.32,1,,1.0,154641.91,0
+8377,15704657,Denman,99999,France,Male,39.0,3,72647.64,1,1.0,ERR_499,41777.9,1

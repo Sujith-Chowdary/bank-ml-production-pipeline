@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+10000,15628319,Walker,792,France,Female,28.0,4,130142.79,1,1.0,0.0,38190.78,0
+10000,15628319,Walker,792,France,Female,28.0,4,130142.79,1,1.0,0.0,38190.78,0
+2767,15617991,Ibragimova,705,France,Male,30.0,1,0.0,1,1.0,1.0,181300.32,0
+708,15773809,Campbell,620,France,Male,42.0,4,0.0,2,1.0,0.0,6232.31,0
+4874,15726774,Sinclair,581,France,Male,37.0,7,0.0,2,1.0,1.0,74320.75,0
+839,15585888,Nwokezuike,-42,Spain,Female,48.0,3,0.0,1,0.0,1.0,30730.95,1
+1047,15644200,Hamilton,807,Spain,Female,42.0,1,0.0,1,1.0,0.0,16500.66,1
+8609,15649060,Chien,727,Germany,Female,31.0,3,82729.47,2,1.0,0.0,60212.51,0
+4679,15589147,Frolov,580,Spain,Male,61.0,8,125921.37,1,-42,1.0,94677.83,0
+6448,15614834,Long,619,Spain,Female,31.0,3,141751.82,1,0.0,1.0,61531.86,0

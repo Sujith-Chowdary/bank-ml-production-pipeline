@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2331,15806332,Le Gallienne,484,Spain,Female,39.0,5,0.0,2,1.0,1.0,175224.12,0
+2332,15614929,Cheng,508,Germany,Male,28.0,0,96213.82,2,1.0,0.0,147913.56,0
+2333,15695492,P'eng,439,France,Female,29.0,6,156569.43,1,1.0,0.0,180598.66,0
+2334,15635972,Lloyd,484,Spain,Male,36.0,8,0.0,2,1.0,0.0,186136.48,0
+2335,15616380,Wheeler,803,Spain,Female,37.0,1,0.0,2,0.0,0.0,7455.2,0
+2336,15581440,Christie,724,Germany,Female,48.0,6,110463.25,2,1.0,1.0,80552.11,1
+2337,15654390,He,640,France,Male,33.0,7,154575.76,1,1.0,0.0,25722.28,1
+2338,15660688,King,701,Spain,Female,35.0,9,0.0,2,0.0,0.0,170996.86,0
+2339,15597957,Favors,537,France,Male,37.0,3,0.0,2,-9999,1.0,20603.32,0
+2340,15647975,Vida,651,Germany,Male,26.0,5,147037.32,1,0.0,0.0,141763.26,0

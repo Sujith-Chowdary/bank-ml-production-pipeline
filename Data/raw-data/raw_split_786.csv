@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7851,15679663,Chiazagomekpere,488,France,Female,36.0,0,0.0,2,1.0,0.0,136675.22,0
+7852,15651581,Lavrentyev,758,Germany,Male,68.0,6,112595.85,1,1.0,0.0,35865.44,1
+7853,15596379,Wallace,743,Germany,Male,39.0,3,119695.75,1,0.0,1.0,26136.13,0
+7854,15746674,Miller,730,France,Female,not_a_number,7,0.0,1,1.0,0.0,-9999,1
+7855,not_a_number,Bazhenov,746,Spain,Male,49.0,7,0.0,2,,1.0,-42,0
+7856,15663808,Ifesinachi,666,Germany,Female,59.0,8,152614.51,2,1.0,,188782.3,0
+7857,15598521,Ma,580,Germany,Female,33.0,7,131647.01,2,0.0,0.0,79775.19,0
+7858,15621457,Chu,850,France,Male,27.0,6,96654.72,2,0.0,0.0,152740.16,0
+7859,15764726,Kerr,563,France,Male,22.0,3,137583.04,1,0.0,1.0,5791.85,0
+7860,15646374,Wynne,766,Germany,Female,28.0,3,62717.84,2,1.0,1.0,13182.43,0

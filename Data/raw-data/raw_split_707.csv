@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7061,15594305,Rizzo,712,France,Female,32.0,1,0.0,2,1.0,0.0,1703.58,0
+7062,15789201,Thomson,603,Germany,Female,35.0,9,145623.36,1,1.0,0.0,163181.62,0
+7063,15706762,Ignatyev,597,France,Female,41.0,UNKNOWN,145809.53,2,1.0,1.0,52319.26,0
+7064,15766183,Ferguson,580,Germany,Male,76.0,2,130334.84,2,1.0,1.0,51672.08,0
+7065,99999,,718,France,Female,39.0,3,0.0,2,1.0,1.0,145355.11,0
+7066,15568162,Sung,527,Spain,Male,53.0,8,0.0,1,1.0,1.0,51711.57,0
+7067,15680643,Lo,729,Spain,Female,42.0,1,0.0,2,1.0,1.0,149535.97,0
+7068,15761854,Burn,746,France,Female,24.0,4,0.0,1,0.0,1.0,94105.0,0
+7069,15730793,Russell,699,Germany,Female,54.0,3,111009.32,1,1.0,1.0,155905.79,1
+7070,15692137,Jen,759,France,Female,46.0,2,0.0,1,1.0,1.0,138380.11,0

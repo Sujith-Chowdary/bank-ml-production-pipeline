@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7151,15691150,Ku,699,France,Female,32.0,4,110559.46,not_a_number,1.0,1.0,###,
+7152,15608688,Andreyeva,442,France,Male,34.0,4,0.0,2,1.0,0.0,68343.08,0
+7153,15737998,Cheng,529,France,Male,46.0,8,0.0,1,0.0,0.0,126511.94,1
+7154,15734649,Hsia,574,Spain,Male,36.0,3,0.0,2,1.0,1.0,8559.66,0
+7155,15659100,Lane,605,France,Male,33.0,9,128152.82,1,0.0,0.0,147822.81,0
+7156,15609070,Findlay,515,Germany,Male,45.0,7,120961.5,3,1.0,1.0,39288.11,1
+7157,15650313,Okonkwo,632,ERR_830,Male,not_a_number,###,129472.33,1,1.0,1.0,85179.48,0
+7158,15627699,Pirogova,558,France,Male,32.0,10,105000.23,1,1.0,0.0,190019.61,0
+7159,15591010,McDonald,434,Germany,Male,55.0,8,109339.17,2,1.0,0.0,96405.88,1
+7160,15798895,Okonkwo,525,France,Female,59.0,6,55328.4,1,1.0,0.0,not_a_number,1

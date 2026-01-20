@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7991,15812272,Robertson,664,Spain,ERR_714,32.0,5,133705.74,1,0.0,0.0,134455.84,0
+7992,15787710,Tikhonov,427,Spain,Female,39.0,9,0.0,2,1.0,0.0,28368.37,0
+7993,15614137,MacDonald,685,France,Female,40.0,7,0.0,2,1.0,0.0,103898.59,0
+7994,15754494,Ah Mouy,585,France,Female,33.0,4,152805.05,1,1.0,0.0,63239.65,0
+7995,15713440,Barese,519,Germany,Female,21.0,1,151701.45,3,1.0,1.0,170138.68,1
+7996,15803479,Winter-Irving,708,France,Female,67.0,1,0.0,2,0.0,1.0,3837.08,0
+7997,15709639,Wilson,717,France,Female,22.0,5,112465.06,1,1.0,1.0,92977.75,0
+7998,15601719,Fiorentino,465,Germany,Male,24.0,6,156007.09,1,1.0,0.0,191368.37,0
+7999,15772482,Iloerika,829,Germany,Male,28.0,3,132405.52,3,1.0,0.0,104889.2,1
+8000,15591489,Davison,826,France,Male,26.0,5,142662.68,1,0.0,0.0,60285.3,0

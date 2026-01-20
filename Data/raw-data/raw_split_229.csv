@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2281,15630113,Ricci,732,France,Male,36.0,7,0.0,2,1.0,not_a_number,60830.24,0
+2282,15778320,Teng,848,Germany,Female,40.0,-9999,148495.64,1,0.0,0.0,158853.98,0
+2283,15642787,Ijendu,572,France,Male,37.0,1,133043.66,1,0.0,0.0,111243.09,0
+2284,15624633,Kibby,702,France,Male,45.0,9,74989.58,1,1.0,1.0,171014.69,0
+2285,15766765,Obiuto,664,Germany,Male,39.0,7,60263.23,1,1.0,0.0,170835.32,0
+2286,15783615,Ramos,630,Germany,Male,50.0,3,129370.91,4,1.0,1.0,47775.34,1
+2287,15640161,Calabrese,618,Germany,Male,44.0,5,157955.83,2,0.0,0.0,139297.71,0
+2288,15619889,Vasin,556,France,Male,26.0,4,0.0,1,1.0,0.0,195167.38,0
+2289,15579166,Munro,619,France,Female,30.0,7,70729.17,1,1.0,1.0,160948.87,0
+2290,15789097,Keeley,644,France,Male,48.0,8,0.0,2,0.0,1.0,44965.54,1

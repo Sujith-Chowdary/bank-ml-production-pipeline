@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6771,15668575,John,662,France,Female,38.0,2,96479.81,1,1.0,0.0,120259.41,0
+6772,15713774,Anayolisa,747,Germany,Male,29.0,7,117726.33,1,1.0,-9999,-9999,0
+6773,15652700,Ritchie,539,France,Male,39.0,6,0.0,2,1.0,1.0,86767.48,0
+-9999,99999,Ch'eng,625,France,Male,43.0,4,122351.29,1,1.0,0.0,71216.6,0
+6775,15569432,Macleod,656,France,Female,48.0,9,0.0,2,1.0,1.0,85240.61,1
+6776,15751455,Boyle,469,France,Female,48.0,5,0.0,1,1.0,0.0,160529.71,1
+6777,15800583,Chukwuemeka,621,Spain,Female,43.0,8,0.0,1,0.0,0.0,102806.6,0
+6778,99999,Bryant,754,France,Female,27.0,UNKNOWN,0.0,2,1.0,0.0,144134.64,0
+6779,15613463,Hackett,679,Germany,Female,50.0,6,132598.38,2,1.0,1.0,184017.98,0
+6780,15587066,Kovaleva,535,France,Male,38.0,2,119272.29,1,0.0,0.0,195896.59,1

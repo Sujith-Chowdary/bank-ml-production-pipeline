@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8481,15597591,Lung,INVALID,France,Male,ERR_356,,107000.49,1,1.0,1.0,153419.62,0
+8482,15747558,Bryant,729,Spain,Female,38.0,10,0.0,2,1.0,0.0,189727.12,0
+8483,15756655,Madukaife,632,France,Female,34.0,2,0.0,2,0.0,0.0,165385.55,0
+8484,15589949,Maclean,433,Spain,Male,34.0,9,152806.74,1,1.0,0.0,19687.99,0
+8485,15601012,Abdullah,802,France,Female,60.0,3,92887.06,1,1.0,0.0,39473.63,1
+8486,15724269,Yao,670,France,Male,25.0,7,0.0,2,1.0,1.0,144723.38,0
+8487,15567506,Cheatham,738,Germany,Female,40.0,6,114940.67,2,1.0,1.0,194895.57,1
+8488,15791877,Gallagher,706,Germany,Male,34.0,0,140641.26,2,1.0,1.0,77271.91,0
+8489,15794360,Hao,592,Germany,Female,70.0,5,71816.74,2,1.0,0.0,105096.82,1
+8490,15686538,Nixon,522,France,Female,41.0,7,0.0,2,0.0,1.0,176780.39,0

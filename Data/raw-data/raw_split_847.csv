@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8461,15658982,Napolitani,650,Germany,Female,28.0,5,122034.4,3,0.0,1.0,146663.43,1
+8462,15758769,Coffey,625,France,Female,44.0,7,0.0,1,1.0,ERR_199,4791.8,0
+8463,15778481,Chigbogu,817,France,Male,59.0,1,118962.58,1,1.0,1.0,120819.58,0
+8464,15661162,Akabueze,526,Spain,Male,49.0,not_a_number,0.0,1,1.0,0.0,114539.67,1
+8465,15568164,Istomin,850,France,Female,34.0,ERR_550,71379.53,not_a_number,1.0,1.0,154000.99,0
+8466,15601569,Ndubueze,598,France,Female,40.0,2,171178.25,1,1.0,0.0,137980.58,1
+8467,15772383,Toscani,613,France,Male,36.0,9,131307.11,1,0.0,0.0,83343.73,0
+8468,15667456,Ross,709,Spain,Male,62.0,3,0.0,2,1.0,1.0,82195.15,0
+8469,15782941,Fernando,678,Spain,Female,27.0,5,87099.85,2,1.0,0.0,149550.95,0
+8470,15799534,McClaran,720,France,Male,71.0,5,183135.39,2,1.0,1.0,197688.5,0

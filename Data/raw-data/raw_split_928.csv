@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9271,15712903,Diaz,499,France,Female,21.0,3,176511.08,1,1.0,1.0,153920.22,0
+9272,15774285,Kentish,649,Spain,Female,47.0,8,110783.28,1,1.0,1.0,71420.16,0
+9273,15583138,Persse,739,France,Male,42.0,2,141642.92,2,1.0,0.0,172149.76,0
+9274,15740160,Okwukwe,616,France,Male,31.0,1,0.0,2,1.0,1.0,54706.75,0
+9275,-9999,Watt,ERR_968,,Female,33.0,9,0.0,1,0.0,1.0,183358.21,0
+9276,15749265,Carslaw,427,Germany,Male,42.0,1,75681.52,1,1.0,1.0,57098.0,0
+9277,15623989,Griffin,435,France,Male,54.0,3,0.0,1,1.0,0.0,156910.46,1
+9278,15604832,Hsia,633,France,Male,29.0,7,0.0,1,1.0,1.0,130224.73,0
+9279,15584580,Fyodorova,443,France,Male,35.0,6,161111.45,1,0.0,0.0,13946.66,0
+9280,15573854,Chukwujekwu,727,France,Male,###,5,0.0,2,0.0,1.0,not_a_number,ERR_896

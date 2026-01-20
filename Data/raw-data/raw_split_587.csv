@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5861,15723818,Carpenter,453,France,Female,37.0,4,131834.76,2,1.0,0.0,8949.2,0
+5862,15713819,Walsh,562,France,Male,48.0,3,92347.96,1,1.0,1.0,163116.75,0
+5863,15656484,Woods,682,France,Male,40.0,4,0.0,2,1.0,1.0,140745.91,0
+5864,15778515,Wu,748,France,Male,40.0,3,95297.11,1,0.0,0.0,171515.84,-9999
+5865,15803840,Forbes,729,France,Female,32.0,9,0.0,2,0.0,0.0,150803.44,0
+5866,15735339,Lynch,663,France,Male,39.0,4,0.0,1,1.0,0.0,76884.05,0
+5867,15600392,Amaechi,735,France,Female,53.0,8,123845.36,2,0.0,1.0,170454.93,1
+5868,15625740,Enriquez,627,Germany,Male,62.0,3,143426.34,2,1.0,1.0,143104.3,0
+5869,15663817,Y?an,713,France,Male,46.0,5,0.0,1,1.0,1.0,55701.62,0
+5870,15694404,Brooks,562,Germany,Male,31.0,2,112708.2,1,0.0,1.0,186370.3,0

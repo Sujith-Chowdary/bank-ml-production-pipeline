@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5901,15634180,Rawling,,France,Female,27.0,4,0.0,3,1.0,0.0,163113.41,0
+5902,15712930,Duncan,587,France,Male,42.0,1,0.0,1,0.0,0.0,123006.91,0
+5903,15586504,Trevisani,694,France,Male,40.0,9,0.0,2,1.0,0.0,40463.03,0
+5904,15640034,Ankudinova,99999,France,Female,29.0,4,153040.03,1,1.0,1.0,131363.57,1
+5905,15664270,Balsillie,692,Germany,Male,45.0,6,142084.04,4,1.0,0.0,188305.85,1
+5906,15731519,Kerr,511,France,Female,30.0,5,0.0,2,1.0,0.0,143994.86,0
+5907,15745623,Worsnop,788,France,Male,32.0,4,112079.58,1,0.0,0.0,89368.59,0
+5908,15813862,Yevseyev,526,Spain,Male,66.0,7,132044.6,2,1.0,1.0,158365.89,0
+5909,15641934,Manna,749,Spain,Female,46.0,9,66582.81,1,1.0,0.0,78753.12,1
+5910,15713043,Siciliani,691,France,Female,33.0,6,0.0,2,1.0,1.0,100408.31,0

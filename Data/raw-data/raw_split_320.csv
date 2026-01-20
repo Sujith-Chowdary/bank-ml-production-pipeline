@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3191,15625395,Chinomso,585,France,Female,28.0,6,105795.9,1,1.0,1.0,41219.09,0
+,15760570,Stephenson,590,France,Male,32.0,5,0.0,2,1.0,0.0,59249.83,0
+3193,15566689,Chimaoke,554,Spain,Male,66.0,8,0.0,2,1.0,1.0,116747.62,0
+3194,15725794,Winters,659,France,Female,49.0,1,0.0,1,1.0,0.0,116249.72,1
+3195,15673539,Napolitani,690,France,Female,26.0,3,118097.87,1,1.0,0.0,61257.83,0
+3196,15705298,L?,not_a_number,Germany,UNKNOWN,29.0,0,172693.54,1,0.0,0.0,141798.98,0
+3197,15675791,Williams,610,France,Male,36.0,4,129440.3,2,1.0,0.0,102638.35,0
+3198,15747043,Giles,599,ERR_774,Male,36.0,4,0.0,2,0.0,0.0,13210.56,0
+3199,15736397,Wang,544,France,Male,23.0,1,96471.2,1,1.0,0.0,35550.97,0
+3200,15678201,Robertson,548,France,Female,46.0,1,0.0,1,1.0,1.0,104469.06,1

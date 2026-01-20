@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4331,15666652,Anayolisa,781,France,Female,19.0,3,0.0,,1.0,1.0,124297.32,0
+4332,15789714,Semmens,691,Spain,Male,21.0,3,103000.94,1,1.0,1.0,104648.58,0
+4333,15771543,Tu,507,Germany,Male,31.0,2,134237.07,1,1.0,1.0,166423.66,1
+4334,15748327,Anderson,724,Germany,Male,34.0,-42,118235.7,2,0.0,0.0,157137.23,0
+4335,15754649,Fang,705,Spain,Female,57.0,3,0.0,2,1.0,1.0,34134.14,0
+4336,15810460,Fanucci,708,Spain,Female,64.0,5,0.0,3,0.0,1.0,112520.07,1
+4337,15662245,Boyle,580,Germany,Male,38.0,9,115442.19,2,1.0,0.0,128481.5,1
+4338,15642160,Milanesi,850,France,Male,38.0,5,0.0,2,1.0,0.0,16491.64,0
+4339,15798439,Davidson,714,Spain,Male,25.0,2,0.0,-9999,1.0,1.0,132979.43,0
+4340,15605293,McKay,559,France,Female,43.0,1,0.0,2,1.0,1.0,196645.87,0

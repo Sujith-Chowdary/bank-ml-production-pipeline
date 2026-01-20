@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+851,15572265,Wu,646,Germany,Male,46.0,1,170826.55,2,1.0,0.0,45041.32,0
+852,15708048,Wan,667,Germany,Female,48.0,1,97133.92,2,0.0,0.0,,1
+853,15592736,Chambers,511,Germany,Female,41.0,8,153895.65,1,1.0,1.0,39087.42,
+854,15745012,Pettit,653,France,Female,43.0,6,0.0,2,1.0,1.0,7330.59,0
+855,15601589,Baresi,675,France,Female,57.0,8,0.0,2,0.0,1.0,95463.29,0
+856,15686436,Newbery,523,Spain,Male,32.0,4,0.0,2,1.0,0.0,167848.02,0
+857,15693864,Iheanacho,567,Germany,Female,49.0,5,134956.02,1,1.0,0.0,93953.84,1
+858,15760550,Duncan,741,Spain,Male,39.0,7,143637.58,2,0.0,1.0,174227.66,0
+859,15686137,Barry,456,Spain,Male,32.0,9,147506.25,1,1.0,1.0,-9999,0
+860,15809087,Landry,598,France,Male,64.0,1,0.0,2,1.0,0.0,195635.3,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3891,15719579,McIntosh,670,Germany,Female,33.0,INVALID,84521.48,2,0.0,1.0,198017.05,
+3892,15643658,Sung,723,Germany,Female,28.0,5,91938.31,1,1.0,0.0,143481.85,0
+3893,15612455,Yao,549,Germany,Male,45.0,6,124240.93,1,1.0,1.0,146372.51,0
+3894,15664802,Chinweuba,543,France,Female,42.0,5,0.0,2,0.0,0.0,101905.34,0
+3895,15735687,Chinweuba,595,Spain,Male,37.0,2,157084.99,1,1.0,0.0,134767.13,0
+3896,15664734,T'ao,673,Germany,Female,25.0,3,108244.82,2,1.0,1.0,103573.96,0
+3897,15767894,Ch'ien,741,France,Female,21.0,9,0.0,2,0.0,1.0,139259.54,0
+3898,15666884,Su,508,Germany,Female,41.0,5,82161.7,2,1.0,0.0,187776.49,0
+3899,15625175,Yu,662,Germany,Male,59.0,2,not_a_number,1,1.0,0.0,8059.44,1
+3900,15751120,Loyau,752,France,Female,36.0,2,119912.46,1,1.0,0.0,124354.92,0

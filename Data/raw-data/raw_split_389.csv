@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3881,15726945,Andreev,677,France,Female,72.0,8,0.0,2,1.0,1.0,153604.44,0
+3882,15794276,Steele,588,France,Female,64.0,3,0.0,1,1.0,1.0,189703.65,0
+3883,15568328,Black,488,France,Female,22.0,6,0.0,2,1.0,1.0,66393.89,0
+3884,15604355,Shand,519,France,,39.0,1,97700.02,1,1.0,1.0,30709.03,0
+3885,15735788,Chiagoziem,709,France,Male,31.0,6,0.0,2,1.0,1.0,71009.84,0
+3886,15725767,Fedorov,642,Germany,Female,56.0,6,103244.86,2,1.0,0.0,143049.72,1
+3887,15720941,Tien,710,Germany,Male,34.0,8,147833.3,2,0.0,1.0,1561.58,0
+3888,15568573,Stehle,653,France,Female,46.0,5,0.0,2,1.0,0.0,49707.85,-42
+3889,15576094,Sung,743,France,Male,71.0,0,0.0,2,0.0,1.0,29837.65,0
+3890,15756150,Alexander,418,France,Female,39.0,2,0.0,2,0.0,0.0,9041.71,0

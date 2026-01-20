@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5541,15605742,Tuan,737,France,Male,43.0,0,80090.93,1,1.0,0.0,39920.0,1
+5542,15566740,Nazarova,587,Spain,Male,51.0,3,83739.32,1,0.0,1.0,148798.45,0
+5543,15664897,Bryant,682,France,Female,35.0,2,181166.44,1,1.0,1.0,63737.19,1
+5544,15585777,Pai,710,,Male,38.0,3,130588.82,1,1.0,1.0,154997.64,0
+5545,15650864,Power,507,France,Male,42.0,6,0.0,2,1.0,0.0,34777.23,0
+5546,15806709,UNKNOWN,609,Germany,Male,33.0,6,94126.67,1,0.0,0.0,93718.16,0
+5547,15633818,McMillan,786,France,Male,32.0,9,0.0,2,1.0,0.0,133112.41,0
+5548,15713845,Merrett,688,France,Male,38.0,7,148045.68,1,1.0,0.0,175479.92,1
+5549,15639662,Phillips,710,France,Male,38.0,2,0.0,2,1.0,0.0,96.27,0
+5550,15567013,De Luca,779,Spain,Male,-9999,3,0.0,2,1.0,0.0,30804.68,0

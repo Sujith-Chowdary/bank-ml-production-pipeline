@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1991,15775803,Cawker,841,Spain,Male,41.0,1,0.0,2,0.0,1.0,193093.77,0
+1992,15570859,Froggatt,626,Germany,Male,36.0,2,181671.16,2,1.0,1.0,57531.14,0
+1993,15748381,Gorbunov,613,France,Female,29.0,6,185709.28,2,1.0,1.0,77242.19,0
+1994,15787189,Tai,824,Germany,Male,60.0,8,134250.17,3,0.0,0.0,153046.16,1
+1995,15666055,Rowe,ERR_807,France,,49.0,INVALID,0.0,1,1.0,0.0,63405.2,1
+1996,15617648,Mikkelsen,584,France,Female,44.0,5,95671.75,2,1.0,1.0,106564.88,0
+1997,15755678,Kovalyov,534,France,Male,62.0,2,0.0,2,0.0,0.0,42763.12,1
+1998,15624781,ERR_660,672,France,Female,34.0,1,142151.75,2,1.0,,168753.34,0
+1999,15779497,Ts'ai,603,France,Male,43.0,5,127823.93,1,1.0,1.0,19483.35,0
+2000,15726720,Enderby,633,Germany,Male,43.0,3,ERR_326,1,1.0,1.0,158646.46,0

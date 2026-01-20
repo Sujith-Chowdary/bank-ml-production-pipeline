@@ -1,0 +1,138 @@
+{
+  "data_asset_type": null,
+  "expectation_suite_name": "churn_data_validation_suite",
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "Age"
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "missing_value",
+        "notes": "Detects NULL values"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "Gender"
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "missing_value",
+        "notes": "Detects NULL values"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "Geography"
+      },
+      "meta": {
+        "severity": "medium",
+        "error_type": "missing_value",
+        "notes": "Detects NULL values"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "EstimatedSalary"
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "missing_value",
+        "notes": "Detects NULL values"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "column": "Gender",
+        "value_set": [
+          "Male",
+          "Female"
+        ]
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "categorical_error",
+        "notes": "Detects invalid categorical values (INVALID, UNKNOWN, ###, ERR_xxx)"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": {
+        "column": "Geography",
+        "value_set": [
+          "France",
+          "Spain",
+          "Germany"
+        ]
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "categorical_error",
+        "notes": "Detects invalid categorical values (INVALID, UNKNOWN, ###, ERR_xxx)"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "Age",
+        "min_value": 0,
+        "max_value": 120
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "out_of_range",
+        "notes": "Detects out of range values (-9999, 99999, -42)"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "EstimatedSalary",
+        "min_value": 0,
+        "max_value": 1000000
+      },
+      "meta": {
+        "severity": "high",
+        "error_type": "out_of_range",
+        "notes": "Detects out of range values (-9999, 99999, -42)"
+      }
+    },
+    {
+      "expectation_type": "expect_compound_columns_to_be_unique",
+      "kwargs": {
+        "column_list": [
+          "Age",
+          "Gender",
+          "Geography",
+          "EstimatedSalary"
+        ]
+      },
+      "meta": {
+        "severity": "medium",
+        "error_type": "duplicate_row",
+        "notes": "Detects duplicate rows"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_unique",
+      "kwargs": {
+        "column": "CustomerId"
+      },
+      "meta": {
+        "severity": "medium",
+        "error_type": "duplicate_id",
+        "notes": "Detects duplicate CustomerIds"
+      }
+    }
+  ],
+  "ge_cloud_id": null,
+  "meta": {
+    "great_expectations_version": "0.18.12"
+  }
+}

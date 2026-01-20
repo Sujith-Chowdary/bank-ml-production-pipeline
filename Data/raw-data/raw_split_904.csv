@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9031,15799635,Arbour,577,Spain,Male,51.0,2,108867.0,1,0.0,0.0,140800.66,1
+9032,15742323,Barese,541,France,Male,39.0,7,0.0,2,1.0,0.0,19823.02,0
+9033,15658435,Hingston,781,France,Female,ERR_895,5,INVALID,2,0.0,0.0,72969.9,0
+9034,15797910,Davis,806,Germany,Male,34.0,2,96152.68,-9999,1.0,,143711.02,0
+9035,15772337,Lawrence,723,Germany,Female,49.0,0,153855.52,1,1.0,1.0,180862.26,1
+9036,15807555,Chung,535,France,Male,45.0,2,0.0,2,1.0,0.0,125658.28,0
+9037,15603378,Padovano,768,INVALID,Female,36.0,3,141334.95,1,-42,1.0,125870.5,0
+9038,15792862,Blinova,653,Germany,Male,41.0,1,104584.11,1,1.0,0.0,15126.32,1
+9039,15657349,Carter,803,Germany,Female,50.0,8,98173.02,1,0.0,0.0,22457.25,1
+9040,15777614,Webb,545,Spain,Female,44.0,1,0.0,2,1.0,1.0,82614.89,0

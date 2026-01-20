@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2211,15769917,Onyekachi,673,Germany,Female,34.0,1,127122.79,3,0.0,1.0,76703.1,0
+2212,15641850,Pethard,717,France,Male,not_a_number,0,98241.04,1,1.0,0.0,110887.14,0
+2213,15770974,Nwabugwu,741,Germany,Female,37.0,8,170840.08,2,0.0,0.0,109843.16,0
+99999,15686436,DeRose,498,Germany,Female,41.0,4,87541.06,2,1.0,1.0,12577.21,1
+2215,15684999,Ch'eng,850,France,Female,26.0,4,62610.96,2,0.0,1.0,179365.1,0
+2216,15770225,Padovesi,493,France,Male,36.0,9,0.0,2,1.0,1.0,65816.53,0
+2217,15627484,Obielumani,686,France,Female,47.0,5,113328.93,1,1.0,0.0,124170.9,0
+2218,15610337,Stephens,666,Spain,Male,35.0,2,104832.49,1,1.0,0.0,175015.12,0
+2219,15569438,Emery,733,Spain,Female,31.0,9,102289.85,1,1.0,1.0,115441.66,0
+2220,15610056,Dufresne,631,Germany,Female,34.0,6,125227.82,2,0.0,1.0,128247.03,0

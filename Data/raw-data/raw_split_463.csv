@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4621,15798960,Meng,,France,Male,33.0,2,108393.35,INVALID,0.0,1.0,39057.67,0
+4622,15698664,Liang,567,Spain,Male,43.0,2,115643.58,2,0.0,0.0,174606.35,0
+4623,15588839,Hutchinson,564,Spain,Male,48.0,5,132876.23,1,1.0,ERR_279,79259.77,0
+4624,15699195,Shen,709,France,Female,24.0,3,110949.41,1,1.0,1.0,168515.61,0
+4625,15710543,Okwuoma,629,France,Male,46.0,1,130666.2,1,1.0,1.0,161125.67,1
+4626,15695499,Chinwemma,510,France,Female,45.0,10,103821.47,2,0.0,1.0,77878.62,0
+4627,15622321,Golubova,506,France,Female,32.0,3,0.0,1,1.0,1.0,80823.02,0
+4628,15739046,Schiavone,605,France,Male,39.0,7,0.0,1,0.0,1.0,99999,0
+4629,###,Moore,650,Spain,Male,32.0,1,132187.73,2,not_a_number,1.0,178331.36,0
+4630,15687153,Graham,850,Germany,Male,49.0,8,98649.55,1,1.0,0.0,119174.88,1

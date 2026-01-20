@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3281,15715622,To Rot,583,France,Female,57.0,3,238387.56,1,0.0,1.0,147964.99,1
+3282,15707634,Anenechukwu,775,France,Female,32.0,2,108698.96,2,1.0,1.0,161069.73,0
+3283,15806901,Henderson,584,France,Female,39.0,2,112687.69,1,1.0,1.0,127749.61,0
+3284,15775335,Ellis,635,Germany,Female,48.0,4,81556.89,2,1.0,0.0,191914.37,0
+3285,15724150,Nkemdirim,814,France,Male,48.0,9,136596.85,1,1.0,1.0,185791.9,0
+3286,15627220,Kang,735,Germany,Female,43.0,9,98807.45,1,0.0,0.0,184570.04,1
+3287,15672330,Lear,678,France,Female,31.0,1,0.0,2,0.0,1.0,130446.65,0
+3288,15668521,Jamieson,693,France,Male,37.0,1,0.0,2,1.0,1.0,82867.55,0
+3289,15807837,Mazzanti,640,France,Female,30.0,6,107499.7,1,1.0,1.0,187632.22,0
+3290,15592570,Marino,773,Spain,Female,23.0,8,0.0,2,1.0,0.0,56759.79,0

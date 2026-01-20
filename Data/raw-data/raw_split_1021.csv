@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8182,15566790,McIntyre,598,France,Male,28.0,8,129991.76,2,0.0,1.0,46041.08,0
+8182,15566790,McIntyre,598,France,Male,28.0,8,129991.76,2,0.0,1.0,46041.08,0
+9557,15780909,Caffyn,769,Germany,Male,34.0,7,115101.5,1,0.0,0.0,57841.89,1
+6998,15689061,Davey,611,France,Male,68.0,5,82547.11,2,1.0,1.0,146448.01,not_a_number
+327,15601848,Scott,594,France,Male,35.0,2,0.0,2,1.0,0.0,103480.69,0
+7233,99999,Ikemefuna,679,Germany,Female,30.0,4,77949.69,1,1.0,1.0,121151.46,0
+7233,99999,Ikemefuna,679,Germany,Female,30.0,4,77949.69,1,1.0,1.0,121151.46,0
+1511,15786199,Hsing,99999,France,Male,33.0,2,133040.32,1,1.0,1.0,110299.78,0
+5818,not_a_number,Gray,613,Germany,Male,69.0,9,78778.49,1,0.0,1.0,8751.59,0
+3156,15794493,Chimaijem,641,Spain,Male,32.0,7,0.0,2,1.0,1.0,24267.28,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+193,15756850,UNKNOWN,479,,Male,40.0,1,0.0,2,0.0,0.0,114996.43,0
+9857,15687329,Hope,763,Germany,,32.0,1,108465.65,2,1.0,0.0,60552.44,1
+8128,not_a_number,Taylor,651,Germany,Male,35.0,8,110067.71,1,1.0,0.0,127678.95,1
+8128,not_a_number,Taylor,651,Germany,Male,35.0,8,110067.71,1,1.0,0.0,127678.95,1
+3997,15718789,Brigstocke,604,France,Male,30.0,5,0.0,2,1.0,0.0,75786.55,0
+7036,15686461,Sarratt,558,France,Female,56.0,7,121235.05,2,1.0,ERR_451,116253.1,0
+4001,15600692,West,520,France,Male,38.0,5,0.0,2,1.0,0.0,163185.76,0
+6141,15785042,Hsiung,488,France,Female,31.0,8,97588.6,1,0.0,0.0,124210.53,0
+3540,15761453,Kovalev,667,France,Male,42.0,6,0.0,1,1.0,0.0,88890.05,0
+7558,15647295,Chin,426,France,Male,34.0,9,0.0,2,1.0,0.0,107876.91,0

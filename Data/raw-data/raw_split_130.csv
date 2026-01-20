@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1291,15813917,Kirk,653,Germany,Male,31.0,9,143321.97,1,1.0,0.0,83679.46,0
+1292,15679611,Andrews,734,Spain,Female,37.0,2,130404.92,1,INVALID,0.0,34548.74,0
+1293,15636589,Murray,794,France,Female,41.0,7,0.0,2,1.0,1.0,74275.08,0
+1294,15687752,Griffin,641,France,Male,30.0,2,87505.47,2,0.0,1.0,7278.57,0
+1295,15584363,Longstaff,824,France,Male,30.0,0,133634.02,1,1.0,1.0,162053.92,0
+1296,15737748,McWilliam,534,Spain,Female,33.0,3,151233.62,1,0.0,0.0,199336.63,0
+1297,15803365,Coffee,653,Spain,Male,55.0,2,70263.83,1,0.0,1.0,62347.71,0
+1298,15793247,Hancock,498,France,Male,34.0,5,0.0,2,1.0,1.0,91711.66,0
+1299,15572360,Clark,683,France,Male,30.0,10,57657.49,1,0.0,0.0,79240.9,0
+1300,15795166,Creswell,618,Germany,Male,42.0,8,153572.31,2,1.0,,,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6341,15659064,Salas,790,Spain,Male,37.0,8,0.0,2,1.0,1.0,149418.41,0
+6342,15658364,Laney,807,Germany,Female,40.0,1,134590.21,1,1.0,1.0,46253.65,0
+6343,15704340,Fu,581,France,Female,37.0,10,104255.03,1,1.0,0.0,86609.37,0
+6344,15793455,Tien,627,Spain,Female,55.0,6,0.0,1,0.0,0.0,91943.94,1
+6345,15579777,UNKNOWN,850,,Male,41.0,3,0.0,2,1.0,0.0,128892.36,0
+6346,15632345,Tuan,754,France,Female,35.0,4,0.0,2,1.0,0.0,UNKNOWN,0
+6347,15814468,Wei,551,Germany,Male,50.0,1,121399.98,1,0.0,1.0,84508.44,1
+6348,15754820,Bergamaschi,637,Germany,Male,35.0,8,147127.81,2,1.0,1.0,84760.7,0
+6349,15707505,Taylor,699,Spain,Male,31.0,8,125927.51,2,1.0,0.0,147661.47,0
+6350,15699507,Messersmith,542,France,Female,25.0,7,0.0,2,0.0,1.0,82393.08,UNKNOWN

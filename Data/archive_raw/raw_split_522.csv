@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+-9999,15738954,Pisano,551,France,Male,35.0,7,,2,0.0,0.0,86937.2,0
+5212,15662263,Castillo,749,Germany,Male,22.0,4,94762.16,2,1.0,1.0,42241.54,0
+5213,15621611,Gibson,742,Germany,Male,55.0,5,155196.17,1,0.0,1.0,121207.66,1
+5214,15783752,Lindsay,752,Germany,Male,29.0,4,129514.99,1,1.0,1.0,102930.46,0
+5215,15709474,Macnamara,740,Germany,Female,57.0,3,113386.36,2,1.0,1.0,65121.63,1
+5216,15701280,Romano,576,France,Male,24.0,3,0.0,1,0.0,1.0,78498.04,1
+5217,15671104,Aksakova,637,Spain,Male,43.0,3,172196.23,1,1.0,1.0,104769.96,0
+5218,15796434,Farnsworth,724,France,Male,28.0,5,97612.12,1,1.0,1.0,96498.14,0
+5219,15781505,Giordano,685,France,Male,20.0,4,104719.94,2,1.0,0.0,38691.34,0
+5220,15588372,Arnold,625,France,Female,38.0,7,0.0,1,1.0,ERR_217,164804.02,0

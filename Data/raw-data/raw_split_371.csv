@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3701,15747345,Bergamaschi,678,France,Female,22.0,6,118064.93,2,1.0,1.0,195424.01,0
+3702,15678317,Manfrin,603,France,Male,46.0,2,0.0,2,1.0,1.0,59563.49,0
+3703,15698335,Bergamaschi,504,France,Female,73.0,8,0.0,1,1.0,1.0,34595.58,0
+3704,15768451,MacDonald,739,Germany,Male,40.0,5,149131.03,3,1.0,1.0,60036.99,1
+3705,15753213,Lees,604,France,Female,34.0,7,0.0,ERR_774,1.0,0.0,193021.49,0
+3706,15769645,Senior,612,France,Female,35.0,3,0.0,1,1.0,1.0,48108.72,0
+3707,15657565,Nwokezuike,629,Spain,Female,44.0,6,125512.98,2,0.0,0.0,79082.76,0
+3708,15620323,Ekwueme,652,Spain,Female,42.0,3,83492.07,2,1.0,0.0,37914.12,0
+3709,15645569,###,565,France,Male,34.0,7,0.0,1,0.0,0.0,74593.84,0
+3710,15812616,Enyinnaya,707,France,Female,49.0,10,0.0,1,1.0,0.0,82967.97,1

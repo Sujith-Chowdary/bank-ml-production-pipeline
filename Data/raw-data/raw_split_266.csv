@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2651,15813439,Ch'ien,587,France,Male,33.0,5,100116.82,1,1.0,0.0,34215.58,0
+2652,15604544,Manfrin,850,Germany,Male,40.0,4,166082.15,2,0.0,1.0,44406.17,0
+2653,15761348,Kuo,601,France,Female,38.0,0,0.0,2,1.0,0.0,165196.65,0
+2654,15785078,Fomin,730,Spain,Male,26.0,3,0.0,1,1.0,0.0,34542.41,0
+2655,15759874,Chamberlain,532,France,Male,44.0,3,148595.55,1,1.0,0.0,74838.64,1
+2656,15643658,Barber,850,Germany,Male,53.0,2,94078.97,2,1.0,0.0,36980.54,
+2657,15713267,Zimmer,779,Spain,Female,34.0,5,0.0,2,0.0,1.0,111676.63,0
+2658,15737782,Brazenor,562,France,Male,29.0,9,0.0,1,1.0,1.0,25858.68,0
+2659,15815490,Cocci,670,Germany,Male,40.0,2,164948.98,3,0.0,0.0,177028.0,1
+2660,15679410,Caldwell,729,France,Female,62.0,4,140549.4,1,1.0,0.0,30990.16,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+531,15736112,Walton,519,Spain,Female,57.0,2,119035.35,2,1.0,1.0,29871.79,0
+532,15749851,Brookes,702,Spain,Female,26.0,4,135219.57,1,0.0,1.0,59747.63,0
+533,15663478,Baldwin,729,France,Male,32.0,6,93694.42,1,1.0,1.0,79919.13,0
+534,15592300,Mai,543,Spain,Male,35.0,10,59408.63,1,1.0,0.0,76773.53,0
+535,15567832,Shih,550,France,Female,40.0,INVALID,114354.95,1,1.0,0.0,54018.93,0
+536,15776780,He,608,France,Male,59.0,1,0.0,1,1.0,0.0,70649.64,1
+537,15592846,Fiorentini,639,Germany,Male,35.0,10,128173.9,2,1.0,0.0,59093.39,0
+538,15739803,Lucciano,686,Spain,Male,34.0,9,0.0,2,1.0,0.0,127569.8,0
+539,15794142,Ferreira,564,Germany,Female,62.0,5,114931.35,3,0.0,1.0,18260.98,1
+540,15762729,Ukaegbunam,745,Germany,Female,28.0,1,111071.36,1,1.0,0.0,73275.96,1

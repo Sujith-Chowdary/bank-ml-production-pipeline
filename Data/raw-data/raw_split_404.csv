@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4031,15808760,Evseev,603,Spain,Female,42.0,6,0.0,1,not_a_number,1.0,90437.87,0
+4032,###,Hs?eh,688,Spain,Male,37.0,7,138162.41,2,1.0,1.0,113926.31,0
+4033,15643439,Chinedum,430,France,Male,38.0,9,0.0,2,1.0,1.0,12050.77,0
+4034,15569079,Hagins,632,Germany,Male,48.0,6,126066.26,1,1.0,0.0,64345.61,1
+4035,15800736,Kirwan,not_a_number,Spain,Female,42.0,4,INVALID,1,1.0,1.0,199242.65,0
+4036,15792607,Little,769,France,Female,38.0,2,0.0,2,0.0,0.0,75578.67,0
+4037,15684995,Milligan,551,France,Male,42.0,2,139561.46,1,1.0,0.0,43435.43,1
+4038,15807563,Ch'iu,841,France,Female,52.0,5,0.0,1,0.0,0.0,183239.71,1
+4039,15684461,McKay,469,Spain,Female,31.0,6,0.0,1,1.0,0.0,146213.75,1
+4040,15760568,Crawford,479,Spain,Male,27.0,2,172463.45,1,1.0,1.0,40315.27,0

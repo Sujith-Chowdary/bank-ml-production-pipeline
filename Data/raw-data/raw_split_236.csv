@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2351,15646764,Lorenzo,617,Germany,Female,58.0,3,119024.75,2,1.0,0.0,35199.24,1
+2352,15678284,Pai,651,France,Male,35.0,7,74623.5,3,1.0,0.0,129451.29,1
+2353,15726791,Nuttall,637,Spain,Female,45.0,2,157929.45,1,1.0,1.0,145134.49,1
+2354,15813144,Osborne,554,France,Female,26.0,7,92606.86,2,1.0,0.0,192709.69,0
+2355,15669342,Ferri,731,Germany,Male,35.0,2,127862.93,2,1.0,-9999,139083.7,0
+2356,15800784,Hamilton,569,Spain,Female,42.0,1,0.0,1,1.0,1.0,83629.6,1
+2357,15614934,McEwan,INVALID,Germany,ERR_186,37.0,4,142711.81,1,1.0,INVALID,35625.41,0
+2358,15588701,Lai,592,France,Female,38.0,4,0.0,2,1.0,INVALID,35338.96,0
+2359,15591433,Hs?,669,France,Male,43.0,1,163159.85,1,0.0,not_a_number,15602.8,0
+2360,15644896,Thompson,663,Germany,Male,32.0,3,108586.86,1,1.0,1.0,182355.21,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7678,15711977,Finch,695,France,Male,36.0,4,161533.0,INVALID,1.0,0.0,100940.91,0
+5077,15720676,Bukowski,700,France,Female,37.0,7,0.0,2,1.0,0.0,17040.82,0
+5428,not_a_number,Esomchi,599,Germany,Male,36.0,3,128960.21,2,1.0,1.0,40318.33,0
+7585,15595010,Huang,694,Spain,Female,39.0,9,0.0,2,0.0,0.0,99924.04,0
+497,15662403,Kryukova,622,,Female,32.0,6,169089.38,2,1.0,0.0,101057.95,0
+5204,15633866,Hsiung,753,Germany,Male,30.0,1,110824.52,1,1.0,1.0,57896.27,0
+3007,15720943,Pirozzi,747,France,Female,45.0,1,114959.12,1,1.0,0.0,189362.39,1
+9631,15801462,Yermakov,716,France,Male,31.0,8,109578.04,2,1.0,1.0,51503.51,0
+3299,15670587,Yang,558,Germany,Male,25.0,10,111363.1,2,1.0,0.0,197264.35,0
+6284,15591135,Forster,726,France,Male,37.0,2,132057.92,2,1.0,0.0,34743.98,0

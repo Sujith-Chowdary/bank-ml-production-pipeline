@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5622,15680597,Chukwuma,569,France,Female,44.0,4,0.0,2,0.0,0.0,134394.78,0
+5622,15680597,Chukwuma,569,France,Female,44.0,4,0.0,2,0.0,0.0,134394.78,0
+1407,15629617,Cook,572,Spain,Male,23.0,2,126873.52,1,0.0,1.0,67040.12,0
+721,15721658,Fleming,672,Spain,Female,56.0,2,not_a_number,2,1.0,1.0,not_a_number,1
+9182,15655368,Wheeler,672,France,Male,47.0,1,0.0,1,0.0,0.0,91574.92,0
+3292,not_a_number,T'ien,693,France,Female,28.0,8,0.0,2,1.0,1.0,158545.25,0
+2275,15808044,Ts'ui,580,France,Female,65.0,9,not_a_number,3,1.0,0.0,107890.69,1
+2995,15710257,Matveyeva,625,France,Female,39.0,3,130786.92,not_a_number,0.0,1.0,121316.07,0
+3358,15670668,Webb,658,Germany,Male,29.0,5,75395.53,2,0.0,1.0,54914.92,0
+7522,15641007,Allingham,670,Spain,Male,43.0,1,97792.21,1,0.0,0.0,99999,0

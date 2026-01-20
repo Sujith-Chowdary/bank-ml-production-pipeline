@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+801,15747542,Perez,605,France,Male,52.0,7,0.0,2,1.0,1.0,173952.5,0
+802,15762238,Fraser,671,Germany,Female,44.0,0,84745.03,2,0.0,1.0,34673.98,0
+803,15681554,Alley,614,Germany,Female,31.0,7,120599.38,2,1.0,1.0,46163.44,0
+804,15726289,Howells,511,Spain,Female,ERR_952,9,INVALID,2,0.0,1.0,140676.98,0
+805,15640280,Cameron,850,France,Male,39.0,4,127771.35,2,0.0,1.0,151738.54,0
+806,15756026,Hooper,790,Spain,Female,INVALID,9,0.0,1,0.0,0.0,14679.81,1
+807,15613319,Rice,793,France,Female,33.0,0,0.0,1,0.0,0.0,175544.02,0
+808,15798906,Cox,628,France,Male,69.0,5,0.0,2,1.0,1.0,181964.6,0
+809,15708917,Martin,598,Germany,Male,53.0,10,167772.96,1,1.0,1.0,136886.86,0
+810,15778463,Ikenna,657,France,Female,37.0,6,95845.6,1,1.0,0.0,122218.23,0

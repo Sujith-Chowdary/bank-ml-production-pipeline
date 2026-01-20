@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3441,15745605,Trevisan,722,France,Female,47.0,2,88011.4,1,1.0,1.0,90655.94,1
+3442,15636658,Rozhkova,596,France,Male,36.0,2,0.0,not_a_number,1.0,1.0,12067.39,0
+3443,15784130,He,850,Germany,Female,30.0,8,154870.28,1,1.0,1.0,54191.38,0
+3444,15606755,Moretti,597,Spain,Female,46.0,4,0.0,2,1.0,0.0,58667.16,1
+3445,15801699,Fishbourne,436,Spain,Male,43.0,5,0.0,2,1.0,1.0,35687.43,0
+3446,15784097,Gibson,660,Germany,Male,28.0,1,118402.25,2,1.0,0.0,14288.93,0
+3447,15764654,Zikoranachidimma,649,France,Male,37.0,9,87374.88,2,1.0,1.0,247.36,0
+3448,15612092,Palmer,646,Germany,Male,32.0,8,105397.8,1,1.0,0.0,78111.84,1
+3449,15610903,Chukwueloka,560,Spain,Female,31.0,5,125341.69,1,1.0,0.0,79547.39,0
+ERR_408,15677871,Real,710,Germany,UNKNOWN,49.0,10,129164.88,1,1.0,1.0,193266.72,0

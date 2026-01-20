@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+31,15589475,Azikiwe,not_a_number,Spain,Female,39.0,3,0.0,3,###,0.0,140469.38,1
+32,15706552,Odinakachukwu,533,France,Male,36.0,7,85311.7,1,0.0,1.0,156731.91,0
+33,15750181,Sanderson,553,Germany,Male,41.0,9,110112.54,2,0.0,0.0,81898.81,0
+34,15659428,Maggard,520,Spain,Female,42.0,6,0.0,2,1.0,1.0,34410.55,0
+35,15732963,Clements,722,Spain,Female,29.0,9,0.0,2,1.0,1.0,142033.07,0
+not_a_number,15794171,Lombardo,475,France,Female,45.0,0,134264.04,1,1.0,0.0,27822.99,1
+37,15788448,Watson,490,Spain,Male,31.0,3,145260.23,1,0.0,1.0,114066.77,0
+38,15729599,Lorenzo,804,Spain,Male,33.0,7,76548.6,1,0.0,1.0,98453.45,0
+39,15717426,Armstrong,850,France,Male,36.0,7,0.0,1,1.0,1.0,40812.9,0
+40,15585768,Cameron,582,Germany,Male,41.0,6,70349.48,2,0.0,1.0,178074.04,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4011,15685654,Allan,514,Spain,Male,66.0,9,0.0,2,1.0,1.0,14234.31,0
+4012,15732307,Lavrentiev,694,Germany,Male,33.0,4,124067.32,1,1.0,1.0,77906.87,0
+4013,15741197,Walton,554,Spain,Male,46.0,4,0.0,2,0.0,1.0,57320.92,0
+4014,15653776,Salier,720,Germany,Female,57.0,1,162082.31,4,0.0,0.0,27145.73,1
+4015,15597914,Evdokimov,641,Germany,Female,51.0,2,117306.69,4,1.0,1.0,26912.72,1
+4016,15631603,Ponomaryova,813,France,Male,32.0,1,122889.88,1,1.0,1.0,26476.18,0
+4017,15789753,Millar,480,France,Male,40.0,6,148790.61,1,0.0,1.0,79329.7,0
+4018,15678034,Grosse,811,France,Male,46.0,9,180226.24,1,1.0,0.0,13464.64,1
+4019,15690209,Hsiao,715,Germany,Female,32.0,3,104857.19,2,###,0.0,114149.8,0
+4020,15592091,Belbin,620,Spain,Male,31.0,2,166833.86,2,1.0,1.0,135171.6,0

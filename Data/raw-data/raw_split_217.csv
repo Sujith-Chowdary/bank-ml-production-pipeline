@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2161,15586821,Bellew,727,France,Male,28.0,5,0.0,2,0.0,1.0,19653.08,0
+2162,15569678,Cocci,561,Germany,Male,32.0,6,166824.59,1,1.0,0.0,139451.98,0
+2163,15793842,Krichauff,700,France,Female,34.0,not_a_number,76322.69,1,99999,0.0,128136.29,0
+2164,15667554,Cameron,605,France,Male,35.0,6,0.0,2,1.0,1.0,45206.57,0
+2165,15794479,Becker,767,Spain,Male,77.0,8,ERR_481,1,1.0,1.0,190146.83,0
+2166,15585041,Ainsworth,511,France,Male,33.0,7,not_a_number,2,0.0,not_a_number,158313.87,0
+2167,15780650,Biryukov,667,France,Male,40.0,9,0.0,1,1.0,1.0,96670.2,0
+2168,15780846,Redding,787,France,Male,33.0,1,126588.81,2,0.0,1.0,62163.53,0
+2169,15805260,Wood,705,Germany,Female,56.0,2,143249.67,1,1.0,0.0,88428.41,1
+2170,15621629,Scott,773,Germany,Male,43.0,8,81844.91,2,1.0,1.0,35908.46,0

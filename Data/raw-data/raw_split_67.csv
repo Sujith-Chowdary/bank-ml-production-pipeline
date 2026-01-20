@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+661,15592937,Napolitani,632,Germany,Female,41.0,3,81877.38,1,1.0,1.0,33642.21,0
+662,15699637,Anenechi,694,Spain,Male,57.0,8,116326.07,1,1.0,1.0,117704.65,0
+663,15667215,Chandler,678,France,Male,31.0,2,0.0,2,1.0,1.0,58803.28,0
+664,15788659,Howells,695,France,Male,46.0,4,0.0,2,1.0,1.0,137537.22,0
+665,15763218,Akeroyd,661,France,Female,41.0,1,0.0,2,0.0,1.0,131300.68,0
+666,15645772,Onwumelu,661,France,Male,33.0,9,0.0,2,1.0,1.0,84174.81,0
+667,15725511,Wallace,559,France,Female,31.0,3,127070.73,1,0.0,1.0,160941.78,0
+668,15575024,Uwaezuoke,503,France,Male,29.0,3,0.0,2,1.0,1.0,143954.99,0
+669,15640825,Loyau,695,Spain,Male,46.0,3,122549.64,1,1.0,1.0,56297.85,0
+670,15662397,Small,640,France,Female,42.0,5,176099.13,1,1.0,1.0,8404.73,0

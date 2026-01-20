@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9191,15798943,Alexander,646,France,Female,46.0,8,0.0,2,1.0,0.0,133059.15,0
+9192,15764708,Chiabuotu,572,France,Male,30.0,6,117696.67,1,1.0,0.0,100843.82,0
+9193,15791040,Vasilyeva,801,Spain,Male,58.0,1,79954.61,2,1.0,1.0,30484.19,0
+9194,15631512,Schneider,597,France,Female,26.0,8,149989.39,1,1.0,0.0,42330.58,0
+9195,15640106,Mason,613,France,Male,40.0,7,124339.9,1,0.0,0.0,193309.58,0
+9196,15710315,Chukwukadibia,not_a_number,Germany,###,29.0,4,135759.4,1,0.0,0.0,112813.79,1
+9197,15771535,Tsui,794,Spain,Female,37.0,9,0.0,2,1.0,0.0,68008.85,0
+9198,15611947,Banks,557,France,Male,34.0,3,83074.0,1,1.0,0.0,132673.22,0
+9199,15670266,Shih,,France,Female,not_a_number,4,141792.61,1,1.0,1.0,22001.91,0
+9200,15609083,Tretiakova,not_a_number,France,Female,ERR_391,-42,0.0,1,1.0,0.0,100200.4,1

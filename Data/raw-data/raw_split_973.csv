@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9721,15621815,Obiajulu,ERR_583,France,Female,40.0,not_a_number,165526.71,1,1.0,0.0,12328.08,0
+9722,15724876,McGregor,560,France,Female,38.0,5,83714.41,1,1.0,1.0,33245.97,0
+9723,15696588,Lung,679,France,Female,36.0,3,0.0,2,1.0,1.0,2243.41,0
+9724,15612832,Jamieson,526,France,Male,32.0,7,125540.05,1,0.0,0.0,86786.41,0
+9725,15804295,Pinto,485,France,Male,41.0,2,100254.76,2,1.0,1.0,12706.67,0
+9726,15712536,Fallaci,625,France,Female,36.0,3,0.0,2,1.0,0.0,41295.1,1
+9727,15662494,Goliwe,773,Spain,Male,43.0,7,138150.57,1,1.0,1.0,177357.16,0
+9728,15807728,Ferri,-9999,France,Female,45.0,1,,1,0.0,1.0,not_a_number,1
+9729,15764916,Rowley,616,Germany,Female,43.0,7,95984.21,1,0.0,1.0,115262.54,1
+9730,15615330,Tretiakova,651,France,Male,23.0,10,0.0,2,1.0,1.0,170099.23,0

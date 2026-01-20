@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4611,15775625,Brient,589,Germany,Male,38.0,8,92219.21,1,1.0,0.0,99106.97,
+4612,15710553,Yin,555,Germany,Male,48.0,3,142055.41,2,0.0,1.0,79134.78,0
+4613,15649292,Bellucci,748,France,Female,49.0,7,29602.08,1,0.0,0.0,163550.58,1
+4614,15792565,Duncan,745,France,Female,46.0,7,0.0,2,1.0,1.0,67769.94,0
+4615,15718245,Pirozzi,730,France,Male,34.0,1,0.0,2,1.0,1.0,126592.01,0
+4616,15703117,Findlay,565,France,Female,44.0,1,0.0,2,0.0,1.0,89602.81,0
+4617,15758136,King,778,France,Male,37.0,3,141803.77,1,0.0,1.0,179421.84,0
+4618,15799932,Iweobiegbunam,812,France,Male,24.0,10,,2,1.0,1.0,156906.15,0
+4619,15633516,Tucker,526,France,Male,42.0,1,0.0,1,0.0,1.0,168486.02,0
+4620,15622532,Izmailova,708,France,Female,47.0,0,126589.12,2,0.0,1.0,132730.07,1

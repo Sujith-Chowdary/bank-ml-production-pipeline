@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8331,15707974,Anayochukwu,815,Spain,Female,38.0,2,48387.0,1,1.0,0.0,184796.84,0
+8332,15673084,Galkin,645,Spain,Male,38.0,1,68079.8,1,0.0,1.0,166264.89,0
+8333,15814772,Adams,645,Germany,Male,49.0,4,160133.88,1,0.0,1.0,88391.97,0
+8334,15743709,Toomey,683,France,Male,30.0,4,66190.33,1,1.0,1.0,115186.97,0
+8335,15610343,Marshall-Hall,705,France,Female,37.0,10,0.0,2,1.0,1.0,13935.53,1
+8336,15737414,Shen,647,France,Male,35.0,4,123761.68,1,1.0,0.0,83910.4,0
+8337,15788480,Pagnotto,786,Germany,Female,33.0,0,122325.58,1,0.0,0.0,34712.34,1
+8338,15568519,Wood,534,France,Male,41.0,9,0.0,2,1.0,0.0,13871.34,0
+###,15792453,More,ERR_349,Spain,Female,42.0,1,ERR_702,1,1.0,1.0,139494.75,0
+8340,15658100,Piccio,695,France,Female,42.0,0,0.0,2,0.0,1.0,140724.64,0

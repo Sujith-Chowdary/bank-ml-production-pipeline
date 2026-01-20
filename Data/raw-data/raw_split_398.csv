@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+UNKNOWN,15634310,Ko,509,France,Male,30.0,6,0.0,2,1.0,0.0,180598.86,0
+3972,15790809,Lo Duca,685,Spain,Male,40.0,7,74896.92,1,1.0,0.0,198694.2,0
+3973,15668695,Endrizzi,536,France,Female,22.0,5,89492.62,1,0.0,0.0,42934.43,0
+3974,15669281,Ch'iu,711,Spain,Male,38.0,3,128718.78,1,0.0,0.0,114793.45,0
+3975,15621031,Mofflin,761,Spain,Male,not_a_number,8,0.0,2,1.0,0.0,63297.7,0
+3976,15720071,Fiorentini,535,France,Female,49.0,3,0.0,1,0.0,0.0,61820.41,1
+3977,15792180,Chiekwugo,566,Germany,Male,,7,144954.75,2,1.0,ERR_880,,0
+3978,15813894,Bogle,620,Spain,Male,21.0,9,0.0,2,0.0,0.0,154882.79,0
+3979,15669490,Ifeanacho,837,Germany,Male,37.0,6,94001.61,2,1.0,###,140723.05,0
+3980,15783030,Owens,685,France,Female,40.0,7,0.0,1,99999,not_a_number,not_a_number,1

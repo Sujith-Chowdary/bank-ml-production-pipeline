@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3215,15667417,Tao,572,France,Male,33.0,9,68193.72,1,1.0,0.0,19998.31,0
+3215,15667417,Tao,572,France,Male,33.0,9,68193.72,not_a_number,1.0,0.0,19998.31,0
+8757,15784923,Chimezie,705,Germany,Female,37.0,3,109974.22,1,1.0,1.0,36320.87,1
+1199,15678058,Ayers,584,France,Male,38.0,9,104584.16,1,,0.0,176678.72,0
+9989,15589329,Pirozzi,775,France,Male,30.0,4,0.0,2,1.0,0.0,49337.84,0
+9873,15648032,Young,588,Spain,Male,37.0,2,0.0,2,0.0,1.0,187816.59,0
+607,15661249,Bellucci,699,France,Male,53.0,4,0.0,2,0.0,1.0,111307.98,0
+607,15661249,Bellucci,699,France,Male,53.0,4,0.0,2,0.0,1.0,111307.98,0
+7231,15805627,Nebechukwu,670,France,Male,37.0,2,0.0,2,1.0,1.0,54229.74,0
+2346,15641250,Calabresi,794,Spain,Male,38.0,9,179581.31,1,1.0,0.0,23596.24,0

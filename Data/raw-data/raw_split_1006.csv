@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7375,15690678,Converse,682,Germany,Female,38.0,1,116520.28,1,1.0,1.0,49833.5,1
+7375,15690678,Converse,682,Germany,Female,38.0,1,116520.28,1,1.0,1.0,49833.5,1
+1906,15566843,Gotch,535,Germany,Male,20.0,9,134874.4,1,1.0,1.0,118825.56,0
+1906,15566843,Gotch,535,Germany,Male,20.0,9,134874.4,1,1.0,1.0,118825.56,0
+2782,15641416,Shaffer,,,Female,61.0,9,94867.18,2,1.0,1.0,157527.6,1
+2527,15596060,Chukwuemeka,671,Spain,Female,29.0,6,0.0,2,0.0,0.0,12048.67,0
+13,15632264,Kay,476,France,Female,34.0,10,0.0,2,1.0,0.0,26260.98,0
+6941,15636590,Pisano,575,France,Male,46.0,1,0.0,2,1.0,1.0,65998.26,0
+9797,15794236,Thorpe,642,Germany,Male,22.0,10,111812.52,2,1.0,1.0,183045.46,0
+2829,15716449,Fraser,527,Spain,Male,33.0,9,132168.28,1,0.0,0.0,98734.15,0

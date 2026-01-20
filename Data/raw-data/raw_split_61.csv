@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+99999,15683503,Hudson,601,France,Female,ERR_478,8,0.0,3,0.0,1.0,110916.15,1
+602,15645569,Mai,762,Spain,Female,26.0,7,123709.46,2,1.0,1.0,169654.57,0
+603,15782569,Stout,687,France,Female,72.0,9,0.0,1,0.0,1.0,69829.4,0
+604,15592387,,566,France,Male,30.0,5,0.0,1,1.0,0.0,54926.51,1
+605,15609286,Chadwick,702,France,Male,37.0,10,150525.8,1,1.0,1.0,94728.49,0
+606,15814035,Lawrence,601,France,Male,29.0,9,0.0,1,1.0,1.0,80393.27,0
+607,15661249,Bellucci,699,France,Male,53.0,4,0.0,2,0.0,99999,111307.98,0
+608,15629117,Harper,ERR_535,France,Male,28.0,10,0.0,2,1.0,0.0,19834.32,0
+609,15607170,Boyle,699,France,Male,35.0,5,0.0,2,1.0,1.0,78397.24,0
+610,15759733,Duncan,698,Germany,Female,51.0,2,111018.98,1,1.0,0.0,86410.28,0

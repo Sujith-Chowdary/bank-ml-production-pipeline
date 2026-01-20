@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5021,15669589,Page,491,Germany,Female,68.0,1,95039.12,1,0.0,1.0,116471.14,1
+5022,15632793,Wilkinson,638,France,Female,29.0,9,103417.74,1,1.0,1.0,15336.4,0
+5023,15711130,Tseng,734,France,Male,45.0,2,0.0,2,1.0,0.0,99593.28,0
+5024,15615254,Clark,555,France,Male,40.0,10,43028.77,1,1.0,0.0,170514.21,0
+5025,UNKNOWN,Finch,-9999,Germany,Female,ERR_588,0,119638.21,1,1.0,1.0,34265.08,1
+5026,15694444,Shen,728,France,Male,37.0,3,122689.51,2,0.0,0.0,106977.53,1
+5027,15673223,Hou,626,France,Male,44.0,10,0.0,2,ERR_303,0.0,164287.86,0
+5028,15807989,Wall,681,Germany,Male,37.0,8,73179.34,2,1.0,1.0,25292.53,0
+5029,15761168,Manna,478,France,Female,38.0,4,171913.87,1,1.0,0.0,51820.87,1
+5030,15651272,Reyes,709,France,Male,38.0,5,0.0,2,not_a_number,ERR_500,81452.29,not_a_number

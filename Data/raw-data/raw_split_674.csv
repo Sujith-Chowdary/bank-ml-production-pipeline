@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6731,15628697,Tung,631,Spain,Male,46.0,9,160736.63,1,0.0,1.0,93503.02,0
+6732,15643826,McKay,503,France,Male,32.0,4,0.0,2,1.0,1.0,153036.97,0
+6733,15807312,Meng,548,France,Female,37.0,9,0.0,not_a_number,0.0,0.0,-42,0
+6734,15709741,Hussain,668,France,Male,28.0,4,107141.27,1,1.0,0.0,193018.71,0
+6735,15587640,Mactier,619,France,Female,55.0,0,0.0,3,0.0,0.0,60810.64,1
+6736,15717328,Hsueh,842,France,Female,37.0,4,132446.08,2,1.0,0.0,87071.18,1
+6737,15771299,Nnachetam,707,France,Female,57.0,1,92053.0,1,1.0,1.0,164064.44,1
+6738,15706223,Barnes,715,Spain,Male,38.0,2,96798.79,2,1.0,1.0,4554.67,0
+6739,15612358,Christie,573,Germany,Male,35.0,9,134498.54,2,1.0,1.0,119924.8,0
+6740,15769191,Lipton,509,France,Male,55.0,8,132387.91,2,1.0,1.0,170360.11,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7971,ERR_732,Ch'eng,850,France,Male,30.0,6,86449.39,1,1.0,1.0,188809.23,0
+7972,15756848,Edmondson,633,Spain,Male,42.0,10,0.0,1,0.0,1.0,79408.17,0
+7973,15806929,Ch'ien,751,Germany,Male,36.0,5,73194.99,1,1.0,1.0,89222.66,0
+7974,15656005,Millar,592,Germany,Male,31.0,7,124593.23,1,1.0,0.0,86079.67,0
+7975,15722632,Dickson,716,Germany,Male,50.0,2,###,1,1.0,1.0,12944.17,1
+7976,15794356,Toscani,641,Germany,Male,42.0,3,121765.37,2,1.0,1.0,166516.84,0
+7977,15659656,Pan,849,France,Male,35.0,4,110837.73,1,0.0,0.0,126419.8,0
+7978,15588341,Chigozie,647,Spain,Male,47.0,10,99835.17,1,0.0,1.0,89103.05,0
+7979,15709142,Sagese,608,Germany,Female,30.0,2,91057.37,2,1.0,0.0,132973.17,###
+7980,15627042,Reilly,555,France,Female,26.0,7,0.0,2,1.0,0.0,93122.41,0

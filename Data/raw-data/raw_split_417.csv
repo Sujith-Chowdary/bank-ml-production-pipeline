@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4161,15722350,Udinesi,627,Germany,Female,37.0,7,147361.57,1,1.0,1.0,133031.96,0
+4162,15611371,Siciliani,736,France,Male,43.0,4,176134.54,1,1.0,1.0,52856.88,0
+4163,15673584,Bell,652,France,Female,74.0,5,0.0,2,1.0,1.0,937.15,0
+4164,15636396,Jackson,627,France,Female,35.0,7,0.0,2,0.0,1.0,193022.44,0
+4165,15706170,Onyemere,636,France,Male,34.0,1,84055.43,1,0.0,-9999,37490.84,0
+4166,15725478,McClemans,775,France,Male,60.0,7,0.0,2,1.0,1.0,111558.7,0
+4167,15654562,Ma,850,Spain,Female,45.0,5,174088.3,4,1.0,0.0,5669.31,1
+4168,15737509,Morrison,850,Spain,Male,34.0,8,199229.14,1,0.0,0.0,68106.29,0
+4169,15690796,Chambers,516,France,Male,37.0,8,0.0,1,1.0,0.0,101834.58,0
+4170,15716728,Basedow,513,Spain,Female,42.0,10,0.0,2,0.0,1.0,73151.25,0

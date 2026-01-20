@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7691,15692258,Thompson,569,Spain,Male,31.0,1,115406.97,1,0.0,0.0,145528.22,0
+7692,15791045,Boni,568,France,Female,38.0,3,132951.92,1,0.0,1.0,124486.28,0
+7693,15807889,Wood,634,Germany,Male,74.0,5,108891.7,1,1.0,0.0,10078.02,###
+7694,15602043,Buccho,770,Germany,Female,46.0,5,141788.63,2,0.0,0.0,164967.21,0
+7695,15807335,Spencer,676,Spain,Female,64.0,4,116954.32,1,1.0,1.0,91149.48,INVALID
+7696,15629985,Eidson,723,Germany,Female,47.0,10,90450.0,2,0.0,0.0,103379.31,1
+7697,15679453,Hung,614,Germany,Female,39.0,8,125997.22,1,1.0,1.0,128049.34,1
+7698,15637315,Melvin,601,Spain,Female,41.0,3,0.0,2,1.0,0.0,54342.83,0
+7699,15691513,Dawkins,592,France,Male,60.0,9,0.0,4,1.0,1.0,13614.01,1
+7700,15622289,Rizzo,605,Spain,Female,36.0,9,0.0,2,0.0,1.0,35521.63,0

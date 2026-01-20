@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6241,15626507,Chukwubuikem,558,France,Male,27.0,1,152283.39,1,1.0,0.0,183271.15,0
+6242,15571995,Harper,775,Germany,Female,33.0,1,118897.1,2,1.0,1.0,26362.4,0
+6243,15673333,Wilson,698,Germany,Male,52.0,8,96781.39,1,1.0,1.0,153373.71,0
+6244,15748752,Ch'in,608,Germany,Male,33.0,1,102772.67,2,1.0,0.0,70705.58,0
+6245,15725302,Streeton,670,Spain,Female,20.0,4,not_a_number,not_a_number,1.0,ERR_379,119759.24,0
+6246,15722083,Ch'ang,591,Spain,Male,39.0,8,0.0,2,0.0,0.0,42392.24,0
+6247,15771442,Pennington,633,France,Male,40.0,,150578.0,1,0.0,1.0,34670.62,1
+6248,INVALID,T'ien,99999,France,Female,46.0,1,0.0,2,0.0,0.0,82106.19,0
+6249,15672185,Liu,590,France,Male,47.0,3,0.0,2,1.0,0.0,171774.5,0
+6250,15806486,Cunningham,705,France,Female,48.0,0,0.0,2,0.0,0.0,149772.61,0

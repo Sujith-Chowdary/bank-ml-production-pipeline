@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1021,15654673,Onyinyechukwuka,625,France,Male,49.0,6,173434.9,1,1.0,0.0,165580.93,1
+67,15696061,Brownless,581,Germany,Female,34.0,1,101633.04,1,1.0,0.0,110431.51,0
+4912,15691004,Yu,407,Spain,Male,37.0,1,0.0,1,1.0,1.0,49161.12,1
+4912,15691004,ERR_409,407,Spain,Male,37.0,1,0.0,1,1.0,1.0,49161.12,1
+4847,15693200,King,752,France,Female,36.0,7,0.0,2,1.0,0.0,184866.86,0
+2000,15567399,Enderby,633,Germany,Male,43.0,3,144164.29,1,1.0,1.0,158646.46,0
+470,15749167,Fisk,753,France,Male,35.0,3,0.0,2,1.0,99999,184843.77,0
+3196,15705298,L?,697,Germany,Male,29.0,0,172693.54,1,0.0,0.0,141798.98,0
+3773,15699486,Johnson,745,Spain,Male,34.0,7,132944.53,1,1.0,1.0,31802.92,0
+6360,15739972,Hughes,650,Germany,Female,45.0,9,152367.21,3,1.0,0.0,150835.21,1

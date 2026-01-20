@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4961,15767626,Carpenter,811,France,Male,42.0,10,0.0,2,1.0,1.0,3797.79,0
+4962,15632521,Cattaneo,689,Germany,Male,45.0,0,130170.82,2,1.0,0.0,150856.38,0
+4963,15665088,Gordon,531,France,Female,-9999,2,0.0,2,0.0,1.0,90537.47,not_a_number
+4964,15652084,Boni,515,France,Male,40.0,0,109542.29,1,1.0,1.0,166370.81,0
+4965,15574761,Lynch,466,France,Female,41.0,3,33563.95,2,1.0,0.0,178994.13,1
+4966,15729515,McCarthy,782,France,Male,36.0,1,148795.17,2,1.0,1.0,195681.43,0
+4967,15734765,Davies,611,France,Male,64.0,9,0.0,2,not_a_number,99999,53277.15,0
+4968,15743817,Hargreaves,621,Germany,Male,40.0,8,174126.75,3,1.0,0.0,172490.78,1
+4969,15572158,,604,Spain,Male,41.0,ERR_397,0.0,1,0.0,0.0,11819.84,0
+4970,15584477,K?,655,Spain,Female,35.0,1,106405.03,1,1.0,1.0,82900.25,0

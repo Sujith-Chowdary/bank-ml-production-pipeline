@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3021,15724423,Wilson,571,France,Female,not_a_number,6,107193.82,2,0.0,0.0,38962.94,0
+3022,ERR_638,T'ang,680,France,,36.0,3,116275.12,1,1.0,1.0,63795.8,0
+3023,15678168,Gibson,648,Spain,Female,27.0,7,0.0,2,1.0,1.0,163060.43,0
+3024,15697020,Hs?eh,,France,Male,39.0,2,91068.56,1,1.0,0.0,26578.69,0
+3025,15610801,Pan,648,Germany,Male,41.0,5,123049.21,1,0.0,1.0,5066.76,0
+3026,15745232,Chikelu,759,France,Female,39.0,6,0.0,2,1.0,1.0,140497.67,0
+3027,15722758,Allan,585,France,Male,40.0,7,0.0,2,0.0,0.0,146156.98,0
+3028,15792102,Yefremova,774,France,Female,42.0,3,137781.65,1,0.0,0.0,199316.19,0
+3029,15675185,###,697,Germany,Female,48.0,2,108128.96,2,1.0,1.0,,0
+3030,15801247,Fan,605,Spain,Male,39.0,10,105317.73,2,1.0,0.0,138021.36,0

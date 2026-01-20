@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8271,15703544,Hung,559,Spain,Male,34.0,0,0.0,1,1.0,0.0,182988.94,0
+8272,15815645,Akhtar,481,France,Male,37.0,8,152303.66,2,1.0,1.0,175082.2,0
+8273,15705739,Toscani,753,Germany,Male,32.0,5,159904.79,1,1.0,0.0,148811.14,0
+8274,15709643,Gray,675,INVALID,Male,32.0,1,0.0,3,1.0,0.0,85901.09,0
+8275,15795275,Warren,748,Germany,Female,31.0,1,,99999,1.0,0.0,199255.32,0
+8276,15737489,Ramsden,610,Spain,Female,46.0,5,116886.59,1,0.0,0.0,107973.44,0
+8277,15775131,Bartlett,580,Spain,Male,32.0,9,142188.2,2,0.0,1.0,128028.6,0
+8278,15765283,Wenz,624,Germany,Female,40.0,3,149961.99,2,1.0,0.0,104610.86,0
+8279,15628715,Kisch,709,France,Female,36.0,8,0.0,2,1.0,1.0,69676.55,0
+8280,15813283,Mai,605,France,Female,34.0,2,0.0,1,0.0,0.0,35982.42,0

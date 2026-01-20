@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6491,15665834,Secombe,760,France,INVALID,34.0,2,not_a_number,2,1.0,0.0,164162.44,0
+6492,15656717,Elewechi,687,France,Female,30.0,6,0.0,2,0.0,0.0,179206.92,0
+6493,15643121,Chu,753,Germany,Female,35.0,5,82453.96,2,0.0,0.0,18254.75,0
+6494,15723671,Lucciano,661,France,Male,35.0,9,100107.99,1,1.0,0.0,83949.68,0
+6495,15752846,Pinto,699,France,Male,28.0,7,0.0,2,1.0,1.0,22684.78,0
+6496,15640852,McGregor,617,Germany,Female,39.0,5,83348.89,3,1.0,0.0,7953.62,1
+6497,15789313,Ugorji,595,Germany,Female,44.0,4,96553.52,2,1.0,0.0,143952.24,1
+6498,15793688,Bancks,669,France,Male,not_a_number,9,201009.64,1,1.0,UNKNOWN,158032.5,1
+6499,15770405,Warlow-Davies,613,France,Female,27.0,5,125167.74,1,1.0,0.0,199104.52,0
+6500,15702561,Dale,782,France,Male,32.0,9,0.0,1,1.0,1.0,87566.97,0

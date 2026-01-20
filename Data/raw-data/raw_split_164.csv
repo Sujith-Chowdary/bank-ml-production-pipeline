@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1631,15634950,Obiajulu,657,Germany,Male,57.0,8,107174.58,1,1.0,1.0,126369.55,1
+1632,not_a_number,Azubuike,350,Spain,Male,54.0,1,152677.48,1,1.0,not_a_number,not_a_number,1
+1633,15745827,Padovesi,617,France,Male,30.0,3,132005.77,1,1.0,0.0,142940.39,0
+1634,15566543,Farmer,562,France,Male,35.0,7,0.0,1,0.0,0.0,48869.67,0
+###,15735222,Ignatieff,705,Spain,Female,23.0,5,0.0,2,1.0,1.0,73131.73,0
+1636,15604804,Lu,516,France,Female,33.0,7,127305.5,1,1.0,1.0,120037.36,0
+1637,15673984,Artemiev,,France,Female,37.0,6,0.0,ERR_278,1.0,0.0,193995.37,0
+1638,15678626,Okonkwo,538,Spain,Female,###,0,0.0,2,0.0,0.0,179453.66,0
+1639,15571550,Dore,699,France,Male,39.0,9,0.0,1,1.0,0.0,80963.92,0
+1640,15723053,T'ang,504,Germany,Male,32.0,8,170291.22,2,0.0,1.0,15658.99,0

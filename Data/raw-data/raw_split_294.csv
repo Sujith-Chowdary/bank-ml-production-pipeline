@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2931,15573452,Manning,663,Germany,Male,42.0,7,115930.87,1,1.0,0.0,19862.78,0
+2932,15776733,Wilson,638,Germany,Female,37.0,7,124513.66,2,1.0,0.0,158610.89,0
+2933,15724858,Begum,688,France,Female,54.0,9,0.0,1,1.0,0.0,191212.63,1
+2934,15713144,Ingrassia,588,Spain,Male,46.0,8,0.0,1,1.0,0.0,61931.21,0
+2935,15690188,Maclean,631,France,Male,33.0,7,0.0,1,1.0,1.0,58043.02,1
+2936,15689425,Olejuru,687,Spain,Male,35.0,8,100988.39,2,1.0,0.0,22247.27,0
+2937,15671766,Enyinnaya,599,France,Male,44.0,10,118577.24,1,1.0,1.0,31448.52,0
+2938,15782806,Watson,718,Spain,Male,28.0,6,0.0,2,1.0,0.0,146875.86,0
+2939,15764419,Langdon,730,France,Male,27.0,5,0.0,2,1.0,1.0,116081.93,0
+2940,15591915,Frolov,533,France,Female,39.0,2,0.0,1,0.0,1.0,73669.94,1

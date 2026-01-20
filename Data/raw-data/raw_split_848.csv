@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8471,15742848,Yermakova,662,France,###,26.0,0,0.0,2,0.0,1.0,72929.96,0
+8472,15612478,Somadina,525,France,Male,51.0,10,0.0,3,1.0,0.0,171045.35,1
+8473,15709621,Wan,662,France,Male,31.0,3,0.0,2,0.0,1.0,27731.05,0
+8474,15802009,Mazzi,770,France,Female,33.0,6,0.0,2,1.0,1.0,126131.9,0
+8475,15698816,Tuan,721,Spain,Female,33.0,4,72535.45,1,1.0,1.0,103931.49,0
+8476,15574830,Townsley,633,Germany,Male,58.0,2,128137.42,2,1.0,0.0,not_a_number,1
+8477,15603082,Yashina,701,France,Male,51.0,9,0.0,2,0.0,0.0,61961.57,0
+8478,15685947,Henderson,556,Germany,Male,42.0,0,115915.53,2,not_a_number,1.0,125435.47,UNKNOWN
+8479,15643048,Mueller,639,France,Male,66.0,0,0.0,2,0.0,1.0,42240.54,0
+8480,15807568,Wright,632,France,Male,50.0,,0.0,2,0.0,0.0,57942.88,0

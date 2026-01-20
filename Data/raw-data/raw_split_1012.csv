@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8286,15572631,Ndubuisi,609,France,Male,-9999,INVALID,0.0,1,0.0,1.0,109895.16,0
+7811,15771059,Welch,756,Germany,Female,34.0,2,148200.72,1,0.0,0.0,194584.48,0
+1524,15751531,Shaw,598,ERR_278,Male,41.0,8,0.0,2,UNKNOWN,1.0,161954.43,0
+8089,15815656,Hopkins,541,Germany,Female,39.0,9,100116.67,1,1.0,1.0,199808.1,1
+8993,15570192,Henry,608,Germany,Female,40.0,8,121729.42,1,0.0,0.0,61164.45,0
+6838,15605455,Tai,664,France,Male,40.0,9,0.0,2,1.0,0.0,194767.3,0
+5378,15810432,Buccho,642,France,Male,72.0,,160541.0,2,1.0,1.0,142223.94,0
+4741,15618661,Chidubem,535,France,Male,30.0,6,103804.97,1,1.0,1.0,125710.53,0
+2226,15774098,Grant,701,Germany,Male,-42,3,125385.49,2,0.0,1.0,99999,0
+569,15795564,Moretti,737,Germany,Male,31.0,5,121192.22,2,1.0,1.0,74890.58,0

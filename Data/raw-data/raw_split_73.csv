@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+721,15721658,Fleming,672,Spain,Female,56.0,2,not_a_number,2,1.0,1.0,not_a_number,1
+722,15578761,Cunningham,459,Spain,Female,42.0,6,129634.25,2,1.0,1.0,177683.02,1
+723,15736879,Obinna,669,France,Male,23.0,1,0.0,2,0.0,0.0,66088.83,0
+724,15571973,Chinwemma,776,France,Female,38.0,2,169824.46,1,1.0,0.0,169291.7,0
+725,15626742,Carpenter,694,France,Male,36.0,3,97530.25,1,1.0,1.0,117140.41,0
+726,15672692,Yin,787,France,Female,42.0,10,145988.65,2,1.0,1.0,79510.37,0
+727,15673570,Olsen,580,France,Male,37.0,9,0.0,2,0.0,1.0,77108.66,0
+728,15767432,Ts'ai,711,France,Female,25.0,7,0.0,3,1.0,1.0,9679.28,0
+729,15654238,Jen,673,France,Female,40.0,5,137494.28,1,1.0,0.0,81753.92,0
+730,15612525,Preston,499,France,Female,57.0,1,0.0,1,0.0,0.0,131372.38,1

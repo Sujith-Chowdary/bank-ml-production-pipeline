@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9731,15638487,She,586,Germany,Male,38.0,2,136858.42,1,0.0,1.0,189143.94,0
+9732,15627859,Nebeolisa,607,Germany,Male,29.0,7,102609.0,1,1.0,0.0,163257.44,0
+9733,15622192,Young,724,Spain,Male,39.0,3,0.0,2,0.0,1.0,95562.81,0
+9734,15789413,Fitzgerald,733,France,Male,64.0,3,0.0,2,1.0,1.0,INVALID,0
+9735,15583221,Arnold,667,Germany,Male,70.0,3,77356.92,2,1.0,1.0,20881.96,0
+9736,15572398,Chidimma,700,France,Female,32.0,8,110923.15,2,1.0,1.0,161845.81,1
+9737,15644103,Wells,659,Spain,Male,78.0,2,151675.65,1,0.0,1.0,49978.67,0
+9738,15741197,Calzada,710,Spain,Male,22.0,8,0.0,3,1.0,0.0,107292.91,0
+9739,15664547,Black,760,France,Male,37.0,7,0.0,1,0.0,0.0,32863.24,1
+9740,15797293,Sopuluchukwu,677,France,Female,25.0,3,0.0,2,1.0,0.0,179608.96,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+891,15768104,Wright,788,Spain,Male,37.0,8,141541.25,1,0.0,0.0,66013.27,0
+892,15780140,Bellucci,435,Germany,Male,32.0,2,###,2,1.0,1.0,5907.11,0
+893,15585255,ERR_881,577,France,Male,42.0,9,0.0,1,1.0,0.0,74077.91,not_a_number
+894,-9999,Ball,703,France,Female,51.0,3,0.0,3,1.0,1.0,77294.56,1
+895,15669987,Sung,728,Germany,Female,35.0,8,125884.95,2,1.0,0.0,54359.02,1
+896,15697000,Mello,728,Germany,Male,32.0,5,61825.5,1,1.0,1.0,156124.93,0
+897,15733119,Mistry,718,France,Male,35.0,8,0.0,2,1.0,0.0,94820.85,0
+898,15800068,T'ien,621,France,Female,40.0,6,not_a_number,1,1.0,0.0,UNKNOWN,0
+899,15654700,Fallaci,523,France,Female,40.0,2,102967.41,1,1.0,0.0,128702.1,1
+900,15756481,ERR_127,657,Germany,Male,25.0,2,171770.55,1,1.0,0.0,22745.5,0

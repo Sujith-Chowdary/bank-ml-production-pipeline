@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3041,15617134,Iqbal,716,France,Male,38.0,4,0.0,2,1.0,0.0,189678.7,0
+3042,15783029,Monaldo,671,France,ERR_562,34.0,7,106603.74,ERR_478,1.0,1.0,26387.71,0
+3043,15622833,Mahon,835,Germany,Female,29.0,10,130420.2,2,0.0,0.0,106276.55,0
+3044,15746422,Muir,636,France,Female,38.0,1,0.0,1,1.0,0.0,45015.38,0
+3045,15750839,Burns,649,Spain,Male,29.0,2,45022.23,1,1.0,1.0,173495.77,0
+3046,15749130,Dyer,621,Germany,Male,27.0,1,74298.43,1,1.0,1.0,52581.96,0
+3047,15779862,Lyons,658,Germany,Female,31.0,3,133003.03,1,0.0,1.0,146339.27,1
+3048,15767871,H?,784,Spain,Male,48.0,7,0.0,2,1.0,1.0,182609.97,0
+3049,15679651,Gardiner,783,Spain,Female,37.0,1,136689.66,1,1.0,0.0,197890.65,0
+3050,15576219,Cameron,615,France,Male,32.0,4,0.0,2,1.0,1.0,6225.63,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+491,15714689,Houghton,591,Spain,Male,29.0,1,97541.24,1,1.0,1.0,196356.17,0
+492,15699005,Martin,710,France,Female,41.0,2,156067.05,1,1.0,1.0,9983.88,0
+493,,Tan,639,France,Female,,4,81550.94,2,0.0,1.0,118974.77,ERR_589
+494,15725679,Hsia,531,France,Female,47.0,6,0.0,1,0.0,0.0,194998.34,1
+495,15706116,Westerberg,673,France,Female,38.0,2,-9999,2,0.0,0.0,134901.34,1
+496,15804256,Hale,765,Germany,Male,36.0,8,92310.54,2,1.0,1.0,72924.56,0
+497,15763460,Kryukova,622,,Female,32.0,6,169089.38,2,1.0,0.0,101057.95,0
+498,15733616,Sopuluchukwu,806,France,Male,40.0,5,80613.93,1,1.0,1.0,142838.64,0
+499,15591995,Barry,757,Germany,Male,26.0,8,121581.56,2,1.0,1.0,127059.04,0
+500,15677020,Selezneva,570,France,Female,58.0,8,0.0,1,0.0,1.0,116503.92,1

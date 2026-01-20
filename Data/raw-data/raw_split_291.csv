@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2901,15814092,Hao,626,Spain,Female,26.0,8,148610.41,3,0.0,1.0,104502.02,1
+2902,15603246,Genovesi,498,France,Male,73.0,2,170241.7,2,1.0,1.0,165407.96,0
+2903,15804002,Kovalev,691,France,Female,33.0,1,128306.83,1,1.0,1.0,113580.79,0
+2904,15728773,Hsieh,568,France,Female,47.0,7,0.0,2,1.0,1.0,45978.39,0
+2905,15598044,Debellis,715,France,Female,35.0,3,0.0,1,1.0,1.0,152012.36,0
+2906,15694444,Chibueze,680,Germany,Male,32.0,7,175454.0,1,0.0,1.0,77349.92,0
+2907,15600575,Padovano,802,Spain,Male,41.0,6,0.0,2,1.0,0.0,47322.05,0
+2908,15727311,Yen,539,France,Female,22.0,0,100885.93,2,1.0,1.0,38772.65,0
+2909,15570769,Kibble,494,France,Male,-9999,not_a_number,93320.8,1,1.0,1.0,not_a_number,0
+2910,15606274,Lori,594,Germany,Male,38.0,6,63176.44,2,1.0,1.0,14466.08,0

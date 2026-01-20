@@ -1,0 +1,9 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+72,15620344.0,McKee,813,France,Male,29.0,6,0.0,1,1.0,0.0,33953.87,0
+74,15779052.0,Ballard,604,Germany,Female,25.0,5,157780.84,2,1.0,1.0,58426.81,0
+75,15770811.0,Wallace,519,France,Male,36.0,9,0.0,2,0.0,1.0,145562.4,0
+76,15780961.0,Cavenagh,735,France,Female,21.0,1,178718.19,2,1.0,0.0,22388.0,0
+77,,Hu,664,France,Male,55.0,8,0.0,2,1.0,1.0,139161.64,0
+78,15662085.0,Read,678,France,Female,32.0,9,0.0,1,1.0,1.0,148210.64,0
+79,15575185.0,Bushell,757,Spain,Male,33.0,5,77253.22,1,0.0,1.0,194239.63,0
+80,15803136.0,Postle,416,Germany,Female,41.0,10,122189.66,2,1.0,0.0,98301.61,0

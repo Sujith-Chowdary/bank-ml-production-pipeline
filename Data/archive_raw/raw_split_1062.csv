@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2732,-9999,Liao,670,France,Female,33.0,7,0.0,2,1.0,1.0,88187.81,0
+7040,15631685,Lambert,523,Germany,Male,60.0,1,163894.35,1,0.0,1.0,57061.71,0
+9350,15749093,Tretyakova,801,France,Male,43.0,4,158713.08,2,0.0,0.0,98586.14,0
+1141,15566251,Ferrari,618,France,Female,37.0,5,96652.86,1,1.0,0.0,98686.4,1
+1141,15566251,Ferrari,618,France,Female,37.0,5,96652.86,1,1.0,0.0,98686.4,
+8206,15800793,St Clair,477,Germany,Female,39.0,4,182491.57,1,1.0,0.0,185830.72,0
+3770,15663263,Collins,698,France,Male,47.0,5,156265.31,2,0.0,0.0,1055.66,0
+7799,15774127,Potter,518,France,Male,46.0,3,0.0,2,1.0,0.0,76515.79,0
+7073,15775750,Yao,686,France,Male,37.0,9,134560.62,1,1.0,0.0,27596.39,0
+9125,15753639,ERR_901,608,France,Male,37.0,5,146093.39,2,0.0,0.0,160593.41,0

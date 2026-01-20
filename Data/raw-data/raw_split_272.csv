@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2711,15777067,Uspenskaya,634,Germany,Male,37.0,1,89696.84,2,1.0,1.0,193179.88,0
+2712,15775741,Powell,608,France,Female,28.0,9,0.0,2,1.0,1.0,125062.02,0
+2713,15628170,Brown,565,Germany,Female,32.0,9,68067.24,1,1.0,0.0,143287.58,0
+2714,15701318,Poole,763,Spain,Male,67.0,9,148564.66,1,0.0,1.0,87236.4,0
+2715,15710928,McChesney,665,France,Female,55.0,8,136354.16,1,1.0,1.0,93769.89,0
+2716,15682547,Lucchese,649,France,Male,38.0,1,122214.0,1,0.0,1.0,88965.46,0
+2717,15631170,Clements,695,France,Male,45.0,3,0.0,2,1.0,1.0,30793.61,0
+2718,15648702,Yuriev,775,Germany,Male,70.0,6,119684.88,2,1.0,1.0,74532.02,0
+2719,15783444,Endrizzi,788,France,Female,39.0,3,135139.33,1,0.0,1.0,113086.08,0
+2720,15809178,Pan,569,Germany,Female,,9,146100.75,1,1.0,,32574.01,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5991,15625494,Li Fonti,573,France,Female,32.0,9,125321.84,2,1.0,1.0,130234.63,0
+5992,15723737,Pitcher,680,France,Male,27.0,3,0.0,1,1.0,0.0,32454.26,0
+5993,15682955,Capon,758,France,Female,32.0,2,84378.9,1,1.0,1.0,75396.43,0
+5994,15758856,Kable,597,France,Male,45.0,7,0.0,2,0.0,0.0,167756.45,0
+5995,not_a_number,Lo Duca,580,Germany,ERR_729,35.0,10,ERR_629,2,1.0,1.0,24799.47,0
+5996,15783865,Kulikova,,France,Male,59.0,,119380.37,1,1.0,1.0,60429.43,0
+5997,15745455,Navarrete,638,ERR_509,Male,62.0,4,108716.59,2,1.0,99999,UNKNOWN,0
+5998,15583033,Huguley,640,France,Female,20.0,4,0.0,2,0.0,1.0,78310.82,0
+5999,15644212,Han,644,Spain,Male,28.0,0,0.0,2,1.0,0.0,119419.37,0
+6000,15735688,Horsley,753,France,Female,31.0,6,106596.29,1,0.0,0.0,91305.77,0

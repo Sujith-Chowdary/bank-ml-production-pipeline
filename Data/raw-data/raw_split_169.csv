@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1681,15811236,Burns,705,Spain,Male,39.0,6,133261.13,1,1.0,1.0,78065.9,0
+1682,15746749,Fleming,681,Spain,Female,32.0,3,0.0,2,1.0,1.0,-9999,0
+1683,15662758,Watson,620,France,Male,41.0,0,97925.11,1,1.0,0.0,85000.32,INVALID
+1684,15596939,Obiajulu,711,France,Male,52.0,5,0.0,UNKNOWN,1.0,1.0,159808.95,0
+1685,15572093,Han,613,France,Female,24.0,7,140453.91,1,1.0,0.0,129001.3,0
+1686,15713826,Ferguson,613,Germany,Female,20.0,0,117356.19,1,0.0,0.0,113557.7,1
+1687,15570205,Tao,682,Spain,Male,36.0,5,0.0,2,1.0,1.0,147758.51,0
+1688,15723613,Le Grand,UNKNOWN,Spain,Male,37.0,4,137204.77,1,1.0,1.0,28865.59,0
+1689,15804610,Valdez,601,France,###,not_a_number,1,0.0,2,0.0,1.0,160607.06,0
+1690,15700854,Cunningham,595,Spain,Male,35.0,8,0.0,1,1.0,0.0,100015.79,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4751,15597487,Hunter,850,France,Female,35.0,5,0.0,1,1.0,1.0,80992.8,0
+4752,15763256,Sheppard,661,Germany,Female,64.0,8,128751.65,2,1.0,0.0,189398.18,1
+4753,15620111,Fan,659,France,Male,54.0,8,133436.52,1,1.0,0.0,56787.8,0
+4754,15623053,Muir,454,Spain,Male,40.0,2,123177.01,1,1.0,0.0,148309.98,0
+4755,15595592,Lai,708,France,Female,59.0,2,0.0,1,1.0,0.0,179673.11,1
+4756,15740072,Padovesi,720,France,Female,37.0,2,120328.88,2,1.0,1.0,138470.21,0
+4757,15778005,Kemp,785,France,Female,39.0,1,130147.98,1,1.0,0.0,163798.41,1
+4758,15671514,Greece,743,Spain,Female,36.0,8,92716.96,UNKNOWN,1.0,1.0,33693.78,ERR_210
+4759,15797149,Young,493,Spain,Female,48.0,7,0.0,2,1.0,0.0,48545.1,0
+4760,15586931,Chukwueloka,557,Spain,Male,34.0,3,0.0,1,0.0,1.0,123427.98,-9999

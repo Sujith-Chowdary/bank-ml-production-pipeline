@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+UNKNOWN,15572626,Fennell,579,Spain,Male,37.0,4,0.0,INVALID,1.0,1.0,32246.63,0
+6182,15797194,T'ao,570,France,Male,39.0,10,129674.89,2,1.0,0.0,80552.36,0
+6183,15723786,Morris,709,France,Female,37.0,9,0.0,2,1.0,0.0,16733.59,0
+6184,15642726,Holmes,611,France,Male,53.0,3,83568.26,1,0.0,0.0,1235.49,0
+6185,15664339,Yu,775,Spain,Male,48.0,4,178144.91,2,0.0,0.0,50168.41,1
+6186,15754526,Walker,699,Germany,Male,36.0,6,147137.74,1,1.0,1.0,33687.9,0
+6187,15703037,Edwards,618,France,Male,37.0,5,0.0,1,0.0,1.0,178705.45,1
+6188,15751412,Harvey,704,France,Male,36.0,3,114370.41,1,0.0,1.0,66810.48,0
+6189,15609558,McDonald,835,Germany,Female,47.0,5,108289.28,2,1.0,1.0,45859.55,1
+6190,15572408,Chambers,714,Germany,Male,39.0,3,149887.49,2,1.0,0.0,63846.36,0

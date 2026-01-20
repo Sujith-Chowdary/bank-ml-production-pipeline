@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9761,15632143,Lung,652,France,Male,31.0,2,119148.55,1,0.0,0.0,149740.22,0
+9762,15736778,Adams,807,Germany,Female,60.0,1,72948.58,2,1.0,1.0,17355.36,0
+9763,15734917,Castiglione,708,Germany,Male,21.0,8,133974.36,2,1.0,0.0,50294.09,0
+9764,15643903,Yao,619,France,Male,27.0,1,154483.98,1,1.0,0.0,156394.74,0
+9765,15569526,Morales,601,France,Male,40.0,10,98627.13,2,0.0,0.0,77977.69,0
+9766,15777067,Thomas,445,France,Male,64.0,2,136770.67,1,0.0,1.0,43678.06,0
+9767,15795511,Vasiliev,800,Germany,Male,39.0,4,95252.72,1,1.0,0.0,13906.34,0
+9768,15610419,Chukwueloka,554,France,Male,33.0,3,117413.95,1,1.0,1.0,12766.74,0
+9769,15644994,Ko,714,Germany,Male,54.0,4,137986.58,2,0.0,1.0,51308.54,1
+9770,15703707,Atkins,656,France,Male,44.0,10,143571.52,1,0.0,0.0,127444.14,0

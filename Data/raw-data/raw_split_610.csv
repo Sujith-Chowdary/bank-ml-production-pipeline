@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6091,15738785,Kang,545,France,Male,26.0,7,0.0,2,0.0,1.0,156598.23,0
+6092,15777896,Chukwudi,850,Germany,Female,33.0,2,83415.04,1,0.0,1.0,74917.64,0
+6093,15628963,Frolova,601,Germany,Male,43.0,3,141859.12,2,,1.0,111249.62,0
+6094,15742126,Chiu,712,Germany,Male,38.0,7,132767.66,2,1.0,1.0,59115.77,0
+6095,15575623,Simpson,589,France,Female,31.0,10,110635.32,1,1.0,0.0,148218.86,0
+6096,15741652,McLean,600,Spain,Male,37.0,8,177657.35,1,1.0,1.0,77142.32,0
+6097,15738884,Hu,642,Germany,Male,41.0,4,157777.58,1,1.0,0.0,67484.6,0
+99999,15752097,Savage,INVALID,Germany,Male,47.0,9,107915.94,2,1.0,1.0,63452.18,1
+6099,15803005,Wallace,570,Germany,Female,57.0,5,86568.75,1,0.0,1.0,103660.31,0
+6100,15743498,Winter,ERR_386,Germany,Male,52.0,9,137755.76,1,1.0,0.0,163191.99,1

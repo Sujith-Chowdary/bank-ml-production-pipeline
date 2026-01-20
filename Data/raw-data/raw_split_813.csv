@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8121,15676645,Parry,523,France,Male,45.0,5,0.0,2,1.0,1.0,121428.2,0
+8122,15567335,Cockett,793,France,Male,35.0,2,0.0,2,1.0,1.0,79704.12,0
+8123,15603749,Galkina,564,France,Female,53.0,2,45472.28,1,1.0,1.0,41055.71,1
+8124,15608956,Su,711,France,Male,33.0,1,0.0,1,0.0,0.0,41590.4,0
+8125,15733872,Marino,791,Germany,Female,33.0,10,130229.71,2,0.0,0.0,54019.93,1
+8126,15666982,Spears,629,Germany,Female,38.0,9,123948.85,1,1.0,0.0,76053.07,0
+8127,15602647,Cunningham,729,Germany,Male,39.0,6,127415.85,1,1.0,INVALID,184977.2,1
+8128,not_a_number,Taylor,651,Germany,Male,35.0,8,110067.71,1,1.0,0.0,127678.95,1
+99999,15682928,Chiazagomekpere,695,Spain,Male,39.0,4,65521.2,1,1.0,1.0,1243.97,0
+8130,15729246,Hardacre,847,Spain,Male,31.0,5,0.0,2,1.0,1.0,76326.67,0

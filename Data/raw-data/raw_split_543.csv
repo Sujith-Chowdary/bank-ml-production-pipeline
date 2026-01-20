@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5421,15583462,Graham,695,France,Male,28.0,5,171069.39,2,1.0,1.0,88689.4,0
+5422,15757661,Trevisano,589,France,Female,39.0,,0.0,2,0.0,0.0,,0
+5423,15729117,Trevisano,607,France,Female,31.0,1,102523.88,1,1.0,1.0,166792.71,0
+5424,15749671,K?,794,France,Male,-9999,6,0.0,2,1.0,1.0,not_a_number,0
+5425,15566253,Manning,580,Germany,Male,44.0,9,143391.07,1,0.0,0.0,146891.07,1
+5426,15595153,Tucker,644,,Female,44.0,8,106022.73,2,0.0,UNKNOWN,148727.42,0
+5427,15698572,Schaffer,636,Spain,Female,36.0,1,0.0,1,1.0,0.0,43134.58,0
+5428,not_a_number,Esomchi,599,Germany,Male,36.0,3,128960.21,2,1.0,1.0,40318.33,0
+5429,15623082,Ch'ang,507,France,Female,35.0,2,0.0,2,1.0,0.0,97633.93,0
+5430,15797905,Walker,682,France,Female,48.0,7,0.0,2,1.0,0.0,65069.03,0

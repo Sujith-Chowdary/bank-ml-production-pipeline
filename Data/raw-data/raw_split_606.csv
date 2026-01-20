@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6051,15626414,Russell,703,France,Male,44.0,6,98862.54,1,1.0,0.0,151516.7,
+6052,15623220,Brown,723,Spain,Female,45.0,4,0.0,2,1.0,0.0,37214.39,0
+6053,15752857,Palerma,452,Germany,Male,52.0,1,98443.14,2,0.0,0.0,92033.98,0
+6054,15677908,Gilbert,552,Spain,Male,42.0,4,0.0,-9999,0.0,0.0,195692.3,0
+6055,15773013,Uvarov,633,France,Female,47.0,0,0.0,1,1.0,1.0,6342.84,1
+6056,15623972,Wisdom,479,Germany,Female,23.0,9,123575.51,1,0.0,1.0,95148.28,0
+6057,15738627,Hussain,768,France,Male,25.0,6,0.0,2,1.0,1.0,21215.67,0
+6058,15643392,Woods,742,France,Male,31.0,4,105239.1,1,1.0,1.0,19700.24,0
+6059,15684868,Cameron,668,Germany,Male,56.0,9,110993.79,1,1.0,0.0,134396.64,1
+6060,15627854,Mai,707,Spain,Male,44.0,3,0.0,2,1.0,1.0,135077.01,0

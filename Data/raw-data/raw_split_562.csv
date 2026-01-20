@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5611,15783816,Lori,733,France,Female,28.0,5,0.0,2,0.0,0.0,12761.16,0
+5612,15721207,Piazza,625,Germany,Male,42.0,6,100047.33,1,1.0,0.0,UNKNOWN,0
+5613,15764072,Somerville,759,France,Female,31.0,1,109848.6,1,1.0,1.0,42012.55,0
+5614,15689412,Christie,604,France,Female,32.0,7,127849.38,1,1.0,0.0,INVALID,0
+5615,15645371,Grave,512,Spain,Female,ERR_727,3,0.0,2,1.0,not_a_number,56408.14,0
+5616,15775339,Lori,520,France,Female,29.0,8,95947.76,1,1.0,0.0,4696.44,0
+5617,15585256,Iloerika,805,Spain,Male,26.0,2,0.0,2,1.0,1.0,25042.1,0
+5618,15797329,Muir,626,France,Male,43.0,4,137638.69,1,1.0,0.0,130442.08,1
+5619,15780220,Pauley,656,France,Male,,10,0.0,1,1.0,1.0,136521.82,0
+5620,15648951,Kao,785,Spain,Male,41.0,99999,0.0,2,1.0,1.0,199108.88,0

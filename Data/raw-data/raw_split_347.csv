@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3461,15641662,Enticknap,470,Germany,Male,39.0,5,117469.91,2,###,0.0,63705.9,0
+3462,15813422,Lu,781,Spain,Male,35.0,4,80790.74,1,1.0,0.0,116429.51,0
+3463,15713596,Ugochukwu,428,France,Female,62.0,1,107735.93,1,0.0,1.0,58381.77,0
+3464,not_a_number,Mann,600,Germany,Male,43.0,8,133379.41,1,1.0,0.0,177378.66,1
+3465,15689031,###,697,Spain,Female,37.0,7,168066.87,1,1.0,0.0,35450.53,0
+3466,15763704,Docherty,692,Germany,Female,43.0,2,69014.49,2,0.0,0.0,164621.43,0
+3467,15631339,Adams,791,France,Male,28.0,4,0.0,1,1.0,0.0,174435.48,0
+3468,15771509,Hirst,538,Germany,Female,42.0,1,98548.62,2,0.0,1.0,94047.75,0
+3469,15769586,Horan,820,France,Female,49.0,1,0.0,2,1.0,1.0,119087.25,0
+3470,15656096,Cumbrae-Stewart,679,Spain,Female,ERR_463,3,76554.06,1,1.0,1.0,184800.27,0

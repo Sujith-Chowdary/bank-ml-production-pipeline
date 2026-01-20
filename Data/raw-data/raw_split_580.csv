@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5791,15646351,Somerville,486,Spain,Male,27.0,7,0.0,2,1.0,0.0,28823.04,0
+5792,15730044,Greco,809,Germany,Female,42.0,6,64497.94,3,0.0,1.0,182436.81,1
+5793,15795186,Leonard,562,France,Male,38.0,5,0.0,1,1.0,0.0,115700.2,0
+5794,15782630,McKenzie,not_a_number,Spain,Female,32.0,8,0.0,2,1.0,0.0,16725.53,0
+5795,15694125,McElhone,669,France,Male,57.0,5,0.0,2,1.0,1.0,56875.76,0
+5796,15565891,Dipietro,709,France,Male,not_a_number,8,0.0,2,1.0,0.0,56214.09,0
+5797,15674254,Kerr,554,Spain,Female,ERR_913,not_a_number,0.0,2,1.0,1.0,193412.05,
+5798,15775206,Hunter,699,France,Male,37.0,10,0.0,2,0.0,0.0,83263.04,0
+5799,15797627,Niehaus,732,Spain,Male,54.0,0,134249.7,1,0.0,1.0,13404.4,0
+5800,15649853,Craig,625,France,Female,45.0,3,0.0,1,1.0,1.0,184474.15,1

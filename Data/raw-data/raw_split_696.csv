@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6951,15667392,L?,652,Spain,Female,38.0,6,123081.84,2,1.0,1.0,188657.97,0
+6952,15738889,Shih,658,France,Male,42.0,8,102870.93,1,0.0,1.0,103764.55,1
+6953,15598838,Greco,659,France,Female,37.0,1,151105.68,1,1.0,1.0,140934.57,0
+6954,15579109,Napolitano,574,Germany,Male,35.0,5,163856.76,1,1.0,1.0,15118.2,0
+6955,15799042,Zaytseva,611,France,Male,38.0,7,0.0,1,1.0,1.0,63202.0,0
+6956,15697042,Genovesi,738,Spain,Male,35.0,8,127290.61,1,1.0,0.0,16081.62,0
+not_a_number,15696605,Angelo,571,France,UNKNOWN,49.0,4,180614.04,1,0.0,0.0,523.0,0
+6958,15802274,Waters,686,France,Female,44.0,7,55053.62,1,1.0,0.0,181757.19,0
+6959,15596808,Maclean,679,Spain,Male,33.0,4,96110.22,1,1.0,0.0,1173.23,0
+6960,15705403,Seleznyova,617,Spain,Female,46.0,3,106521.49,1,0.0,1.0,86587.37,0

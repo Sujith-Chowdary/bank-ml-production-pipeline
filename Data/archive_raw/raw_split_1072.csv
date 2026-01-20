@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9304,15741403,Amechi,698,,Female,38.0,1,171848.38,1,0.0,0.0,16957.45,0
+6579,15786078,Loginov,850,ERR_679,Female,28.0,9,0.0,2,1.0,0.0,185821.41,0
+8601,15755405,Hudson,710,France,Male,43.0,9,128284.45,1,1.0,0.0,32996.89,1
+1735,15808846,Horton,672,Germany,Female,21.0,3,165878.76,2,1.0,1.0,164537.17,0
+9602,15797692,Volkova,659,France,Female,33.0,7,89939.62,1,1.0,0.0,136540.09,0
+6812,not_a_number,Oguejiofor,779,France,Female,42.0,5,0.0,2,0.0,0.0,25951.91,0
+5134,15668104,Kerr,479,Spain,Male,37.0,6,118433.94,1,,1.0,160060.9,0
+9199,15670266,Shih,499,France,Female,28.0,4,141792.61,1,1.0,1.0,22001.91,0
+1873,15706593,Ellis,850,Spain,Female,50.0,10,0.0,2,1.0,1.0,33741.84,0
+5951,15806808,Hope,834,Germany,Female,57.0,8,112281.6,3,1.0,0.0,140225.14,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7981,15654379,Taylor,497,Spain,Male,27.0,7,149400.27,1,0.0,0.0,167522.19,0
+7982,INVALID,Yen,599,Germany,Male,38.0,9,89111.63,1,ERR_919,0.0,,0
+7983,15665129,Kapustin,545,Germany,Male,33.0,1,132527.9,2,0.0,1.0,107429.71,0
+7984,15628272,Singh,774,France,Female,36.0,9,114997.42,1,1.0,0.0,75304.09,0
+7985,15678206,Yeh,464,France,Male,46.0,6,161798.53,1,1.0,-9999,182944.47,0
+7986,15678427,Genovese,696,Germany,Female,27.0,2,96129.32,2,1.0,1.0,5983.7,0
+7987,15678067,Boyle,667,Spain,Male,45.0,3,0.0,2,0.0,0.0,163655.01,0
+7988,15793331,Blair,812,France,Male,32.0,5,133050.97,2,1.0,0.0,89385.92,0
+7989,15699532,Okagbue,516,France,Male,51.0,8,120124.35,2,0.0,1.0,168773.54,0
+7990,,Khan,645,France,Male,39.0,8,0.0,2,99999,0.0,96864.36,0

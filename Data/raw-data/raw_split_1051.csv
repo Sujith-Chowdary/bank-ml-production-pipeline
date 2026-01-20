@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2346,15641250,Calabresi,794,Spain,Male,38.0,9,179581.31,not_a_number,1.0,0.0,23596.24,0
+1397,15700656,Dale,636,Spain,Female,33.0,0,0.0,1,1.0,0.0,92277.47,1
+4931,15569670,Alexeyeva,627,Germany,Male,30.0,6,112372.96,99999,1.0,1.0,118029.09,0
+4173,15757777,Pai,636,France,Female,35.0,2,0.0,2,1.0,1.0,23129.46,0
+830,15730360,Yuan,577,France,Female,39.0,10,0.0,2,1.0,0.0,10553.31,0
+6264,15698031,Dawson,445,France,Male,37.0,3,0.0,2,1.0,1.0,180012.39,0
+6070,UNKNOWN,Tsao,576,Spain,ERR_434,52.0,2,100549.43,2,1.0,1.0,16644.16,0
+4959,15594502,Zotov,655,France,Male,37.0,6,109093.41,2,1.0,0.0,1775.52,0
+2834,15680346,Chuang,683,Spain,Male,40.0,8,0.0,1,1.0,0.0,75848.22,0
+8928,15801605,Rizzo,626,France,Female,39.0,0,0.0,2,1.0,1.0,83295.09,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3871,15746341,Ejikemeifeuwa,630,France,Male,40.0,8,0.0,2,1.0,1.0,42495.81,0
+3872,15662091,Adams,570,Spain,Male,21.0,7,116099.82,1,1.0,1.0,148087.62,0
+3873,15620123,Christie,605,France,Male,39.0,6,111169.91,1,0.0,0.0,9641.4,0
+3874,15616240,Yeh,530,Spain,Male,37.0,4,0.0,2,1.0,1.0,164844.37,0
+3875,15624186,McGregor,813,Germany,Female,25.0,5,123616.43,1,0.0,1.0,132959.33,0
+3876,15605036,Pisano,704,Spain,Female,37.0,9,155619.58,1,1.0,1.0,135088.58,0
+3877,15805151,Ginikanwa,565,Germany,Male,31.0,2,89558.39,2,1.0,1.0,4441.54,0
+3878,15753847,Hawkins,645,Spain,Male,45.0,4,0.0,1,0.0,1.0,174916.85,-9999
+3879,15653222,Otutodilichukwu,526,Germany,Female,32.0,6,131938.92,2,1.0,1.0,1795.93,0
+3880,15757541,Rickard,778,France,Female,33.0,9,151772.63,2,0.0,0.0,180249.94,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3951,15602841,Lockett,794,Spain,Female,28.0,5,0.0,2,0.0,1.0,86699.98,0
+3952,15619972,Akabueze,807,France,Female,47.0,9,167664.83,1,0.0,0.0,125440.11,1
+3953,UNKNOWN,Phelps,,France,Female,34.0,7,141525.55,1,0.0,,9443.15,0
+3954,15633546,Frederick,652,Spain,Female,33.0,3,124832.51,1,1.0,0.0,195877.06,0
+ERR_618,15810347,Beneventi,99999,France,Female,34.0,9,132121.71,1,0.0,1.0,105409.31,0
+3956,15695168,Bruce,625,France,Male,39.0,2,0.0,2,1.0,0.0,100403.05,0
+3957,15754342,Green,597,Germany,Female,60.0,0,78539.84,1,0.0,1.0,48502.88,0
+3958,15756610,Carlson,657,Germany,Female,38.0,5,123770.46,1,0.0,0.0,47019.66,1
+3959,15640917,Tang,633,France,Male,43.0,5,0.0,2,1.0,1.0,48249.88,0
+3960,15663164,Yudin,663,Germany,Male,49.0,7,116150.65,3,1.0,1.0,84358.71,UNKNOWN

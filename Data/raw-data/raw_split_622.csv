@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6211,15592197,Simmons,522,Spain,Male,30.0,3,0.0,2,1.0,0.0,145490.85,0
+6212,15793116,Beneventi,502,Germany,Female,40.0,7,117304.29,1,0.0,0.0,196278.32,0
+6213,15638231,Chung,730,Spain,Female,62.0,2,0.0,2,1.0,1.0,162889.1,0
+6214,15697678,Maxwell,590,Germany,Male,36.0,6,92340.69,2,1.0,1.0,174667.58,0
+6215,15800412,Dale,458,Germany,Male,35.0,9,146780.52,2,1.0,-42,3476.38,0
+6216,15597610,Stevens,553,Spain,Male,41.0,6,144974.55,1,1.0,1.0,19344.92,0
+6217,15726634,ERR_822,479,France,Male,47.0,1,not_a_number,not_a_number,1.0,0.0,95270.83,0
+6218,15670866,Chiu,693,France,Male,31.0,2,0.0,2,1.0,1.0,107759.31,0
+6219,15667462,Duncan,707,Spain,Male,43.0,10,0.0,2,1.0,0.0,118368.2,0
+6220,15662574,Brady,636,Spain,Male,37.0,1,115137.26,1,1.0,0.0,52484.01,-9999

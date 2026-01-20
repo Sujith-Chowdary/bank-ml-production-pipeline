@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7221,15706637,Chang,718,Spain,Male,40.0,9,not_a_number,2,0.0,0.0,121537.91,0
+7222,15690492,Palermo,625,France,Male,41.0,6,97663.16,2,1.0,0.0,57128.78,0
+7223,15694237,McEwan,744,Spain,Male,39.0,4,95161.75,1,1.0,0.0,19409.77,0
+7224,15729771,Davide,799,Germany,ERR_591,31.0,9,154586.92,not_a_number,0.0,1.0,88604.89,1
+7225,15609823,Chieloka,751,Spain,Female,34.0,8,127095.14,2,0.0,0.0,479.54,0
+7226,15793366,Humphreys,781,Germany,Male,35.0,7,92526.15,2,1.0,1.0,173837.54,0
+7227,15614813,Cocci,777,Germany,Female,46.0,0,107362.8,1,1.0,0.0,487.3,0
+7228,15566495,Hanson,704,Spain,Female,24.0,2,0.0,1,1.0,0.0,35600.25,1
+7229,15707602,Macleod,539,France,Female,47.0,2,127286.04,2,1.0,1.0,166929.43,1
+7230,15635244,Ritchie,716,France,Female,29.0,6,0.0,2,1.0,1.0,98998.61,0

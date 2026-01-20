@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6071,15678173,Collee,629,Spain,Male,35.0,4,174588.8,2,0.0,1.0,158420.14,0
+6072,15665222,Lettiere,625,Spain,Male,52.0,8,121161.57,1,1.0,0.0,48988.28,0
+6073,15803908,Fu,628,France,Male,45.0,9,0.0,2,1.0,1.0,96862.56,0
+6074,15586039,Bergamaschi,471,Germany,Female,36.0,5,90063.74,2,1.0,1.0,96366.7,0
+6075,15802570,Dyer,811,France,Female,45.0,5,0.0,2,1.0,1.0,146123.19,0
+6076,15781451,Buccho,504,France,Male,42.0,3,134936.97,2,0.0,0.0,135178.91,0
+6077,15721019,Jones,687,France,Female,24.0,3,110495.27,1,-42,0.0,158615.41,0
+6078,15684865,Nebechi,660,Germany,Female,37.0,2,133200.09,-9999,0.0,-9999,71433.88,0
+6079,15730657,Ibekwe,548,France,Female,41.0,4,82596.8,1,0.0,1.0,55672.09,0
+6080,15741417,Gorshkov,609,Germany,Male,31.0,9,103837.75,1,1.0,,not_a_number,0

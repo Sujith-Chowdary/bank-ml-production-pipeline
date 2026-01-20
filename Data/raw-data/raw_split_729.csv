@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7281,15611973,Tuan,804,France,Male,55.0,7,0.0,2,1.0,1.0,118752.6,0
+7282,15735572,Lawrence,629,France,Male,59.0,9,not_a_number,1,1.0,1.0,116848.79,1
+7283,15567860,Burrows,581,Spain,Female,44.0,7,189318.16,2,1.0,0.0,45026.23,1
+7284,15795690,Shao,667,France,Male,31.0,3,99513.91,1,1.0,1.0,189657.26,0
+7285,15668347,White,667,Spain,Male,35.0,4,97585.32,2,0.0,0.0,57213.46,0
+7286,15725028,Chialuka,679,France,Male,29.0,3,0.0,2,1.0,1.0,63687.06,0
+7287,15751167,Toscano,680,France,Female,43.0,4,0.0,2,1.0,1.0,58761.33,0
+7288,15633944,McKay,644,Spain,Male,32.0,3,136659.74,1,1.0,1.0,14187.78,0
+7289,15672637,Voronkov,571,France,Female,30.0,4,85755.86,1,1.0,0.0,145115.95,0
+7290,15680895,Sal,627,Spain,Female,35.0,7,0.0,1,1.0,0.0,187718.26,0

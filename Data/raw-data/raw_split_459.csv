@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4581,-42,Johnstone,478,France,Female,32.0,6,71187.24,1,1.0,1.0,ERR_860,ERR_236
+4582,15746127,Hort,ERR_953,France,Female,47.0,2,0.0,2,1.0,0.0,36099.7,0
+4583,15663625,Johnson,501,France,Male,37.0,4,0.0,2,0.0,0.0,12470.3,0
+4584,15604891,Zaytseva,624,Spain,Female,38.0,8,0.0,2,1.0,0.0,95403.41,0
+4585,15589666,Sorokina,595,France,Female,39.0,9,136422.41,1,not_a_number,1.0,151757.81,0
+4586,15627881,Diehl,603,France,Male,30.0,8,0.0,2,1.0,1.0,47536.46,0
+4587,15664895,Onuchukwu,602,France,Female,25.0,0,0.0,2,1.0,1.0,101274.17,0
+4588,15676094,Osonduagwuike,500,France,Female,34.0,6,0.0,1,1.0,1.0,140268.45,0
+4589,15761720,Mead,422,France,Male,41.0,6,153238.88,1,1.0,0.0,11663.09,0
+4590,15611961,Stewart,615,France,Male,35.0,7,0.0,2,1.0,0.0,150784.29,0

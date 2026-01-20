@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4921,15613699,Maurer,515,France,Male,33.0,not_a_number,0.0,2,1.0,1.0,136028.97,0
+4922,15748414,Chiang,526,Spain,Female,not_a_number,8,114634.63,2,1.0,0.0,110114.38,1
+4923,15751203,Cattaneo,702,France,Male,26.0,5,,2,1.0,1.0,100442.22,1
+4924,15662658,Grieve,651,Germany,Male,34.0,2,90355.12,2,not_a_number,0.0,193597.94,0
+4925,15574868,Lowell,792,Germany,Male,36.0,5,115725.24,2,0.0,0.0,1871.25,0
+4926,15790282,Trentino,817,Germany,Male,58.0,3,114327.59,2,1.0,1.0,42831.11,0
+4927,15762927,Sung,674,Germany,Female,36.0,6,100762.64,1,1.0,0.0,182156.86,0
+4928,15803456,Yen,641,France,Female,40.0,9,0.0,1,0.0,0.0,151648.66,1
+4929,15771857,Philipp,513,Spain,Male,39.0,7,89039.9,2,1.0,1.0,146738.83,0
+4930,15700601,Dynon,561,France,Male,34.0,1,78829.53,1,1.0,1.0,12148.2,0

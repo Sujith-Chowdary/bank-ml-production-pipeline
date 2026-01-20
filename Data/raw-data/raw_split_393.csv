@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3921,15620268,Thomson,634,Germany,Male,43.0,3,212696.32,1,1.0,0.0,115268.86,0
+3922,15743871,Nkemdirim,567,France,Male,59.0,3,0.0,2,1.0,0.0,25843.7,1
+3923,15614491,Lockyer,539,France,Male,39.0,3,139153.68,2,1.0,0.0,147662.33,0
+3924,15595047,Murray,764,France,Male,41.0,7,0.0,2,0.0,0.0,134878.34,0
+3925,15609758,Black,653,France,Female,40.0,,0.0,2,1.0,0.0,35795.85,0
+3926,15701206,Torreggiani,566,Spain,Male,44.0,5,0.0,2,1.0,0.0,66462.79,0
+3927,15581280,Atkinson,714,Germany,Male,29.0,6,92887.13,1,1.0,1.0,69578.49,0
+3928,15651943,Richards,580,Spain,Female,65.0,1,0.0,2,0.0,1.0,103182.46,0
+3929,15609545,Azubuike,548,France,Male,29.0,5,83442.98,1,0.0,not_a_number,177017.39,0
+3930,15658548,Ignatiev,646,Germany,Female,36.0,6,144773.29,2,1.0,0.0,53217.3,0

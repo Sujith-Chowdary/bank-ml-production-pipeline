@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7881,15612418,Virgo,744,France,Female,38.0,9,0.0,2,0.0,0.0,20940.76,0
+7882,15727138,Kulikova,774,Spain,Male,46.0,9,0.0,2,1.0,1.0,34774.26,0
+7883,,Liu,850,Germany,Female,45.0,1,-9999,not_a_number,0.0,0.0,6865.41,1
+7884,15776051,Kao,551,France,Female,45.0,6,0.0,2,1.0,1.0,51143.43,0
+7885,15616530,Foran,638,France,Male,36.0,6,188455.19,1,0.0,0.0,47031.4,1
+7886,15632344,Jones,792,France,Female,42.0,0,99045.93,2,1.0,0.0,47160.01,0
+7887,15744979,Fowler,666,France,Female,36.0,8,0.0,1,0.0,1.0,158666.99,0
+7888,15745433,Conti,716,Germany,Female,30.0,2,205770.78,2,0.0,0.0,65464.66,0
+7889,15683657,Stephenson,594,France,Female,31.0,0,not_a_number,1,1.0,0.0,78255.86,0
+7890,15631838,Willis,600,Germany,Male,57.0,9,138456.03,2,1.0,1.0,103548.25,0

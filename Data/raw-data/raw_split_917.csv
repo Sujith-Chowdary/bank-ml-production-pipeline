@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9161,15753679,Mullawirraburka,778,France,Male,24.0,4,0.0,2,1.0,1.0,162809.2,0
+9162,15750049,Steele,621,France,Male,40.0,10,163823.37,1,0.0,0.0,89519.47,0
+9163,15780835,Zakharov,INVALID,Germany,Male,63.0,7,104469.58,1,1.0,1.0,25165.36,1
+9164,15630106,Ch'eng,608,France,Female,47.0,6,0.0,1,1.0,1.0,126012.57,0
+9165,15767488,Berry,680,Spain,Male,36.0,7,0.0,2,1.0,0.0,20109.21,0
+9166,15669946,Jen,663,Germany,Female,46.0,2,141726.88,1,1.0,1.0,58257.23,0
+9167,15612103,Wang,627,Germany,Female,35.0,2,137852.96,1,1.0,1.0,172269.21,1
+9168,15645353,Chubb,607,France,Male,26.0,1,0.0,1,1.0,0.0,29818.2,0
+9169,15650018,Chen,681,France,Female,43.0,not_a_number,154100.3,1,0.0,0.0,114659.81,0
+9170,15659002,Mazzanti,766,France,Female,45.0,6,0.0,2,0.0,0.0,147184.74,0

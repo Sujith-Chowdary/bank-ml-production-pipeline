@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8274,15709643,Gray,675,France,Male,32.0,1,0.0,3,1.0,0.0,85901.09,0
+6647,15662021,Lucciano,685,Spain,Female,42.0,2,0.0,2,0.0,0.0,199992.48,0
+6868,15575619,Teakle,656,Spain,Female,32.0,1,104254.27,1,1.0,1.0,17034.37,0
+6868,15575619,Teakle,656,Spain,Female,32.0,1,104254.27,1,1.0,-9999,17034.37,0
+1359,15722364,Onwumelu,664,France,Male,43.0,9,189026.53,2,1.0,1.0,56099.86,0
+1359,15722364,Onwumelu,664,France,Male,43.0,9,189026.53,2,1.0,1.0,56099.86,0
+8522,15579207,Watkins,545,France,Male,37.0,3,91184.01,1,1.0,0.0,105476.65,0
+6774,15636860,Ch'eng,625,France,Male,43.0,4,122351.29,1,1.0,0.0,71216.6,0
+99999,15683503,Hudson,601,France,Female,ERR_478,8,0.0,3,0.0,1.0,110916.15,1
+8221,15575438,Manfrin,557,France,Male,42.0,6,177822.03,1,1.0,0.0,150944.31,1

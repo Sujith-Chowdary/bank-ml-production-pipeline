@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7491,15703177,,654,France,Female,35.0,2,90865.8,1,1.0,1.0,86764.46,0
+7492,15660263,Olisaemeka,622,France,Male,40.0,4,99799.76,2,1.0,0.0,197372.13,0
+7493,15776545,Napolitani,682,France,Male,28.0,10,200724.96,1,0.0,1.0,82872.64,1
+7494,15683276,Sargood,610,Spain,Female,37.0,10,140363.95,2,1.0,1.0,129563.86,0
+7495,15651052,Harrington,795,France,Female,36.0,1,UNKNOWN,UNKNOWN,1.0,1.0,135388.89,0
+7496,15589541,Sutherland,557,France,Female,27.0,2,0.0,2,0.0,1.0,4497.55,0
+7497,15608804,Allan,824,Germany,Male,49.0,8,133231.48,1,1.0,1.0,67885.37,0
+7498,15645820,Folliero,698,France,Male,27.0,7,0.0,2,1.0,0.0,111471.55,0
+7499,15659031,Mordvinova,630,France,Female,36.0,8,126598.99,2,1.0,1.0,134407.93,0
+7500,15790113,Schofield,609,Germany,Female,71.0,6,113317.1,1,1.0,0.0,108258.22,1

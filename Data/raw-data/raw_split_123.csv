@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1221,15654654,L?,INVALID,Germany,Female,33.0,7,115182.84,2,1.0,1.0,177279.41,0
+1222,15697625,Bevan,791,France,Male,37.0,2,163789.49,2,1.0,0.0,75832.53,0
+1223,15616280,Hsia,536,France,Male,46.0,1,65733.41,1,1.0,0.0,61094.53,0
+1224,not_a_number,O'Neill,699,Spain,Male,47.0,1,,2,0.0,1.0,30117.44,0
+1225,15628298,Johnstone,500,Spain,Female,47.0,8,128486.11,1,1.0,0.0,179227.12,0
+1226,15733387,Pham,707,Spain,Female,53.0,6,109663.47,1,1.0,1.0,52110.45,0
+1227,15775572,Bergamaschi,531,Germany,Female,42.0,6,88324.31,2,1.0,0.0,75248.75,0
+1228,15613844,Murphy,557,France,Female,28.0,7,146445.24,2,1.0,0.0,184317.74,0
+1229,15578515,Osinachi,659,France,Female,38.0,3,0.0,2,1.0,0.0,158553.1,0
+1230,15607598,Muravyov,not_a_number,Spain,Female,not_a_number,6,0.0,2,1.0,1.0,INVALID,0

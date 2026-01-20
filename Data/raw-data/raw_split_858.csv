@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8571,15711457,Herz,755,France,Female,28.0,7,124540.28,1,0.0,1.0,188850.89,0
+8572,15795290,Nikitina,767,France,Female,42.0,2,133616.39,1,1.0,0.0,28615.8,0
+8573,15611223,Ko,752,Germany,Female,not_a_number,,101648.5,2,1.0,0.0,172001.44,0
+8574,15794159,Highett,633,France,Female,26.0,8,124281.84,1,1.0,1.0,60116.57,0
+8575,15780677,Jackson,717,France,Female,59.0,4,0.0,2,1.0,1.0,170528.63,0
+8576,15690175,Ball,585,Spain,Male,45.0,0,0.0,2,0.0,0.0,189683.7,0
+-42,15722599,Nelson,751,France,Female,37.0,9,183613.66,2,0.0,0.0,49734.94,0
+8578,15569976,Woronoff,754,Germany,Male,65.0,ERR_408,136186.44,1,1.0,1.0,121529.59,1
+8579,15707011,Morrison,495,France,Male,47.0,10,137682.68,99999,1.0,0.0,71071.47,0
+8580,15702277,Smith,650,France,Male,34.0,4,106005.54,,0.0,1.0,142995.32,0

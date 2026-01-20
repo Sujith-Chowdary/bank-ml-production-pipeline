@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2001,15613656,Lombardi,842,France,Male,58.0,1,63492.94,1,1.0,1.0,83172.19,0
+2002,15734311,Hamilton,661,France,Female,27.0,3,0.0,2,1.0,1.0,76889.79,0
+2003,15657214,Hsia,601,France,Male,74.0,2,0.0,2,0.0,1.0,51554.58,0
+2004,15799350,Mao,632,France,Male,41.0,0,106134.46,1,0.0,1.0,105570.39,0
+2005,15729970,Ugochukwu,684,Germany,Male,29.0,8,127269.75,1,99999,1.0,79495.01,0
+2006,15725835,West,785,Germany,Female,,3,124493.03,2,ERR_850,,52583.79,1
+2007,15745543,Hughes,687,France,Male,39.0,7,0.0,2,1.0,0.0,26848.25,0
+2008,15727384,Chukwuemeka,705,Germany,Female,43.0,10,146547.78,1,0.0,1.0,10072.55,1
+2009,15666916,Lira,639,France,Male,43.0,6,99610.92,2,1.0,0.0,187296.78,0
+2010,15732917,Li,729,Germany,Male,46.0,5,117837.43,1,1.0,0.0,104016.61,1

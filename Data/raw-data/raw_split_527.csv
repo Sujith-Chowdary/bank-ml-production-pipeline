@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5261,15731281,Ozuluonye,704,Germany,Female,35.0,3,154206.07,2,1.0,1.0,40261.49,0
+5262,15814022,Lassetter,714,France,Female,26.0,9,89928.99,1,1.0,0.0,46203.31,0
+5263,15659194,Mishina,628,France,Male,30.0,8,89182.09,1,1.0,1.0,13126.9,0
+5264,15745030,Trevisano,809,Germany,Male,41.0,1,not_a_number,2,ERR_723,0.0,165675.01,0
+5265,15691817,Iloerika,not_a_number,Spain,###,44.0,5,0.0,3,0.0,0.0,5459.07,1
+5266,15707488,ERR_685,560,France,ERR_306,27.0,5,0.0,2,1.0,0.0,131919.48,0
+5267,15784700,Chikelu,811,France,Male,31.0,7,117799.28,1,1.0,1.0,182372.35,0
+5268,15710397,Lin,584,France,Male,26.0,4,0.0,2,1.0,0.0,147600.54,0
+5269,15687648,Nicholson,691,France,Male,28.0,1,0.0,2,0.0,0.0,92865.41,0
+5270,15732281,Ugoji,680,Germany,Male,34.0,6,146422.22,1,1.0,0.0,67142.97,1

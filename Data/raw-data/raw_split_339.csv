@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3381,15601184,Abramovich,604,Spain,Female,26.0,3,0.0,2,1.0,0.0,155248.62,0
+3382,15629511,Lavrentiev,738,France,Male,49.0,6,106770.82,1,1.0,0.0,123499.27,0
+3383,15570629,Alexeyeva,655,Germany,Female,72.0,5,138089.97,2,1.0,1.0,99920.41,0
+3384,15665766,T'ang,698,Germany,Male,39.0,9,133191.19,2,0.0,-42,53289.49,0
+3385,15693732,Kilgour,775,###,Female,66.0,9,0.0,2,1.0,-9999,not_a_number,0
+not_a_number,15765982,Chin,735,France,Male,41.0,7,74135.85,1,1.0,1.0,11783.1,1
+3387,15582016,Fiorentini,766,Spain,Male,41.0,6,99208.46,2,1.0,0.0,62402.38,0
+3388,15798024,Lori,537,Germany,Male,84.0,8,92242.34,1,1.0,1.0,186235.98,0
+3389,15588622,Marchesi,599,Germany,Male,25.0,7,108380.72,1,1.0,1.0,79005.95,0
+###,15724863,Sheppard,420,Spain,Female,55.0,4,91893.32,1,1.0,0.0,99999,1

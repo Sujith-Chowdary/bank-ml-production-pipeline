@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+961,15686164,Maclean,850,Germany,Female,31.0,1,108822.4,1,1.0,1.0,132173.31,0
+962,15582797,Ch'iu,685,Spain,Male,35.0,4,137948.51,1,1.0,0.0,113639.64,0
+963,15753831,Cox,642,Spain,Male,32.0,7,100433.8,1,1.0,1.0,39768.59,0
+964,15738088,Nepean,not_a_number,Spain,Male,63.0,4,96134.11,not_a_number,1.0,0.0,108732.96,1
+965,15580956,McNess,683,Germany,Female,43.0,4,115888.04,1,1.0,1.0,117349.19,1
+966,15602084,Coles,663,France,Female,42.0,5,124626.07,1,1.0,1.0,78004.5,0
+967,15589805,Benson,563,France,Female,34.0,6,139810.34,1,1.0,1.0,152417.79,0
+968,15720893,Gilbert,637,Spain,Female,34.0,9,0.0,2,0.0,0.0,26057.08,0
+969,15641009,Wilhelm,544,France,Male,37.0,3,84496.71,1,0.0,0.0,79972.09,0
+970,15605926,Sinclair,649,Germany,Male,70.0,not_a_number,116854.71,2,0.0,1.0,107125.79,0

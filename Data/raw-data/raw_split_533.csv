@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5321,15591550,Bianchi,525,Spain,Male,36.0,3,77910.23,1,1.0,0.0,67238.01,0
+5322,15639368,Pipes,732,France,Male,25.0,0,110942.9,1,0.0,0.0,172576.56,0
+5323,15699830,Doherty,721,France,Female,40.0,7,0.0,2,1.0,1.0,122580.48,0
+5324,15569264,Yobanna,622,France,Male,32.0,5,179305.09,1,1.0,1.0,149043.78,0
+5325,15595158,Hsu,654,Germany,Male,31.0,5,150593.59,2,1.0,1.0,105218.45,0
+5326,15599126,Russell,529,France,Female,43.0,0,123815.86,1,1.0,1.0,78463.99,1
+5327,15650575,Payne,720,Spain,Female,59.0,6,0.0,2,1.0,1.0,160849.43,1
+5328,15641490,Windsor,850,Germany,Female,25.0,8,69385.17,2,1.0,0.0,87834.24,0
+5329,15680234,Bray,667,Germany,Male,27.0,2,138032.15,1,1.0,0.0,166317.71,0
+5330,15592230,Seleznyov,620,France,Male,41.0,3,0.0,2,1.0,1.0,137309.06,0

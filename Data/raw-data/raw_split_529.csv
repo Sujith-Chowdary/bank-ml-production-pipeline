@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5281,not_a_number,Summers,569,Germany,Female,28.0,3,100032.52,1,1.0,0.0,5159.21,1
+5282,15620372,Cross,687,Spain,Male,31.0,3,0.0,2,0.0,0.0,48228.1,0
+5283,###,Osorio,822,France,Male,32.0,8,116358.0,1,1.0,0.0,108798.36,0
+5284,15799815,Bobrov,656,Germany,Female,23.0,4,163549.63,1,0.0,1.0,21085.12,0
+5285,15759250,Barnett,745,Germany,Male,51.0,3,99183.9,1,1.0,1.0,28922.25,0
+5286,15732643,Pike,386,Spain,Female,53.0,1,131955.07,1,1.0,1.0,62514.65,1
+5287,15690540,Gearheart,684,Spain,Female,41.0,1,134177.06,1,0.0,0.0,177506.66,0
+5288,15803078,Bruno,635,Spain,Female,38.0,1,0.0,2,1.0,0.0,90605.05,0
+5289,15652180,Egobudike,582,France,Male,30.0,2,0.0,2,1.0,1.0,132029.95,0
+5290,15741195,Okechukwu,613,Spain,Male,19.0,5,0.0,1,1.0,1.0,176903.35,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9711,15624677,Marquez,543,Germany,Female,37.0,3,122304.65,2,0.0,0.0,33998.7,0
+9712,15646366,Trevisani,521,Germany,Male,41.0,8,120586.54,1,0.0,1.0,20491.15,0
+9713,15701768,Tung,637,France,Male,32.0,3,0.0,2,1.0,1.0,197827.06,0
+9714,15623566,Barnhill,714,France,Male,40.0,9,46520.69,1,1.0,1.0,96687.25,0
+9715,15681274,Marshall,726,Spain,Female,56.0,2,105473.74,1,1.0,1.0,not_a_number,0
+9716,15762573,Bednall,680,Spain,Female,34.0,7,0.0,2,1.0,0.0,98949.85,0
+9717,15706458,Pan,812,Germany,Male,39.0,5,115730.71,3,1.0,1.0,185599.34,1
+9718,15603674,Ogg,757,Spain,Male,30.0,3,145396.49,1,99999,1.0,198341.15,0
+UNKNOWN,15722965,T'ang,710,Spain,Male,62.0,3,131078.42,2,1.0,0.0,119348.76,1
+9720,15724321,Baresi,516,Germany,Female,47.0,9,128298.74,1,0.0,0.0,149614.17,1

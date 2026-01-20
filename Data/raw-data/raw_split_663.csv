@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6621,15751297,Wilson,732,France,Male,36.0,5,0.0,2,1.0,0.0,161428.25,0
+6622,15710365,Thomson,646,France,Male,50.0,0,104129.24,2,1.0,0.0,181794.86,1
+6623,15679307,Kazantseva,559,France,Female,43.0,1,0.0,1,0.0,,86634.3,0
+6624,15610753,Cremonesi,581,France,Male,28.0,3,104367.5,1,1.0,1.0,29937.75,0
+6625,15811036,Ferri,565,France,Male,46.0,7,135369.71,1,0.0,1.0,140130.22,0
+6626,15610912,Ferri,657,Spain,Female,41.0,6,112119.48,1,1.0,0.0,17536.82,0
+6627,15619932,Lombardi,847,France,Male,66.0,7,123760.68,1,0.0,1.0,53157.16,0
+6628,15746199,Eluemuno,558,France,Female,41.0,6,0.0,1,1.0,1.0,143585.29,1
+6629,15584967,Chiganu,596,Spain,Male,57.0,6,0.0,2,1.0,1.0,72402.0,0
+6630,15687329,Hsueh,ERR_396,France,Male,39.0,5,0.0,2,0.0,1.0,39891.84,not_a_number

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5111,15646756,Murphy,682,France,Female,33.0,8,74963.5,1,1.0,1.0,32770.56,0
+5112,15742886,Ford,642,France,Male,26.0,1,138023.79,2,0.0,1.0,117060.2,0
+5113,15586135,Gratwick,536,Spain,Female,28.0,4,0.0,99999,,1.0,not_a_number,0
+5114,15616152,Pai,754,France,Female,47.0,1,185513.67,1,1.0,0.0,27438.83,0
+5115,15721460,Lorenzo,678,France,Male,60.0,8,185648.56,1,0.0,0.0,192156.54,1
+5116,15727317,Brady,533,Germany,Female,49.0,1,102286.6,3,1.0,0.0,69409.37,1
+5117,15649536,Wong,741,Germany,Male,38.0,4,128015.83,1,1.0,0.0,58440.43,0
+5118,15750839,UNKNOWN,757,France,Male,31.0,10,39539.39,-9999,0.0,0.0,192519.39,0
+5119,15572051,Kennedy,721,France,Male,40.0,3,0.0,1,1.0,1.0,144874.67,0
+5120,15668142,Chang,not_a_number,France,Male,37.0,3,not_a_number,2,1.0,1.0,175373.46,0

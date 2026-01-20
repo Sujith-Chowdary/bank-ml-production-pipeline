@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4741,15618661,Chidubem,535,France,Male,30.0,6,103804.97,1,1.0,1.0,125710.53,0
+4742,15605020,Schofield,651,France,Male,45.0,2,165901.59,2,1.0,0.0,23054.51,1
+4743,15762134,Liang,506,Germany,Male,59.0,8,ERR_394,2,1.0,1.0,170679.74,0
+4744,15685279,Somadina,511,Spain,Female,57.0,8,122950.31,1,1.0,1.0,181258.76,0
+4745,15582849,McIntosh,757,France,Female,51.0,1,0.0,1,1.0,1.0,22835.13,1
+4746,15655410,Hinton,768,Germany,Male,49.0,1,133384.66,1,1.0,0.0,102397.22,1
+4747,15744606,Sal,757,France,ERR_850,32.0,9,-9999,2,1.0,0.0,115950.96,0
+4748,15702380,De Luca,663,Spain,Male,64.0,6,0.0,2,0.0,1.0,15876.52,0
+4749,15759067,Bromby,537,Germany,Female,37.0,7,158411.95,4,1.0,1.0,117690.58,1
+,15683027,Chang,570,Germany,Male,29.0,4,122028.65,2,1.0,1.0,173792.77,0

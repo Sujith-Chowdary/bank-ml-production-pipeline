@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8631,15618410,Willmore,706,Germany,Female,44.0,2,185932.18,2,1.0,0.0,65413.41,0
+8632,15753462,Godson,632,Germany,Male,30.0,2,72549.0,2,0.0,1.0,182728.8,0
+8633,15759690,Smith,751,France,Male,42.0,4,0.0,2,1.0,1.0,81442.6,0
+8634,15801414,Bitter,767,France,Female,35.0,2,0.0,2,0.0,0.0,144251.38,0
+8635,15656141,Ts'ao,741,France,Male,39.0,5,0.0,1,0.0,1.0,40207.06,0
+8636,,Chialuka,99999,Germany,Male,29.0,3,121890.06,1,1.0,0.0,54530.51,1
+8637,15582892,Scott,601,France,Male,46.0,2,99786.07,1,1.0,1.0,32683.88,1
+8638,15632967,Feng,520,France,Male,34.0,3,0.0,2,1.0,1.0,104703.96,0
+8639,15587573,Castiglione,626,Germany,Male,27.0,4,115084.53,2,0.0,1.0,26907.43,0
+8640,15654891,He,811,France,Male,30.0,6,0.0,2,1.0,1.0,180591.32,0

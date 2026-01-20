@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3321,15672242,Aksenov,712,France,Male,24.0,2,0.0,1,0.0,1.0,121232.51,0
+3322,15681327,Akhtar,682,France,Male,30.0,9,0.0,2,1.0,1.0,2053.42,0
+3323,15802585,Pisani,634,France,Female,41.0,8,68213.99,1,1.0,1.0,6382.46,0
+3324,15740630,Pisano,487,Spain,Female,31.0,1,0.0,2,1.0,0.0,158750.13,0
+3325,15815420,McDaniels,808,Spain,Male,47.0,8,139196.0,1,0.0,1.0,74028.36,0
+3326,15711468,Tennant,527,France,Female,32.0,7,0.0,2,1.0,1.0,44099.75,0
+3327,15799626,Donaghy,637,Germany,Male,50.0,4,126345.55,1,0.0,1.0,17323.0,1
+3328,15659325,Todd,802,Spain,Male,40.0,5,0.0,2,1.0,1.0,175043.69,0
+3329,15651352,Tobenna,529,France,Female,38.0,2,0.0,1,1.0,0.0,146388.85,1
+3330,15684925,Vicars,850,France,Female,43.0,3,0.0,UNKNOWN,0.0,0.0,2465.8,0

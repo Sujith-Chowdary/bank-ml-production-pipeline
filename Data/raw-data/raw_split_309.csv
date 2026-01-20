@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3081,15694288,Cawthorne,468,Spain,Male,28.0,3,0.0,2,1.0,0.0,170661.02,0
+3082,15710012,Graham,693,France,Male,29.0,2,,1,0.0,0.0,not_a_number,0
+3083,15759066,Carpenter,483,France,Female,44.0,5,136836.49,1,1.0,0.0,192359.9,1
+3084,15814816,Kambinachi,466,France,Male,40.0,4,91592.06,1,1.0,0.0,141210.18,1
+3085,15724402,Tyler,770,France,Female,30.0,8,0.0,2,1.0,0.0,100557.03,0
+3086,15571059,Martin,734,France,Female,54.0,3,0.0,1,1.0,0.0,130805.54,1
+3087,15674206,Walker,ERR_543,ERR_241,Female,22.0,8,0.0,2,1.0,1.0,,0
+3088,15715160,Khan,439,France,Male,36.0,2,165536.28,2,1.0,1.0,123956.83,0
+ERR_399,15730448,Iroawuchi,538,Germany,Male,25.0,5,62482.95,1,,1.0,102758.43,0
+3090,15662067,Summers,743,France,Male,40.0,8,68155.59,1,1.0,0.0,94876.65,0

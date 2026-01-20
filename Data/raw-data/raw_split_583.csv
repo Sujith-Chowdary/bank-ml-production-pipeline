@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5821,15717231,Yang,721,Germany,ERR_422,37.0,4,98459.6,1,0.0,0.0,90821.66,0
+5822,15643188,Barnett,671,Germany,Female,47.0,7,114603.76,2,INVALID,0.0,153194.32,1
+5823,,Romani,624,Spain,Male,35.0,2,0.0,2,1.0,0.0,87310.59,0
+5824,15573628,Greene,751,Germany,Female,51.0,7,148074.79,1,1.0,0.0,146411.41,1
+5825,15698953,Hart,636,Spain,Male,36.0,1,0.0,3,1.0,1.0,74048.1,1
+5826,15753888,Johnston,607,Spain,Female,62.0,8,108004.64,1,1.0,1.0,23386.77,1
+5827,15737961,Miller,509,Germany,Female,ERR_669,0,107712.57,-9999,1.0,1.0,92898.17,0
+5828,15801701,Robson,653,Spain,Male,35.0,9,0.0,2,1.0,1.0,45956.05,0
+5829,15684419,Wallace,709,Spain,Female,37.0,8,0.0,3,1.0,ERR_391,71738.56,
+5830,15794266,Cross,559,France,Male,32.0,9,145303.52,1,1.0,0.0,103560.98,0

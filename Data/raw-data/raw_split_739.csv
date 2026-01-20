@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7381,15625311,Dickinson,589,Germany,Female,41.0,7,92618.62,1,1.0,1.0,101178.85,0
+7382,15573077,Nwora,620,Germany,Female,25.0,8,141825.88,1,1.0,1.0,73857.94,1
+7383,15735106,Bishop,647,Spain,Male,28.0,6,149594.02,2,1.0,0.0,102325.19,ERR_718
+7384,15672912,Loggia,737,Spain,Female,39.0,7,130051.66,2,0.0,0.0,55356.39,1
+7385,15589881,Rowe,634,France,Female,41.0,7,0.0,2,1.0,1.0,131284.93,0
+7386,15660144,Balashov,660,France,Male,38.0,4,0.0,2,0.0,0.0,88080.43,0
+7387,15664083,Ulyanova,666,Germany,Female,37.0,2,158468.76,1,0.0,1.0,93266.01,0
+7388,15690898,Bogolyubova,696,France,Male,44.0,8,161889.79,1,0.0,0.0,75562.47,0
+7389,15808023,Remington,836,France,Female,29.0,9,133681.78,1,1.0,1.0,153747.73,0
+7390,15676909,Mishin,667,Spain,Female,34.0,5,0.0,2,1.0,0.0,163830.64,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4721,15780654,Sergeyev,619,Germany,Female,33.0,3,100488.92,2,0.0,1.0,36446.74,0
+4722,15695034,Christie,757,France,Female,44.0,4,123322.15,1,1.0,0.0,137136.29,0
+4723,15805671,Louis,648,France,Male,32.0,0,0.0,1,0.0,1.0,117323.31,0
+4724,15790658,Iqbal,621,Spain,Male,42.0,8,not_a_number,1,1.0,1.0,not_a_number,0
+4725,15578648,Marino,543,Germany,Male,49.0,6,59532.18,1,1.0,0.0,104253.56,0
+4726,15734987,Robertson,658,France,Female,43.0,7,140260.36,2,1.0,0.0,2748.72,0
+4727,15721740,Pai,633,Germany,Male,50.0,7,88302.65,1,1.0,1.0,195937.16,0
+4728,15641822,Barese,648,France,Female,19.0,1,0.0,2,0.0,1.0,22101.86,0
+4729,15765650,Chigolum,501,Germany,Male,40.0,5,114655.58,1,0.0,0.0,126535.92,0
+4730,15589147,Trouette,683,France,ERR_586,42.0,4,148283.94,1,1.0,1.0,44692.63,1

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4781,15680046,Onochie,711,Spain,Male,36.0,8,0.0,2,1.0,0.0,55207.41,0
+4782,15804131,Farmer,850,Spain,Female,53.0,7,65407.16,2,0.0,0.0,182633.63,1
+4783,15722611,Cameron,,France,Female,53.0,8,114233.18,1,1.0,1.0,51587.04,INVALID
+4784,15729224,Jennings,710,France,Female,37.0,5,0.0,2,1.0,0.0,115403.31,0
+4785,15811588,Eluemuno,664,Spain,Female,53.0,7,187602.18,1,1.0,0.0,186392.99,1
+4786,15702138,Swift,510,France,Female,22.0,3,156834.34,1,0.0,0.0,44374.44,0
+4787,15749799,Pisani,577,ERR_654,Female,34.0,not_a_number,0.0,2,1.0,1.0,84033.35,0
+4788,15752885,Nnonso,529,France,Male,42.0,1,157498.9,1,1.0,1.0,82276.62,0
+4789,15674932,Cameron,757,Spain,Female,44.0,9,0.0,2,1.0,0.0,177528.92,0
+4790,15743828,Stevens,691,France,Male,41.0,2,0.0,1,1.0,1.0,56850.92,1

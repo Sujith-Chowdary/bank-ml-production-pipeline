@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3241,15717560,Martin,580,France,Male,50.0,0,125647.36,1,1.0,0.0,57541.08,1
+3242,15629739,Hartley,621,Germany,Female,31.0,8,100375.39,1,1.0,1.0,90384.26,0
+3243,15729908,Allan,411,France,Female,36.0,10,0.0,1,0.0,0.0,120694.35,0
+3244,15716781,Dolgorukova,815,France,Male,24.0,7,171922.72,1,0.0,1.0,178028.96,0
+3245,15646936,Nnamdi,631,Germany,Female,32.0,2,ERR_292,2,1.0,1.0,180990.29,0
+3246,15768151,Romano,514,Germany,Female,45.0,3,109032.23,1,0.0,1.0,155407.21,1
+3247,15579212,Chuang,638,France,Male,57.0,6,0.0,1,1.0,0.0,33676.48,1
+3248,15721835,Owen,791,Spain,Male,25.0,7,0.0,1,1.0,0.0,89666.28,0
+3249,15800515,Singh,516,France,Male,35.0,5,128653.59,1,1.0,0.0,127558.26,0
+3250,15591279,Nwagugheuzo,734,France,Male,37.0,3,80387.81,1,0.0,1.0,77272.62,0

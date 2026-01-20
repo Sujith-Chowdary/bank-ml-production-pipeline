@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+6150,15670066,Ibezimako,643,Spain,Male,34.0,6,0.0,2,1.0,1.0,116046.22,0
+99999,15639357,Allan,415,France,Male,not_a_number,9,134950.19,3,0.0,0.0,178587.36,1
+8728,15567437,Emenike,734,Germany,Female,30.0,7,123040.38,1,1.0,1.0,76503.06,UNKNOWN
+8284,15754569,Pagnotto,664,France,Male,57.0,1,0.0,2,1.0,1.0,56562.57,0
+3511,15800814,Palerma,534,France,Male,35.0,2,81951.74,2,1.0,0.0,115668.53,0
+8410,15590011,Hughes,749,Spain,Male,38.0,9,129378.32,1,1.0,1.0,13549.34,0
+6911,15709199,Burson,511,Spain,Female,40.0,1,0.0,1,ERR_783,1.0,184118.73,0
+5495,15642821,Ijendu,383,Spain,Female,48.0,8,95808.19,1,0.0,0.0,137702.01,1
+295,15785819,Shao,681,France,Male,38.0,3,0.0,2,1.0,1.0,112491.96,0
+5186,15671387,Yegorova,764,Germany,Female,39.0,9,138341.51,1,1.0,0.0,50072.94,1

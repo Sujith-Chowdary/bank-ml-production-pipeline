@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5501,15641877,Ross,681,France,Male,47.0,9,97023.21,1,1.0,1.0,2168.13,0
+5502,15796496,Trevisani,631,France,Female,31.0,8,137687.72,1,1.0,0.0,190067.12,0
+5503,15815690,Akabueze,614,Spain,Female,40.0,3,113348.5,1,1.0,1.0,77789.01,0
+5504,15631739,Dunn,704,Spain,Male,24.0,10,122109.78,1,1.0,1.0,127654.37,0
+5505,15625584,Martin,786,France,Male,32.0,2,120452.4,not_a_number,0.0,0.0,79602.86,0
+5506,15802466,Donaldson,534,France,Female,53.0,7,0.0,2,1.0,1.0,80619.17,0
+5507,15697028,McClinton,590,Spain,Male,34.0,0,65812.35,2,0.0,UNKNOWN,,-42
+5508,15575759,Bentley,583,Spain,Female,40.0,3,54428.37,1,1.0,0.0,109638.78,1
+5509,15567442,Ibezimako,656,France,Female,75.0,3,0.0,2,1.0,1.0,1276.87,0
+5510,15746805,Thomson,597,France,Male,33.0,9,0.0,2,1.0,0.0,49374.82,0

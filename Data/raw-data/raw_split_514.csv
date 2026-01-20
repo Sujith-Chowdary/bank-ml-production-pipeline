@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5131,15631721,Millar,691,Germany,Male,38.0,9,163965.69,2,0.0,1.0,103511.26,0
+5132,15707479,Fan,664,France,Male,40.0,7,125608.72,1,1.0,0.0,122073.48,0
+5133,not_a_number,Young,ERR_266,France,Female,66.0,9,0.0,1,1.0,0.0,65535.56,0
+5134,15668104,Kerr,479,Spain,Male,37.0,6,118433.94,1,,1.0,160060.9,0
+5135,15641604,Frolova,850,France,Female,55.0,10,98488.08,1,1.0,0.0,155879.57,1
+5136,15587240,Vasilyev,518,France,Male,40.0,4,0.0,not_a_number,0.0,not_a_number,194416.58,0
+5137,15680767,Sabbatini,717,Germany,Female,64.0,10,98362.35,2,1.0,1.0,21630.21,0
+5138,15601594,Ifeanacho,698,France,Female,51.0,6,144237.91,4,1.0,0.0,157143.61,1
+5139,15589969,Capon,850,France,Male,34.0,6,0.0,1,0.0,1.0,52796.31,0
+5140,15703728,Chieloka,700,Spain,Male,47.0,4,0.0,1,1.0,0.0,121798.52,1

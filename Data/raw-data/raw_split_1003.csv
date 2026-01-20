@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8478,15685947,Henderson,556,Germany,Male,42.0,0,115915.53,2,not_a_number,1.0,125435.47,1
+490,15807709,Kirby,714,Germany,Female,55.0,9,180075.22,1,1.0,1.0,100127.71,0
+490,15807709,Kirby,714,Germany,Female,55.0,9,180075.22,1,1.0,1.0,100127.71,0
+8235,15677796,Becher,766,Germany,Male,47.0,9,129289.98,1,1.0,0.0,169935.46,1
+2497,15625623,Stevenson,567,France,Female,45.0,4,0.0,2,0.0,1.0,121053.19,0
+7724,15794875,Hung,691,Spain,Male,35.0,6,0.0,2,0.0,1.0,178038.17,0
+4031,15808760,Evseev,603,Spain,Female,42.0,6,0.0,1,not_a_number,1.0,90437.87,0
+4031,15808760,Evseev,603,Spain,Female,42.0,6,0.0,1,not_a_number,1.0,90437.87,0
+99999,15737977,Aksyonov,527,France,Female,25.0,6,0.0,2,0.0,1.0,96758.58,0
+7816,15735784,Gardner,583,France,Male,38.0,8,0.0,1,1.0,0.0,47848.56,0

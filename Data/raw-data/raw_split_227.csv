@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2261,15623927,Alexander,576,France,Male,55.0,9,0.0,2,1.0,1.0,94450.97,0
+2262,15681402,Ngozichukwuka,763,Germany,Female,61.0,1,66101.89,1,1.0,1.0,143981.27,0
+2263,15586264,Murray,572,France,Male,43.0,2,140431.98,1,1.0,0.0,26450.57,1
+2264,15594685,Hall,757,France,Female,49.0,2,0.0,2,0.0,0.0,164482.92,0
+2265,15812945,Padovesi,582,France,Female,29.0,0,0.0,1,1.0,1.0,84012.81,0
+2266,15734628,Lysaght,623,France,Female,35.0,5,0.0,,1.0,0.0,101192.08,0
+2267,15629323,Kelechi,617,Germany,Female,37.0,4,116471.43,2,1.0,0.0,175324.74,1
+2268,15666823,Nebechi,425,France,Male,39.0,4,0.0,2,1.0,0.0,197226.32,0
+2269,15777553,Hanson,659,France,Female,56.0,9,123785.24,1,1.0,0.0,-42,1
+2270,15613097,Kao,605,France,Female,33.0,4,0.0,2,0.0,1.0,83700.66,0

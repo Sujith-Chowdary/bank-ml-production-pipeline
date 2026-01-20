@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8891,15788723,McIntyre,599,Germany,Female,49.0,10,143888.22,2,1.0,1.0,166236.38,1
+8892,15790489,Lo Duca,534,Spain,Male,34.0,5,170600.78,1,0.0,1.0,5240.53,0
+8893,15739476,Ferrari,680,France,Female,32.0,5,0.0,1,1.0,1.0,150684.23,0
+8894,15612670,Berry,631,Spain,Female,46.0,10,0.0,2,1.0,1.0,129508.96,0
+8895,15631222,Cattaneo,485,France,Female,39.0,2,75339.64,1,1.0,1.0,70665.16,0
+8896,15658972,Foster,699,France,Female,40.0,8,122038.34,1,1.0,0.0,102085.35,0
+8897,15724691,Gordon,712,France,Male,34.0,1,0.0,2,1.0,1.0,195052.12,0
+8898,15740442,May,603,France,Male,51.0,8,186825.57,1,1.0,0.0,93739.71,1
+8899,15760427,Cameron,850,France,Male,40.0,6,124788.18,1,1.0,0.0,65612.12,0
+8900,15677939,Ch'eng,584,France,Female,41.0,3,0.0,2,1.0,1.0,160095.48,0

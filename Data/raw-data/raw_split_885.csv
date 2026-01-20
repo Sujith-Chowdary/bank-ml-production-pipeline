@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8841,15646969,Anayolisa,776,Spain,Male,33.0,2,0.0,2,1.0,1.0,176921.0,0
+8842,15718769,Fallaci,557,Spain,Male,36.0,1,113110.26,1,1.0,0.0,98413.1,0
+8843,15610226,Fenton,614,France,Female,27.0,9,106414.57,2,0.0,0.0,77500.81,0
+8844,15616270,Chao,620,Spain,Male,42.0,4,106920.91,1,0.0,1.0,119747.08,0
+8845,15790717,Osinachi,695,Spain,Male,35.0,7,0.0,2,1.0,0.0,160387.98,0
+8846,15635703,Chu,729,Germany,Female,39.0,1,131513.26,1,1.0,1.0,193715.0,0
+8847,15616365,Obiuto,571,France,Female,53.0,2,0.0,2,1.0,0.0,28045.77,0
+8848,15630244,Chu,457,France,Male,40.0,10,134320.23,2,1.0,0.0,ERR_691,0
+8849,15734714,Nash,559,France,Female,29.0,3,79715.36,1,1.0,0.0,82252.28,0
+8850,15721433,Hixson,664,France,Female,38.0,4,74306.19,2,1.0,0.0,154395.56,0

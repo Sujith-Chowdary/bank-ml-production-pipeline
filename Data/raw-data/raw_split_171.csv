@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1701,15642833,Akubundu,608,France,Female,30.0,8,0.0,2,1.0,0.0,128875.86,0
+1702,15605279,Francis,792,France,Male,50.0,9,0.0,4,1.0,1.0,194700.81,1
+1703,15713644,Marshall,686,Spain,Male,22.0,5,0.0,2,1.0,0.0,158974.45,0
+1704,15603554,Rhodes,790,Germany,Male,42.0,1,85839.62,1,1.0,###,198182.73,0
+1705,15739054,Y?,654,France,Female,29.0,4,96974.97,1,0.0,1.0,141404.07,0
+1706,15612771,,,France,Male,35.0,4,148172.44,1,1.0,1.0,4175.68,0
+1707,15788483,Kerr,719,Spain,Male,38.0,0,0.0,1,1.0,0.0,126876.47,0
+1708,15732832,Jideofor,707,France,Female,40.0,5,0.0,2,1.0,0.0,41052.82,0
+1709,15772892,Robertson,699,France,Female,49.0,2,0.0,1,0.0,0.0,105760.01,0
+1710,15713843,Kao,850,Spain,Male,30.0,2,0.0,2,0.0,1.0,27937.12,0

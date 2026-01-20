@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8181,15643378,Muir,744,France,Male,42.0,1,112419.92,1,1.0,1.0,83022.92,0
+8182,15566790,McIntyre,598,France,Male,28.0,8,129991.76,2,0.0,1.0,46041.08,0
+8183,15774402,Donaldson,562,Spain,Male,36.0,5,0.0,1,0.0,1.0,182843.24,0
+8184,15694641,Wright,621,Spain,Female,59.0,2,0.0,2,1.0,1.0,171364.18,0
+8185,15676242,Uvarova,659,France,Female,50.0,3,,1,1.0,0.0,-42,1
+8186,15812356,Doherty,722,Germany,Female,40.0,6,89175.06,2,0.0,1.0,152883.95,0
+8187,15644179,Allen,606,France,Female,39.0,3,0.0,2,1.0,0.0,50560.45,1
+8188,15771674,Ma,603,Spain,Female,39.0,5,162390.52,2,1.0,0.0,54702.66,0
+8189,15623314,Tucker,506,Germany,Female,59.0,3,190353.08,1,1.0,0.0,78365.75,0
+8190,15613292,Ch'eng,715,France,Male,21.0,8,0.0,2,1.0,0.0,68666.63,0

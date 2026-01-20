@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4841,15691647,McGregor,411,France,Female,35.0,2,0.0,2,1.0,1.0,93825.78,0
+4842,15668270,Thompson,587,Germany,Female,44.0,5,125584.17,2,1.0,1.0,41852.24,1
+4843,15624820,Ross,683,Spain,Male,56.0,7,50911.21,3,0.0,0.0,97629.31,1
+4844,15736254,Ch'ang,654,France,Male,29.0,2,91955.61,1,1.0,0.0,37065.66,0
+4845,15720814,Warren,670,Germany,Female,36.0,2,84266.44,2,0.0,0.0,38614.69,not_a_number
+4846,15642997,Uspenskaya,655,France,Female,36.0,2,147149.59,1,1.0,1.0,87816.86,0
+4847,not_a_number,King,752,France,Female,ERR_259,7,0.0,2,1.0,0.0,184866.86,0
+4848,15624596,Trentini,534,France,Female,23.0,5,104822.45,1,0.0,1.0,160176.47,0
+4849,-42,Konovalova,635,France,Male,42.0,1,146766.72,2,0.0,not_a_number,164357.1,-9999
+not_a_number,ERR_116,Dellucci,491,Germany,Male,70.0,6,148745.92,2,1.0,1.0,17818.33,0

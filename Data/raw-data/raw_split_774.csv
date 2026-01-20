@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+7731,15593622,INVALID,635,France,Male,43.0,10,122198.21,2,0.0,1.0,179144.54,0
+7732,15629273,Lin,638,Germany,Male,42.0,8,145177.84,1,1.0,0.0,193471.74,1
+7733,15765846,Chuang,820,Spain,Female,31.0,2,94222.53,1,1.0,0.0,103570.8,0
+7734,15596013,Akhtar,694,Germany,Female,58.0,1,143212.22,1,0.0,0.0,102628.56,1
+7735,15722473,Faulkner,713,France,Male,41.0,3,0.0,2,1.0,0.0,55772.04,0
+7736,15774936,Liang,543,Germany,Male,41.0,6,143350.41,1,1.0,1.0,192070.16,1
+7737,15685640,Dancy,,France,Female,41.0,3,130931.83,1,1.0,1.0,144808.37,0
+7738,15566563,Duigan,777,France,Female,30.0,4,137851.31,1,1.0,0.0,5008.23,1
+7739,15715510,McLean,561,France,Male,-42,6,###,2,0.0,0.0,173680.39,0
+7740,15689952,UNKNOWN,724,Spain,Male,41.0,5,0.0,1,0.0,1.0,115753.94,0

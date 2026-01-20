@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+4041,15679075,Onyemere,701,France,Male,37.0,8,107798.85,1,1.0,0.0,16966.73,0
+99999,15742504,Azuka,593,France,Male,36.0,2,70181.48,2,1.0,0.0,80608.12,ERR_989
+4043,15567328,Ch'en,738,Spain,Male,38.0,5,177997.07,1,0.0,1.0,19233.41,0
+4044,15698294,,635,Spain,Male,31.0,1,0.0,,1.0,0.0,135382.23,0
+4045,15631451,Parkin,658,France,Male,32.0,8,UNKNOWN,1,1.0,1.0,80410.68,0
+4046,15641114,Kozlova,687,Spain,Female,36.0,5,0.0,1,1.0,0.0,UNKNOWN,0
+4047,15806403,Hu,650,France,Male,37.0,9,0.0,2,1.0,0.0,17974.08,0
+4048,15656707,Ma,720,Spain,Male,21.0,2,123200.78,1,1.0,1.0,180712.28,0
+4049,15653715,Coates,602,France,Female,63.0,7,0.0,2,1.0,1.0,56323.21,0
+4050,15806184,Burns,618,Spain,Male,33.0,4,0.0,2,1.0,1.0,77550.18,0

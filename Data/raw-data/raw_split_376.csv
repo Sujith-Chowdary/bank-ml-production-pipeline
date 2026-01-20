@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3751,15793042,Sung,629,France,Male,39.0,2,129669.32,2,1.0,0.0,82774.07,0
+3752,15630106,Lo,496,Spain,Male,29.0,2,0.0,2,1.0,0.0,55389.59,0
+3753,15810385,Giordano,717,Spain,Female,36.0,2,164557.95,1,0.0,1.0,82336.73,0
+3754,15578211,Connolly,not_a_number,France,Male,23.0,6,0.0,2,1.0,1.0,163225.48,0
+3755,15572792,Bellucci,535,Spain,Male,35.0,8,118989.92,1,1.0,1.0,135536.72,0
+3756,15620030,Jamieson,744,France,Male,29.0,1,0.0,1,0.0,0.0,82422.97,0
+3757,15783541,Fomina,755,France,Male,31.0,5,0.0,2,0.0,1.0,194660.78,0
+3758,15679284,Aksenov,593,Spain,Female,45.0,6,79259.75,1,1.0,0.0,55347.28,0
+3759,15582910,Turnbull,514,France,Male,38.0,4,112230.38,1,1.0,0.0,16717.11,1
+ERR_189,15616280,Dixon,721,France,Male,40.0,9,118129.87,1,1.0,1.0,160277.65,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2801,15646817,Chiekwugo,769,France,Male,51.0,9,156773.78,2,1.0,0.0,40257.79,0
+2802,15596060,Skinner,498,Spain,Male,29.0,8,127864.26,1,1.0,1.0,46677.9,0
+2803,15723299,Sorokina,774,France,Male,53.0,4,113709.28,1,1.0,1.0,153887.93,1
+2804,15636982,Weller,705,Germany,Female,43.0,7,79974.55,1,1.0,1.0,103108.33,0
+2805,15751175,INVALID,-42,France,Female,ERR_328,2,0.0,2,1.0,1.0,58652.23,0
+2806,15618936,MacDonald,688,France,Female,51.0,5,0.0,1,1.0,0.0,91624.11,1
+2807,15787529,Gray,592,Spain,Male,38.0,0,0.0,1,1.0,0.0,65986.48,1
+2808,15780128,Ogbonnaya,705,France,Male,33.0,3,144427.96,2,1.0,0.0,113845.19,0
+2809,15615991,Udegbulam,654,France,Male,42.0,7,99263.09,1,1.0,1.0,67607.9,0
+2810,15757001,Mai,624,France,Female,32.0,2,79368.87,2,1.0,1.0,145471.94,0

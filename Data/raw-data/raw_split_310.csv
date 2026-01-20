@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+3091,15779581,Bottrill,734,Spain,Female,43.0,3,55853.33,2,0.0,1.0,94811.85,1
+,15662901,Hu,not_a_number,France,Male,37.0,2,0.0,2,0.0,INVALID,67840.81,0
+3093,15689751,Jones,666,France,Female,31.0,2,79589.43,1,0.0,0.0,4050.57,0
+3094,15667742,Vincent,627,Spain,Male,41.0,5,100880.76,1,0.0,1.0,134665.25,0
+3095,15738448,Sanford,480,Germany,Female,25.0,3,174330.35,2,0.0,0.0,181647.13,0
+UNKNOWN,15680243,Brown,792,France,Male,19.0,7,143390.51,1,ERR_617,0.0,33282.84,0
+3097,15745083,Lei,613,Germany,Male,59.0,8,91415.76,ERR_576,0.0,0.0,27965.0,99999
+3098,15708228,Toscani,not_a_number,Germany,Male,30.0,3,ERR_341,1,1.0,0.0,68343.53,0
+3099,15628523,Chien,539,France,Female,24.0,3,0.0,2,1.0,1.0,198161.07,0
+3100,15708196,Uchenna,696,Spain,Male,60.0,8,88786.81,1,1.0,1.0,196858.4,0

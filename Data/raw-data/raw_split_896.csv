@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+8951,15581893,Hsiao,461,France,Female,35.0,5,0.0,1,1.0,1.0,54209.02,0
+8952,15636388,Abrego,702,Germany,Female,23.0,7,98775.23,1,1.0,0.0,114603.96,0
+8953,15713975,Gibson,565,Germany,Female,47.0,10,139756.12,1,1.0,0.0,165849.49,1
+8954,15592925,Giordano,711,Spain,Male,42.0,3,177626.77,3,0.0,1.0,16392.72,1
+8955,15581626,Mancini,664,France,Male,54.0,8,0.0,1,1.0,1.0,162719.69,1
+8956,15641319,Afanasyeva,518,Spain,,50.0,4,0.0,1,###,0.0,107112.25,1
+8957,15723481,Wright,728,Spain,Male,42.0,8,0.0,2,0.0,1.0,41823.22,0
+8958,15787825,Okwudiliolisa,585,Germany,Male,37.0,6,152496.82,1,1.0,1.0,99907.29,0
+8959,15710726,Hughes,573,France,Male,52.0,8,0.0,2,0.0,1.0,178229.04,0
+8960,15733797,Parrott,568,Germany,Male,26.0,1,112930.28,2,1.0,0.0,22095.73,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+2471,15748532,Gallo,689,Spain,Female,31.0,3,139799.63,1,0.0,1.0,120663.57,0
+2472,15595537,Trout,626,Germany,Male,49.0,9,171787.84,2,1.0,0.0,187192.23,0
+2473,15623196,Morley,686,France,Male,38.0,6,149238.97,1,1.0,1.0,97825.23,0
+2474,###,Chou,351,Germany,Female,57.0,4,163146.46,1,1.0,0.0,169621.69,
+2475,15693199,Shao,739,France,Female,37.0,8,0.0,2,1.0,0.0,191557.1,1
+2476,15661219,Trentino,627,France,Male,,10,0.0,2,1.0,0.0,103287.62,UNKNOWN
+2477,15617136,Mazzanti,451,Germany,Female,38.0,9,61482.47,1,1.0,1.0,167538.66,0
+2478,15760294,Endrizzi,512,France,Female,41.0,8,145150.28,1,1.0,0.0,64869.32,1
+2479,15652808,Monaldo,774,France,Female,41.0,5,126670.37,1,1.0,0.0,102426.06,0
+ERR_435,15692132,Otutodilinna,652,France,Female,40.0,8,84390.8,2,0.0,1.0,107876.2,0

@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9171,15616028,T'ao,694,France,Male,30.0,2,0.0,3,0.0,1.0,15039.41,0
+9172,15660475,Ndubueze,411,France,Female,54.0,9,0.0,1,0.0,1.0,76621.49,0
+9173,15652615,Ferri,742,France,Male,39.0,8,140004.96,1,1.0,1.0,92985.78,0
+9174,15653572,Thornton,673,Spain,Male,43.0,8,127132.96,1,0.0,1.0,6009.27,1
+9175,15749807,DeRose,529,France,Male,61.0,1,0.0,not_a_number,1.0,1.0,191370.97,0
+9176,15703413,Montes,519,France,Female,38.0,7,125328.56,1,1.0,0.0,188225.67,0
+9177,15610433,Kwemto,573,France,Male,35.0,9,0.0,2,1.0,0.0,11743.89,0
+9178,15770548,Lucchese,453,Germany,Female,28.0,3,139986.65,1,1.0,0.0,136846.75,0
+9179,15645637,Huggins,798,Germany,Female,39.0,6,119787.76,1,1.0,1.0,164248.33,0
+not_a_number,15590888,Wade,693,Spain,Female,34.0,10,107556.06,INVALID,0.0,0.0,INVALID,0

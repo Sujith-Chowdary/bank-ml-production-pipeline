@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+1511,15786199,Hsing,99999,France,Male,33.0,2,133040.32,1,1.0,1.0,110299.78,0
+1512,15701765,Vincent,575,Spain,Female,37.0,0,0.0,2,0.0,0.0,30114.32,0
+1513,15586974,Pearce,656,France,Male,39.0,10,0.0,2,1.0,1.0,98894.64,0
+1514,15729040,Lamb,440,France,Male,42.0,2,0.0,2,1.0,0.0,49826.68,0
+1515,15788676,Riley,539,Spain,Male,38.0,8,71460.67,2,1.0,1.0,10074.05,0
+1516,15602497,Honore,850,Spain,Male,39.0,6,133214.13,1,0.0,1.0,20769.88,0
+1517,15701333,Blackburn,646,France,Female,37.0,7,96558.66,1,0.0,0.0,163427.18,0
+1518,15812071,Endrizzi,744,France,Male,54.0,6,93806.31,2,0.0,1.0,140068.77,0
+1519,15634375,Duncan,710,Spain,Female,36.0,8,0.0,2,0.0,0.0,83206.19,0
+1520,15738267,Macarthur,544,France,Female,64.0,3,124043.8,1,1.0,1.0,111402.97,1

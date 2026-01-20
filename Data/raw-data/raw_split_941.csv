@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+9401,15584897,Kuo,639,France,Female,31.0,3,98360.03,1,0.0,0.0,20973.8,0
+9402,15601857,Woodhouse,705,Germany,Female,46.0,4,115518.07,1,0.0,0.0,76544.9,1
+9403,15674156,Tretiakova,810,Germany,Male,69.0,3,27288.43,1,1.0,1.0,110509.9,0
+9404,15695465,Gibson,638,France,Female,36.0,6,0.0,1,1.0,0.0,164247.51,0
+9405,15792232,Moss,595,Spain,Female,43.0,5,0.0,2,0.0,0.0,105149.8,0
+9406,15807900,Chineze,575,France,Male,36.0,7,0.0,1,1.0,1.0,55868.97,1
+9407,15811594,Davidson,850,France,Male,31.0,6,131996.66,2,1.0,1.0,178747.43,0
+9408,15652835,Liang,419,Spain,Female,27.0,2,121580.42,1,0.0,1.0,134720.51,0
+9409,15767818,Graham,640,France,Male,55.0,10,132436.34,1,1.0,0.0,978.66,0
+9410,15591150,Nwebube,570,Spain,Male,34.0,10,0.0,2,0.0,1.0,183387.12,0

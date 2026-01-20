@@ -1,0 +1,11 @@
+RowNumber,CustomerId,Surname,CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary,Exited
+5221,15753174,Thompson,571,Germany,Male,37.0,9,139592.98,3,1.0,0.0,104152.65,1
+5221,15753174,Thompson,571,Germany,Male,37.0,,139592.98,3,1.0,0.0,104152.65,1
+1421,15753969,K'ung,724,ERR_112,UNKNOWN,45.0,5,83888.54,1,0.0,1.0,34121.81,0
+9529,15584462,Liang,739,France,Male,34.0,9,0.0,1,1.0,0.0,ERR_903,0
+2268,15666823,Nebechi,425,France,Male,39.0,4,0.0,2,1.0,0.0,197226.32,0
+8292,15742879,Boni,668,Spain,Male,38.0,1,147904.31,1,1.0,1.0,69370.05,0
+9677,15720924,Chijioke,585,France,Female,34.0,1,0.0,1,1.0,1.0,75503.6,0
+3853,15639669,Forbes,746,France,Male,36.0,9,127157.04,1,1.0,1.0,155700.15,0
+1894,15802486,Hayes,488,France,Male,34.0,3,-42,2,1.0,1.0,125979.36,0
+6498,15793688,Bancks,669,France,Male,50.0,9,201009.64,1,1.0,0.0,158032.5,1
